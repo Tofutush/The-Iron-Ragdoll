@@ -39,7 +39,8 @@ Hello, ${username}! Type "help" to get started!
 			hist.push(input);
 			histIdx = hist.length;
 		}
-		outputDiv.innerHTML += `<span class="colored">${username}@tiros:${pwd}$ </span>${input}\n${handleInput(input)}`;
+		outputDiv.innerHTML += `<span class="colored">${username}@tiros:${pwd}$ </span>`;
+		outputDiv.append(`${input}\n${handleInput(input)}`);
 		promptDiv.innerHTML = `${username}@tiros:${pwd}$ `;
 	}
 
@@ -84,8 +85,9 @@ Here are the database commands available to you:
 - tables: list the tables inside the database
 - query (alias q): list the contents inside a given table, filtering them as you wish.
 - inspect (alias i): inspect a record
+- set: configuration
 - manual (alias man): check the documentation of a command or filter
-Use "man [command]" to learn more about a specific command.
+Use "man <command>" to learn more about a specific command.
 TIROS is a custom build of Ubuntu. As a non-admin, you only have read permissions.
 `;
 		}
@@ -114,6 +116,28 @@ TIROS is a custom build of Ubuntu. As a non-admin, you only have read permission
 				if (ch) terminal.style.setProperty('--color', ch.color);
 				else return `Error: Character not found.\n`;
 			}
+		}
+	},
+	{
+		name: ['man'],
+		execute: $ => {
+			if (!$[1]) return `What manual page do you want?
+For example, try 'man man'.
+`;
+			if ($[1] === 'help') return `HELP: get help.
+	Usage: help
+Outputs instructions on how to use the TIROS database system.
+`;
+			if ($[1] === 'man') return `MAN: check manual.
+	Usage: man <command>
+Outputs the manual entry of that command. Arguments wrapped in <> are required, while those in [] are optional.
+	Example: man tables
+`;
+			if ($[1] === 'tables') return `TABLES: list tables in database
+	Usage: tables [name]
+When used without arguments, outputs the list of tables within the database. With used with an argument, outputs the columns within the table.
+	Example: table characters
+`;
 		}
 	},
 	// linux natives
