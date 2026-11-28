@@ -3,10 +3,9 @@ const outputDiv = terminal.querySelector("#output");
 const promptDiv = terminal.querySelector("#prompt");
 const inputDiv = terminal.querySelector("#input");
 
-let theme = '#00ccff';
 let pwd = '~';
 
-let prompt = "Enter username: ";
+let username;
 let firstLine = true;
 let hist = [];
 let histIdx = 0;
@@ -16,16 +15,14 @@ function enterInput() {
 
 	if (firstLine) {
 		firstLine = false;
-		let name = input.trim()
+		username = input.trim()
 			.replaceAll(' ', '-')
 			.replace(/[^a-zA-Z0-9\-]/g, '')
 			.replace(/[-]+/g, '-')
 			.substring(0, 40) || "guest";
-		prompt = `${name}@tiros:${pwd}$ `;
-		promptDiv.innerHTML = prompt;
-		promptDiv.style.color = theme;
-		outputDiv.innerHTML = `
- ________  ______  _______            ______    ______
+		if (username === 'tofutush') username = 'very-funny';
+		promptDiv.innerHTML = `${username}@tiros:${pwd}$ `;
+		outputDiv.innerHTML = ` ________  ______  _______            ______    ______
 /        |/      |/       \\          /      \\  /      \\
 ████████/ ██████/ ███████  |        /██████  |/██████  |
    ██ |     ██ |  ██ |__██ | ______ ██ |  ██ |██ \\__██/
@@ -35,14 +32,15 @@ function enterInput() {
    ██ |   / ██   |██ |  ██ |        ██    ██/ ██    ██/
    ██/    ██████/ ██/   ██/          ██████/   ██████/
 
-Hello, ${name}! Type "help" to get started!
+Hello, ${username}! Type "help" to get started!
 `;
 	} else {
 		if (hist.length == 0 || hist[hist.length - 1] !== input) {
 			hist.push(input);
 			histIdx = hist.length;
 		}
-		outputDiv.innerHTML += `<span class="colored">${prompt}</span>${input}\n${handleInput(input)}\n`;
+		outputDiv.innerHTML += `<span class="colored">${username}@tiros:${pwd}$ </span>${input}\n${handleInput(input)}`;
+		promptDiv.innerHTML = `${username}@tiros:${pwd}$ `;
 	}
 
 	terminal.scrollTop = terminal.scrollHeight;
@@ -50,6 +48,7 @@ Hello, ${name}! Type "help" to get started!
 	inputDiv.focus();
 }
 
+// prompt navigation
 inputDiv.addEventListener("keydown", event => {
 	if (event.key == "Enter") {
 		event.preventDefault();
@@ -73,22 +72,17 @@ inputDiv.addEventListener("keydown", event => {
 	}
 });
 
-terminal.addEventListener("click", event => {
-	if (event.target.closest("a")) return;
-	if (window.getSelection().toString()) return;
-	inputDiv.focus();
-});
-
 inputDiv.focus();
 
 const commands = [
+	// actual stuff you use
 	{
 		name: ['help'],
-		execute: s => {
+		execute: $ => {
 			return `Welcome to TIROS, the ultimate database for all things TIR!
 Here are the database commands available to you:
 - tables: list the tables inside the database
-- list (alias l): list the contents within a table
+- query (alias q): list the contents inside a given table, filtering them as you wish.
 - inspect (alias i): inspect a record
 - manual (alias man): check the documentation of a command or filter
 Use "man [command]" to learn more about a specific command.
@@ -97,34 +91,81 @@ TIROS is a custom build of Ubuntu. As a non-admin, you only have read permission
 		}
 	},
 	{
+		name: ['set'],
+		execute: $ => {
+			if ($[1] === 'username') {
+				if (!$[2]) return 'Error: no username specified.\n';
+				let name = $[2].trim()
+					.replaceAll(' ', '-')
+					.replace(/[^a-zA-Z0-9\-]/g, '')
+					.replace(/[-]+/g, '-')
+					.substring(0, 40);
+				if ($[2] === 'mss' && username !== 'mss') return 'Error: cannot elevate to administrator after logging in as non-admin.\n';
+				if ($[2] === 'tofutush') return '倒　反　天　罡　？　？　？\n';
+				username = name || username;
+			} else if ($[1] === 'theme') {
+				if (!$[2]) return 'Error: no color specified. Color can be a hex code or a character name.\n';
+				if ($[2][0] === '#') {
+					if ($[2].length === 4 || $[2].length === 7) terminal.style.setProperty('--color', $[2]);
+					else return 'Error: Malformed hex code.\n';
+					return;
+				}
+				let ch = data.chs.find(c => c.name.toLowerCase() === $[2]);
+				if (ch) terminal.style.setProperty('--color', ch.color);
+				else return `Error: Character not found.\n`;
+			}
+		}
+	},
+	// linux natives
+	{
 		name: ['rm'],
-		execute: s => {
-			if (s[1] == '-rf' && s[2] == '/') {
+		execute: $ => {
+			if ($[1] == '-rf' && $[2] == '/') {
 				terminal.remove();
 				return;
 			}
-			return `${s.join(' ')}: Permission denied.`
+			return `${$.join(' ')}: Permission denied.\n`
+		}
+	},
+	{
+		name: ['exit', 'logout'],
+		execute: $ => {
+			return `Sorry, browser restrictions prevent me from closing the tab! To exit, you will need to close it yourself.\n`;
+		}
+	},
+	{
+		name: ['echo'],
+		execute: $ => {
+			return `${$.slice(1).join(' ')}\n`;
+		}
+	},
+	{
+		name: ['sudo'],
+		execute: $ => {
+			if (username !== 'mss') return 'You do not have sudo permissions. This incident has been reported to the Ministry of State Security of the Republic of Bauhinia.\n';
+			return 'You are already in sudo mode by default. No further action needs to be taken.\n';
 		}
 	}
 ];
 
 function handleInput(input) {
+	if (input.trim() === '') return '';
 	let parsed = parseCommand(input.toLowerCase());
+	let previous;
 	for (let z = 0; z < parsed.length; z++) {
 		let curr = parsed[z];
 		let command = commands.find(c => c.name.includes(curr[0]));
-		if (!command) return `${curr[0]}: command not found.`
-		return command.execute(curr);
+		if (!command) return `${curr[0]}: command not found.\n`
+		previous = command.execute(curr, z == parsed.length - 1, previous);
 	}
+	return previous || '';
 }
 
 function parseCommand(line) {
 	let pipes = [];
-	let parts = line.trim().split('|');
+	let parts = line.trim().toLowerCase().split('|');
 	for (let z = 0; z < parts.length; z++)
 		pipes.push(parts[z].trim().split(' ').filter(Boolean));
-	console.log(pipes);
-
 	return pipes.filter(Boolean);
 }
 // if quotes detected, say "no i dont parse quotes who do you think i am"

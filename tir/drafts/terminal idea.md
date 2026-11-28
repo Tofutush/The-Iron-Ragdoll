@@ -15,3 +15,4 @@
 	- log in as mss gives you something special?
 		- "as a non-admin" changed to "as an admin"
 	- path traversal
+	- hidden dotfiles

@@ -96,7 +96,7 @@
     <section id="terminal">
       <pre id="output"></pre>
       <div id="line">
-        <span id="prompt">Enter username: </span>
+        <span id="prompt" class="colored">Enter username: </span>
         <input id="input" type="text" />
       </div>
     </section>
@@ -132,14 +132,3 @@
           <path d="M12 2V22"></path>
         </svg></a></p>
   </div>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/quicklink/2.3.0/quicklink.umd.js"></script>
-  <script>
-    if (!window.location.href.includes('localhost')) {
-      window.addEventListener('load', () => {
-        quicklink.listen();
-      });
-    }
-  </script>
-</body>
-
-</html>
