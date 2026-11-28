@@ -12,8 +12,8 @@ timelineRaw.data.items.filter(item => item.start).forEach(item => {
 		timelineRaw.data.relationships.filter(rel => rel.subject === item.id && rel.relationshipType === 'participantRef').forEach(rel => {
 			participants.push(timelineRaw.data.items.filter(ch => ch.type === 'defaultPerson').find(ch => ch.id === rel.target).label);
 		});
-		if (participants.length) entry.participants = participants;
-	} else entry.participants = [item.label]; // otherwise (is person), list said person as a participant
+		if (participants.length) entry.characters = participants;
+	} else entry.characters = [item.label]; // otherwise (is person), list said person as a participant
 	// has a start and end date
 	if (item.start !== item.end) {
 		let endEntry = {
@@ -23,7 +23,7 @@ timelineRaw.data.items.filter(item => item.start).forEach(item => {
 		// if is event, change original entry to Start of event
 		if (item.type === 'defaultEvent') entry.label = `Start of ${item.label}`;
 		// otherwise (is person), list said person as participant again
-		else endEntry.participants = [item.label];
+		else endEntry.characters = [item.label];
 		timeline.push(endEntry);
 	}
 	timeline.push(entry);

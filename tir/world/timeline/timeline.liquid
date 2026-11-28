@@ -32,9 +32,9 @@ toc: false
 		<dt><p>{{ item.time }}</p></dt>
 		<dd>
 			<p>{{ item.label }}</p>
-			{% if item.participants %}
+			{% if item.characters %}
 				<p class="tags">
-					{% for ch in item.participants %}
+					{% for ch in item.characters %}
 						{% include 'chButton', ch: ch %}
 					{% endfor %}
 				</p>
