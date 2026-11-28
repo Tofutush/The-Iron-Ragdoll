@@ -5,6 +5,10 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-11-28
+
+- Added `sparrow view source.png`;
+
 ## 2026-11-27
 
 - Added character [Mist](/characters/mist/);
