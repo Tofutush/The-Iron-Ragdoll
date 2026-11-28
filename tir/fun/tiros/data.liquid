@@ -17,7 +17,7 @@ const data = {
         {% if ch.trivia %}trivia: {{ ch.trivia | json }},{% endif %}
         {% if ch.note %}note: {{ ch.note | json }},{% endif %}
         {% if ch.tags.size > 0 %}tags: [{% for tag in ch.tags %}"{{ tag | slug }}",{% endfor %}],{% endif %}
-        {% if ch.palette %}palette: { {% for c in ch.palette %}"{{ c[0] | slug }}":"{{ c[1] }}",{% endfor %}},{% endif %}
+        {% if ch.palette %}palette: { {% for c in ch.palette %}"{{ c[0] | slug }}":"{{ c[1] | to6DigitHex }}",{% endfor %}},{% endif %}
         url: "{{ '/characters/' | append: ch.name | downcase | append: '/' | htmlBaseUrl }}",
         {% for att in ch.attr %}
           "{{ att[0] | slug }}": "{{ att[1] }}",
