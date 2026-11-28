@@ -10,8 +10,8 @@ const data = {
         name: "{{ ch.name }}",
         {% if ch.namezh %}"chinese-name": "{{ ch.namezh }}",{% endif %}
         {% if ch.namebh %}"bauhinian-name": "{{ ch.namebh }}",{% endif %}
-        color: "{{ ch.color }}",
-        {% if ch.desc %}desc: "{{ ch.desc }}",{% endif %}
+        color: "{{ ch.color | to6DigitHex }}",
+        {% if ch.desc %}description: "{{ ch.desc }}",{% endif %}
         {% if ch.quote %}quote: {{ ch.quote | json }},{% endif %}
         {% if ch.about %}about: {{ ch.about | json }},{% endif %}
         {% if ch.trivia %}trivia: {{ ch.trivia | json }},{% endif %}
@@ -27,22 +27,17 @@ const data = {
   ],
   stories: [
     {% for s in collections.stories %}
-    {
-      id: "{{ s.fileSlug }}",
-      title: "{{ s.data.title }}",
-      {% if s.data.desc %}desc: {{ s.data.desc | json }},{% endif %}
-      {% if s.data.time %}time: "{{ s.data.time }}",{% endif %}
-      {% if s.data.chs.size > 0 %}chs: {{ s.data.chs | json }},{% endif %}
-      {% if s.data.myTags.size > 0 %}tags: [{% for tag in s.data.myTags %}"{{ tag | slug }}",{% endfor %}],{% endif %}
-      {% if s.data.prev.size > 0 %}
-        parentIds: [
-          {% for parent in s.data.prev %}
-            "{{ parent | getNameFromLink }}",
-          {% endfor %}
-        ],
-      {% endif %}
-      url: "{{ s.url | htmlBaseUrl }}"
-    },
+      {% unless s.data.title == 'Oneshots' %}
+        {
+          id: "{{ s.fileSlug }}",
+          title: "{{ s.data.title }}",
+          {% if s.data.desc %}description: {{ s.data.desc | json }},{% endif %}
+          {% if s.data.time %}time: "{{ s.data.time }}",{% endif %}
+          {% if s.data.chs.size > 0 %}characters: {{ s.data.chs | json }},{% endif %}
+          {% if s.data.myTags.size > 0 %}tags: [{% for tag in s.data.myTags %}"{{ tag | slug }}",{% endfor %}],{% endif %}
+          url: "{{ s.url | htmlBaseUrl }}"
+        },
+      {% endunless %}
     {% endfor %}
   ],
   rel: {{ relationships | json }},
@@ -52,7 +47,7 @@ const data = {
       {
         id: "{{ p.fileSlug }}",
         title: "{{ p.data.title }}",
-        {% if p.data.desc %}desc: "{{ p.data.desc }}",{% endif %}
+        {% if p.data.desc %}description: "{{ p.data.desc }}",{% endif %}
         {% if p.data.categories.size > 0 %}categories: [{% for c in p.data.categories %}"{{ c | slug }}",{% endfor %}],{% endif %}
         url: "{{ p.url | htmlBaseUrl }}"
       },
