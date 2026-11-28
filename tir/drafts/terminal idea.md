@@ -9,4 +9,9 @@
 	- inspect (i)
 	- query (q)
 	- include & exclude as pipes?
-	- chat: post messages
+	- exit: prints message about browser restricting closing tabs
+- easter eggs
+	- file system w redacted files; apt install unredact to read
+	- log in as mss gives you something special?
+		- "as a non-admin" changed to "as an admin"
+	- path traversal
