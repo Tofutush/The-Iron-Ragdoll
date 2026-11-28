@@ -47,7 +47,7 @@ eleventyNavigation:
 					{% assign lastDrawn = filteredGallery | getOnlyMyArt %}
 					<td>{{ lastDrawn[0].date }}</td>
 					<td>{{ ch.attr.Birth }}</td>
-					<td class="color" style="background-color: {{ ch.color }}; color: {{ ch.color | calculateBlackWhite }}">{{ ch.color | to6DigitHex | upcase }}</td>
+					<td class="color" style="background-color: {{ ch.color }}; color: {{ ch.color | calculateBlackWhite }}">{{ ch.color | to6DigitHex }}</td>
 				</tr>
 			{% endfor %}
 		</tbody>
