@@ -1,5 +1,8 @@
 {
     "layout": "world.liquid",
+    "tags": [
+        "world"
+    ],
     "parent": "World",
     "toc": true
 }

@@ -1,7 +1,4 @@
 function worldPlugin(eleventyConfig) {
-	eleventyConfig.addCollection("world", collection =>
-		collection.getFilteredByGlob('tir/world/**/*')
-	);
 	eleventyConfig.addCollection("worldCats", collection => {
 		let pages = collection.getFilteredByGlob('tir/world/**/*');
 		return [...new Set([].concat(...pages.map(p => p.data.categories || [])))].sort((a, b) => a.localeCompare(b));
