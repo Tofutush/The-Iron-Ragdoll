@@ -196,25 +196,70 @@ Columns marked with a * are guaranteed to be present on every record.`;
 			if (!$[1]) return `What table do you want to inspect? (Hint: you can use the tables command to see what tables there are!)`;
 			if ($[1] === 'characters') {
 				// level 0, return all characters
-				if (!$[2]) return data.chs.map(c => c.name.toLowerCase()).join('\n') + '';
-				let ch = data.chs.find(c => c.name.toLowerCase() === $[2]);
-				if (!ch) return `Error: characters not found.`;
+				if (!$[2]) return data.chs.map(c => c.name.toLowerCase()).join('\n');
 				// level 1, return all props the ch has
-				if (!$[3]) return Object.keys(ch).join('\n') + '';
+				let ch = data.chs.find(c => c.name.toLowerCase() === $[2]);
+				if (!ch) return `Error: character "${$[2]}" not found.`;
+				if (!$[3]) return ch.about || 'No about has been written for this character.';
+				// level 2, return value of prop
+				if ($[3] === '*') return printObj(ch);
 				let prop = ch[$[3]];
-				if (!prop) return `Error: property does not exist on record.`;
-				// level 2, return value of prop, unless palette
-				if ($[3] === 'palette') {
-					if (!$[4]) return Object.keys(ch.palette).join('\n');
-				} else {
-					if (Array.isArray(prop)) return prop.join(', ');
-					return prop;
-				}
-				// level 3, only for palette
-				// can only be reached if $[4]) has value, so statement redundant
-				return prop[$[4]] || `Error: palette entry not found.`;
+				if (!prop) return `Error: property "${$[3]}" does not exist on record.`;
+				if (Array.isArray(prop)) return prop.join(', ');
+				if ($[3] === 'palette') return printObj(prop);
+				return prop;
 			}
-			return `Error: table not found.`;
+			if ($[1] === 'relationships') {
+				// l0, all rels
+				if (!$[2]) return data.rel.map(r => r.ch[0][0].toLowerCase() + '-' + r.ch[1][0].toLowerCase()).join('\n');
+				// l1
+				if ($[2] !== '*') return `Error: relationships table cannot be viewed individually. Try \`i relationships * desc | filter type sister\` as an example.`;
+				return { rows: data.rel, props: $.slice(2) };
+			}
+			if ($[1] === 'stories') {
+				// l0, all stories
+				if (!$[2]) return data.stories.map(s => s.id).join('\n');
+				// l1, fetch content
+				let story = data.stories.find(s => s.id === $[2]);
+				if (!story) return `Error: story ${$[2]} not found.`;
+				if (!$[3]) return; // fetch here
+				// l2, prop
+				if ($[3] === '*') return printObj(story);
+				let prop = story[$[3]];
+				if (!prop) return `Error: property "${$[3]}" does not exist on record.`;
+				if (Array.isArray(prop)) return prop.join(', ');
+				return prop;
+			}
+			if ($[1] === 'timeline') {
+				// level 0, return all events
+				if (!$[2]) return data.tl.map(c => c.label).join('\n');
+				// level 1, must wildcard like rel
+				let ch = data.chs.find(c => c.name.toLowerCase() === $[2]);
+				if (!ch) return `Error: character "${$[2]}" not found.`;
+				if (!$[3]) return ch.about || 'No about has been written for this character.';
+				// level 2, return value of prop
+				if ($[3] === '*') return printObj(ch);
+				let prop = ch[$[3]];
+				if (!prop) return `Error: property "${$[3]}" does not exist on record.`;
+				if (Array.isArray(prop)) return prop.join(', ');
+				if ($[3] === 'palette') return printObj(prop);
+				return prop;
+			}
+			if ($[1] === 'world') {
+				// l0, all world
+				if (!$[2]) return data.world.map(s => s.id).join('\n');
+				// l1, fetch content
+				let story = data.world.find(s => s.id === $[2]);
+				if (!story) return `Error: world file ${$[2]} not found.`;
+				if (!$[3]) return; // fetch here
+				// l2, prop
+				if ($[3] === '*') return printObj(story);
+				let prop = story[$[3]];
+				if (!prop) return `Error: property "${$[3]}" does not exist on record.`;
+				if (Array.isArray(prop)) return prop.join(', ');
+				return prop;
+			}
+			return `Error: table ${$[1]} not found.`;
 		}
 	},
 	{
@@ -241,11 +286,19 @@ Available configuration options:
 When used without arguments, outputs the list of tables within the database. With used with an argument, outputs the columns within the table.
 	Example: tables characters`;
 			if ($[1] === 'i' || $[1] === 'inspect') return `INSPECT: inspect a record
-	Usage: inspect <table> [properties...]
-Retrieve the list of entries of a table, properties of an entry, or the value of a property! This may seem complicated, but all you need to do is specify the table you want to access. This command would output a list, and you can pick from that list what you find interesting to examine further!
-This command has two types of output: lists, and values. If the output occupies multiple lines, then, well, it's probably a list! In this case, you can narrow further down. A good example is the "palette" property on characters (\`i characters sparky palette\` outputs a list of color names). To get the color values associated with the palette, add one item of the list to the end to make a new command like \`i characters sparky palette scar-inner\`. Then you will be able to see the hex code for Sparky's scar!
-Use a wildcard (*) to match all. For example, \`i characters sparky palette *\` will give you all the hex codes immediately. Wildcards cannot be used to make nested lists. So \`i characters * palette\` results in an illegal wildcard, but \`i characters * bauhinian-name\` does not.
-	Example: i characters, i stories a-nuke-from-moreland characters`;
+	Usage: inspect <table> [record/*] [property/*]
+Retrieve the list of entries of a table, or the value of a property.
+When used with only a table, it outputs a list of all the records in the table. Then you can look through that list and pick what interests you, and add the name of tha record to the command to learn about it more! After that, you can also retrieve a specific property of that record.
+Examples: i characters
+		  i characters sparky
+		  i characters sparky color
+Use a wildcard on the record argument to list every record in a table (e.g. \`i characters *\`, \`i stories *\`). This is meant to be combined with the filter pipe and cannot be used on its own. Use \`man filter\` to learn more.
+Use a wildcard on the property argument (e.g. \`i characters sparky *\`) to list all properties at once. You may see an "[object]" printed sometimes, and that means you'll have to inspect that property specifically to see its contents.
+You cannot use both wildcards at the same time.`;
+			if ($[1] === 'f' || $[1] === 'filter') return `FILTER: filter records by conditions
+	Usage: inspect <table> * [property] | filter <property> [value] [-x|--exclude]
+This is a pipe-only command and only works when the first command in the chain is PRECISELY \`inspect <table> *\`. It is not possible to directly obtain property values from filter and sort pipes.
+`;
 			return `No manual entry for ${$[1]}.`;
 		}
 	},
@@ -295,6 +348,7 @@ function handleInput(input) {
 		let curr = parsed[z];
 		let command = commands.find(c => c.name.includes(curr[0]));
 		if (!command) return `${curr[0]}: command not found.`
+		// command & args ($), whether this is the last one, previous input (piped)
 		previous = command.execute(curr, z == parsed.length - 1, previous);
 	}
 	return previous || '';
@@ -308,3 +362,33 @@ function parseCommand(line) {
 	return pipes.filter(Boolean);
 }
 // if quotes detected, say "no i dont parse quotes who do you think i am"
+
+function printObj(obj) {
+	let result = '';
+	for (let key of Object.keys(obj)) {
+		result += key + ': ';
+		if (Array.isArray(obj[key])) result += obj[key].join(', ');
+		else if (typeof obj[key] === 'object') result += '[object]';
+		else result += obj[key];
+		result += '\n';
+	}
+	return result;
+}
+
+class Filterer {
+	constructor(records, prop) {
+		this.records = records;
+		this.prop = prop;
+	}
+	output() {
+		let final = '';
+		for (let z = 0; z < this.records.length; z++) {
+			let value = this.records[this.prop];
+			if (value) {
+				if (typeof value === 'object') final += printObj(value);
+				else final += value + '\n';
+			}
+		}
+		return final;
+	}
+}
