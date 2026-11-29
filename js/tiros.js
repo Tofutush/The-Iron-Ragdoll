@@ -28,7 +28,7 @@ async function enterInput() {
 			.replaceAll(' ', '-')
 			.replace(/[^a-zA-Z0-9\-]/g, '')
 			.replace(/[-]+/g, '-')
-			.substring(0, 40) || "guest";
+			.substring(0, 30) || "guest";
 		if (username === 'tofutush') username = 'very-funny';
 		promptDiv.innerHTML = `${username}@tiros:${pwd}$ `;
 		outputDiv.innerHTML = ` ________  ______  _______            ______    ______
@@ -268,6 +268,30 @@ Columns marked with a * are guaranteed to be present on every record.`;
 				return `Error: filter requires a piped inspect with a wildcard record. Example: inspect characters * | filter tag coastline`;
 			return previous.filter($.slice(1));
 		}
+	}, {
+		name: ['open'],
+		execute: $ => {
+			if (!$[2]) return `Error: record must be specified.`;
+			if ($[1] === 'characters') {
+				let ch = characterMap.get($[2]);
+				if (!ch) return `Error: character "${$[2]}" not found.`;
+				window.open(ch.url);
+				return 'Success.';
+			}
+			if ($[1] === 'stories') {
+				let story = storyMap.get($[2]);
+				if (!story) return `Error: story "${$[2]}" not found.`;
+				window.open(story.url);
+				return 'Success.'
+			}
+			if ($[1] === 'world') {
+				let world = worldMap.get($[2]);
+				if (!world) return `Error: world record "${$[2]}" not found.`;
+				window.open(world.url);
+				return 'Success.'
+			}
+			return `Error: only characters, stories, and world tables allowed.`;
+		}
 	},
 	{
 		name: ['man'],
@@ -309,8 +333,12 @@ If no [value] is provided, the filter command will then filter for all records t
 - i characters * | filter tag coastline
 The --exclude flag will remove all matching records from the final result. The --search flag will match anything that includes the value; otherwise the matching would be exact.
 If the inspect command has a property chosen, that command will perform an implicit filter for all records that contain the property. For example, this will filter for characters with no full name, but has a nickname, and output that nickname only.
-- i characters * nickname | filter full-name -x
-`;
+- i characters * nickname | filter full-name -x`;
+			if ($[1] === 'open') return `OPEN: open the corresponding website page for a record.
+	Usage: open <table> <record>
+The only tables that can do this are characters, stories, world, and gallery.
+	Example: open character sparky`;
+			// todo: add gallery data
 			return `No manual entry for ${$[1]}.`;
 		}
 	},
@@ -351,7 +379,8 @@ If the inspect command has a property chosen, that command will perform an impli
 		}
 	},
 	{
-		name: ['pwd'], execute: $ => {
+		name: ['pwd'],
+		execute: $ => {
 			if (pwd === '~') return `/home/${username}`;
 			return pwd;
 		}
