@@ -10,6 +10,8 @@ let firstLine = true;
 let hist = [];
 let histIdx = 0;
 
+// todo: filter head tail number? sorting? autocomplete?
+
 // need to reverse this
 data.gallery.reverse();
 // maps
