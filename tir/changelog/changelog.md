@@ -7,7 +7,7 @@ eleventyNavigation:
 
 ## 2026-11-28
 
-- Added `sparrow view source.png`;
+- Added `sparrow view source.png`, `sparrow starlight unhealthy.png`;
 
 ## 2026-11-27
 
