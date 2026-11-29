@@ -15,8 +15,8 @@ const storyMap = new Map(data.stories.map(story => [story.id, story]));
 const worldMap = new Map(data.world.map(world => [world.id, world]));
 const relRows = data.rel.map(rel => ({
 	characters: [rel.ch[0][0], rel.ch[1][0]],
-	relationship: [rel.ch[0][1] || '', rel.ch[1][1] || ''],
-	desc: rel.desc || ''
+	type: [rel.ch[0][1] || '', rel.ch[1][1] || ''],
+	description: rel.desc || ''
 }));
 
 function enterInput() {
@@ -222,7 +222,7 @@ Columns marked with a * are guaranteed to be present on every record.`;
 				// l0, all rels
 				if (!record) return relRows.map(r => r.characters.map(c => c.toLowerCase()).join('-')).join('\n');
 				// l1
-				if (record !== '*') return `Error: relationships table cannot be viewed individually. Try \`i relationships * desc | filter type sister\` as an example.`;
+				if (record !== '*') return `Error: relationships table cannot be viewed individually. Try \`i relationships * description | filter type sister\` as an example.`;
 				return inspectWildcard('relationships', relRows, prop);
 			}
 			if (table === 'stories') {
@@ -302,12 +302,12 @@ Examples: i characters
 Use a wildcard on the record argument to list every record in a table (e.g. \`i characters *\`, \`i stories *\`). This is meant to be combined with the filter pipe and cannot be used on its own. Use \`man filter\` to learn more.
 Use a wildcard on the property argument (e.g. \`i characters sparky *\`) to list all properties at once. You may see an "[object]" printed sometimes, and that means you'll have to inspect that property specifically to see its contents.`;
 			if ($[1] === 'f' || $[1] === 'filter') return `FILTER: filter records by conditions
-	Usage: inspect <table> * [property/*] | filter <property> [value] [-x|--exclude]
+	Usage: inspect <table> * [property/*] | filter <property> [value] [-x/--exclude] [-s/--search]
 This is a pipe-only command and only works when the first command in the chain, inspect, has a wildcard in the records argument. Otherwise, there'd be nothing to filter!
 If no [value] is provided, the filter command will then filter for all records that have the <property>. If [value] is provided, it will filter for all records where the <property> is or includes the value. Examples:
 - i characters * | filter nationality bauhinian
 - i characters * | filter tag coastline
-The --exclude flag will remove all matching records from the final result.
+The --exclude flag will remove all matching records from the final result. The --search flag will match anything that includes the value; otherwise the matching would be exact.
 If the inspect command has a property chosen, that command will perform an implicit filter for all records that contain the property. For example, this will filter for characters with no full name, but has a nickname, and output that nickname only.
 - i characters * nickname | filter full-name -x
 `;
@@ -390,20 +390,29 @@ function printObj(obj) {
 
 function hasValue(value) {
 	if (value === undefined || value === null || value === '') return false;
-	if (Array.isArray(value)) return value.length > 0;
+	if (Array.isArray(value)) return value.length > 0 && !value.every(v => !v);
 	if (typeof value === 'object') return Object.keys(value).length > 0;
 	return true;
 }
 
-function includesValue(value, search) {
-	search = search.toLowerCase();
+function includesValue(value, target, search) {
+	target = target.toLowerCase();
+	if (search) {
+		if (Array.isArray(value))
+			return value.some(item => item.toLowerCase().includes(target));
+		if (value && typeof value === 'object')
+			return Object.entries(value).some(([key, val]) =>
+				key.toLowerCase().includes(target) || val.toLowerCase().includes(target)
+			);
+		return value.toLowerCase().includes(target);
+	}
 	if (Array.isArray(value))
-		return value.some(item => item.toLowerCase().includes(search));
+		return value.some(item => item.toLowerCase() === target);
 	if (value && typeof value === 'object')
 		return Object.entries(value).some(([key, val]) =>
-			key.toLowerCase().includes(search) || val.toLowerCase().includes(search)
+			key.toLowerCase() === target || val.toLowerCase() === target
 		);
-	return value.toLowerCase() === search;
+	return value.toLowerCase() === target;
 }
 
 function printValue(value) {
@@ -429,9 +438,11 @@ class Filterer {
 
 	filter(args) {
 		let exclude = false;
+		let search = false;
 		let realArgs = [];
 		for (let arg of args) {
 			if (arg === '-x' || arg === '--exclude') exclude = true;
+			else if (arg === '-s' || arg === '--search') search = true;
 			else realArgs.push(arg);
 		}
 		let prop = realArgs[0];
@@ -443,6 +454,7 @@ class Filterer {
 		if (prop === 'category') prop = 'categories';
 		// tl special before after
 		if (this.table === 'timeline' && (prop === 'before' || prop === 'after')) {
+			if (!value) return new Filterer(this.table, records, this.prop);
 			let target = new Date(value);
 			let records = this.records.filter(row => {
 				let date = new Date(row.time);
@@ -454,7 +466,7 @@ class Filterer {
 
 		let records = this.records.filter(row => {
 			let has = hasValue(row[prop]);
-			let match = value === undefined ? has : has && includesValue(row[prop], value);
+			let match = value === undefined ? has : has && includesValue(row[prop], value, search);
 			return exclude ? !match : match;
 		});
 		return new Filterer(this.table, records, this.prop);
