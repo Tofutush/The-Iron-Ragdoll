@@ -288,7 +288,7 @@ When used without arguments, outputs the list of tables within the database. Wit
 			if ($[1] === 'i' || $[1] === 'inspect') return `INSPECT: inspect a record
 	Usage: inspect <table> [record/*] [property/*]
 Retrieve the list of entries of a table, or the value of a property.
-When used with only a table, it outputs a list of all the records in the table. Then you can look through that list and pick what interests you, and add the name of tha record to the command to learn about it more! After that, you can also retrieve a specific property of that record.
+When used with only a table, it outputs a list of all the records in the table. Then you can look through that list and pick what interests you, and add the name of tha record to the command to learn more about it! After that, you can also retrieve a specific property of that record.
 Examples: i characters
 		  i characters sparky
 		  i characters sparky color
@@ -296,8 +296,14 @@ Use a wildcard on the record argument to list every record in a table (e.g. \`i 
 Use a wildcard on the property argument (e.g. \`i characters sparky *\`) to list all properties at once. You may see an "[object]" printed sometimes, and that means you'll have to inspect that property specifically to see its contents.
 You cannot use both wildcards at the same time.`;
 			if ($[1] === 'f' || $[1] === 'filter') return `FILTER: filter records by conditions
-	Usage: inspect <table> * [property] | filter <property> [value] [-x|--exclude]
-This is a pipe-only command and only works when the first command in the chain is PRECISELY \`inspect <table> *\`. It is not possible to directly obtain property values from filter and sort pipes.
+	Usage: inspect <table> * [property/*] | filter <property> [value] [-x|--exclude]
+This is a pipe-only command and only works when the first command in the chain, inspect, has a wildcard in the records argument. Otherwise, there'd be nothing to filter!
+If no [value] is provided, the filter command will then filter for all records that have the <property>. If [value] is provided, it will filter for all records where the <property> is or includes the value. Examples:
+- i characters * | filter nationality bauhinian
+- i characters * | filter tag coastline
+The --exclude flag will remove all matching records from the final result.
+If the inspect command has a property chosen, that command will perform an implicit filter for all records that contain the property. For example, this will filter for characters with no full name, but has a nickname, and output that nickname only.
+- i characters * nickname | filter full-name -x
 `;
 			return `No manual entry for ${$[1]}.`;
 		}
