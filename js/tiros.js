@@ -28,12 +28,8 @@ async function enterInput() {
 
 	if (firstLine) {
 		firstLine = false;
-		username = input.trim()
-			.replaceAll(' ', '-')
-			.replace(/[^a-zA-Z0-9\-]/g, '')
-			.replace(/[-]+/g, '-')
-			.substring(0, 30) || "guest";
-		if (username === 'tofutush') username = 'very-funny';
+		username = cleanName(input);
+		if (username === 'tofutush' || username === 'root') username = 'very-funny';
 		promptDiv.innerHTML = `${username}@tiros:${pwd}$ `;
 		outputDiv.innerHTML = ` ________  ______  _______            ______    ______
 /        |/      |/       \\          /      \\  /      \\
@@ -45,7 +41,7 @@ async function enterInput() {
    ██ |   / ██   |██ |  ██ |        ██    ██/ ██    ██/
    ██/    ██████/ ██/   ██/          ██████/   ██████/
 
-Hello, ${username}! Type "help" to get started!
+Hello, ${username}! ${username === 'mss' ? "What would you like to do today?" : "Type \"help\" to get started!"}
 `;
 	} else {
 		if (hist.length == 0 || hist[hist.length - 1] !== input) {
@@ -53,10 +49,16 @@ Hello, ${username}! Type "help" to get started!
 			histIdx = hist.length;
 		}
 		outputDiv.innerHTML += `<span class="colored">${username}@tiros:${pwd}$ </span>`;
-		let output = await handleInput(input);
-		if (!output.endsWith('\n')) output += '\n';
-		outputDiv.append(`${input}\n${output}`);
-		promptDiv.innerHTML = `${username}@tiros:${pwd}$ `;
+		if (input.trim() === '') return '';
+		let parsed = parseCommand(input.toLowerCase());
+		// special clear command
+		if (parsed[0][0] === 'clear') outputDiv.innerHTML = '';
+		else {
+			let output = await handleInput(parsed);
+			if (!output.endsWith('\n')) output += '\n';
+			outputDiv.append(`${input}\n${output}`);
+			promptDiv.innerHTML = `${username}@tiros:${pwd}$ `;
+		}
 	}
 
 	terminal.scrollTop = terminal.scrollHeight;
@@ -112,13 +114,10 @@ TIROS is a custom build of Ubuntu. As a non-admin, you only have read permission
 		execute: $ => {
 			if ($[1] === 'username') {
 				if (!$[2]) return 'Error: no username specified.';
-				let name = $[2].trim()
-					.replaceAll(' ', '-')
-					.replace(/[^a-zA-Z0-9\-]/g, '')
-					.replace(/[-]+/g, '-')
-					.substring(0, 40);
-				if ($[2] === 'mss' && username !== 'mss') return 'Error: cannot elevate to administrator after logging in as non-admin.';
-				if ($[2] === 'tofutush') return '倒　反　天　罡　？　？　？';
+				let name = cleanName($[2]);
+				if (name === 'mss' && username !== 'mss') return 'Error: cannot elevate to administrator after logging in as non-admin.';
+				if (name === 'tofutush') return '倒　反　天　罡　？　？　？';
+				if (name === 'root') return 'Not funny.';
 				username = name || username;
 			} else if ($[1] === 'theme') {
 				if (!$[2]) return 'Error: no color specified. Color can be a hex code or a character name.';
@@ -412,7 +411,8 @@ The only tables that can do this are characters, stories, world, and gallery.
 	{
 		name: ['kill'],
 		execute: $ => {
-			return "You don't get to decide who to kill."
+			if ($[1] === '274') return 'kill: Permission denied. This incident has been reported to the Ministry of State Security of the Republic of Bauhinia.';
+			return "kill: Permission denied"
 		}
 	},
 	{
@@ -442,9 +442,7 @@ ${username.slice(0, 9).padEnd(9, ' ')}   1084   pts/1 ps`;
 	}
 ];
 
-async function handleInput(input) {
-	if (input.trim() === '') return '';
-	let parsed = parseCommand(input.toLowerCase());
+async function handleInput(parsed) {
 	let previous;
 	for (let z = 0; z < parsed.length; z++) {
 		let curr = parsed[z];
@@ -453,8 +451,6 @@ async function handleInput(input) {
 		// command & args ($) & previous input (piped)
 		previous = await command.execute(curr, previous);
 	}
-	console.log(previous, previous instanceof Filterer);
-
 	if (previous instanceof Filterer) return previous.output();
 	return previous || '';
 }
@@ -527,6 +523,16 @@ async function fetchContent(url) {
 	let parser = new DOMParser();
 	let dom = parser.parseFromString(await response.text(), 'text/html');
 	return Array.from(dom.querySelector('main').querySelectorAll('p')).map(p => p.innerText).join('\n\n');
+}
+
+function cleanName(name) {
+	return name.trim()
+		.replaceAll(' ', '-')
+		.replace(/[^a-zA-Z0-9\-]/g, '')
+		.replace(/[-]+/g, '-')
+		.replace(/^-/, '')
+		.replace(/-$/, '')
+		.substring(0, 30) || 'guest';
 }
 
 class Filterer {
