@@ -10,6 +10,15 @@ let firstLine = true;
 let hist = [];
 let histIdx = 0;
 
+const characterMap = new Map(data.chs.map(ch => [ch.name.toLowerCase(), ch]));
+const storyMap = new Map(data.stories.map(story => [story.id, story]));
+const worldMap = new Map(data.world.map(world => [world.id, world]));
+const relRows = data.rel.map(rel => ({
+	characters: [rel.ch[0][0], rel.ch[1][0]],
+	relationship: [rel.ch[0][1] || '', rel.ch[1][1] || ''],
+	desc: rel.desc || ''
+}));
+
 function enterInput() {
 	let input = inputDiv.value;
 
@@ -85,7 +94,6 @@ const commands = [
 			return `Welcome to TIROS, the ultimate database for all things TIR!
 Here are the database commands available to you:
 	- tables: list the tables inside the database
-	- query (alias q): list the contents inside a given table, filtering them as you wish.
 	- inspect (alias i): inspect a record
 	- set: configuration
 	- manual (alias man): check the documentation of a command or filter
@@ -194,72 +202,71 @@ Columns marked with a * are guaranteed to be present on every record.`;
 		name: ['inspect', 'i'],
 		execute: $ => {
 			if (!$[1]) return `What table do you want to inspect? (Hint: you can use the tables command to see what tables there are!)`;
-			if ($[1] === 'characters') {
+			let table = $[1];
+			let record = $[2];
+			let prop = $[3];
+			if (table === 'characters') {
 				// level 0, return all characters
-				if (!$[2]) return data.chs.map(c => c.name.toLowerCase()).join('\n');
+				if (!record) return data.chs.map(c => c.name.toLowerCase()).join('\n');
 				// level 1, return all props the ch has
-				let ch = data.chs.find(c => c.name.toLowerCase() === $[2]);
-				if (!ch) return `Error: character "${$[2]}" not found.`;
-				if (!$[3]) return ch.about || 'No about has been written for this character.';
+				if (record === '*') return inspectWildcard('characters', data.chs, prop);
+				let ch = characterMap.get(record);
+				if (!ch) return `Error: character "${record}" not found.`;
+				if (!prop) return ch.about || 'No about has been written for this character.';
 				// level 2, return value of prop
-				if ($[3] === '*') return printObj(ch);
-				let prop = ch[$[3]];
-				if (!prop) return `Error: property "${$[3]}" does not exist on record.`;
-				if (Array.isArray(prop)) return prop.join(', ');
-				if ($[3] === 'palette') return printObj(prop);
-				return prop;
+				if (prop === '*') return printObj(ch);
+				if (!hasValue(ch[prop])) return `Error: property "${prop}" does not exist on record.`;
+				return printValue(ch[prop]);
 			}
-			if ($[1] === 'relationships') {
+			if (table === 'relationships') {
 				// l0, all rels
-				if (!$[2]) return data.rel.map(r => r.ch[0][0].toLowerCase() + '-' + r.ch[1][0].toLowerCase()).join('\n');
+				if (!record) return relRows.map(r => r.characters.map(c => c.toLowerCase()).join('-')).join('\n');
 				// l1
-				if ($[2] !== '*') return `Error: relationships table cannot be viewed individually. Try \`i relationships * desc | filter type sister\` as an example.`;
-				return { rows: data.rel, props: $.slice(2) };
+				if (record !== '*') return `Error: relationships table cannot be viewed individually. Try \`i relationships * desc | filter type sister\` as an example.`;
+				return inspectWildcard('relationships', relRows, prop);
 			}
-			if ($[1] === 'stories') {
+			if (table === 'stories') {
 				// l0, all stories
-				if (!$[2]) return data.stories.map(s => s.id).join('\n');
+				if (!record) return data.stories.map(s => s.id).join('\n');
 				// l1, fetch content
-				let story = data.stories.find(s => s.id === $[2]);
-				if (!story) return `Error: story ${$[2]} not found.`;
-				if (!$[3]) return; // fetch here
+				if (record === '*') return inspectWildcard('stories', data.stories, prop);
+				let story = storyMap.get(record);
+				if (!story) return `Error: story "${record}" not found.`;
+				if (!prop) return 'fetched content be here';
 				// l2, prop
-				if ($[3] === '*') return printObj(story);
-				let prop = story[$[3]];
-				if (!prop) return `Error: property "${$[3]}" does not exist on record.`;
-				if (Array.isArray(prop)) return prop.join(', ');
-				return prop;
+				if (prop === '*') return printObj(story);
+				if (!hasValue(story[prop])) return `Error: property "${prop}" does not exist on record.`;
+				return printValue(story[prop]);
 			}
-			if ($[1] === 'timeline') {
+			if (table === 'timeline') {
 				// level 0, return all events
-				if (!$[2]) return data.tl.map(c => c.label).join('\n');
-				// level 1, must wildcard like rel
-				let ch = data.chs.find(c => c.name.toLowerCase() === $[2]);
-				if (!ch) return `Error: character "${$[2]}" not found.`;
-				if (!$[3]) return ch.about || 'No about has been written for this character.';
-				// level 2, return value of prop
-				if ($[3] === '*') return printObj(ch);
-				let prop = ch[$[3]];
-				if (!prop) return `Error: property "${$[3]}" does not exist on record.`;
-				if (Array.isArray(prop)) return prop.join(', ');
-				if ($[3] === 'palette') return printObj(prop);
-				return prop;
+				if (!record) return data.tl.map(e => e.label).join('\n');
+				// level 1, must wildcard
+				if (record !== '*') return `Error: timeline table cannot be viewed individually. Try \`i timeline * label\` as an example.`;
+				return inspectWildcard('timeline', data.tl, prop);
 			}
-			if ($[1] === 'world') {
+			if (table === 'world') {
 				// l0, all world
-				if (!$[2]) return data.world.map(s => s.id).join('\n');
+				if (!record) return data.world.map(w => w.id).join('\n');
 				// l1, fetch content
-				let story = data.world.find(s => s.id === $[2]);
-				if (!story) return `Error: world file ${$[2]} not found.`;
-				if (!$[3]) return; // fetch here
+				if (record === '*') return inspectWildcard('world', data.world, prop);
+				let world = worldMap.get(record);
+				if (!world) return `Error: world record "${record}" not found.`;
+				if (!prop) return 'fetched content be here';
 				// l2, prop
-				if ($[3] === '*') return printObj(story);
-				let prop = story[$[3]];
-				if (!prop) return `Error: property "${$[3]}" does not exist on record.`;
-				if (Array.isArray(prop)) return prop.join(', ');
-				return prop;
+				if (prop === '*') return printObj(world);
+				if (!hasValue(world[prop])) return `Error: property "${prop}" does not exist on record.`;
+				return printValue(world[prop]);
 			}
 			return `Error: table ${$[1]} not found.`;
+		}
+	},
+	{
+		name: ['filter', 'f'],
+		execute: ($, previous) => {
+			if (!(previous instanceof Filterer))
+				return `Error: filter requires a piped inspect with a wildcard record. Example: inspect characters * | filter tag coastline`;
+			return previous.filter($.slice(1));
 		}
 	},
 	{
@@ -293,8 +300,7 @@ Examples: i characters
 		  i characters sparky
 		  i characters sparky color
 Use a wildcard on the record argument to list every record in a table (e.g. \`i characters *\`, \`i stories *\`). This is meant to be combined with the filter pipe and cannot be used on its own. Use \`man filter\` to learn more.
-Use a wildcard on the property argument (e.g. \`i characters sparky *\`) to list all properties at once. You may see an "[object]" printed sometimes, and that means you'll have to inspect that property specifically to see its contents.
-You cannot use both wildcards at the same time.`;
+Use a wildcard on the property argument (e.g. \`i characters sparky *\`) to list all properties at once. You may see an "[object]" printed sometimes, and that means you'll have to inspect that property specifically to see its contents.`;
 			if ($[1] === 'f' || $[1] === 'filter') return `FILTER: filter records by conditions
 	Usage: inspect <table> * [property/*] | filter <property> [value] [-x|--exclude]
 This is a pipe-only command and only works when the first command in the chain, inspect, has a wildcard in the records argument. Otherwise, there'd be nothing to filter!
@@ -354,9 +360,10 @@ function handleInput(input) {
 		let curr = parsed[z];
 		let command = commands.find(c => c.name.includes(curr[0]));
 		if (!command) return `${curr[0]}: command not found.`
-		// command & args ($), whether this is the last one, previous input (piped)
-		previous = command.execute(curr, z == parsed.length - 1, previous);
+		// command & args ($) & previous input (piped)
+		previous = command.execute(curr, previous);
 	}
+	if (previous instanceof Filterer) return previous.output();
 	return previous || '';
 }
 
@@ -381,20 +388,91 @@ function printObj(obj) {
 	return result;
 }
 
+function hasValue(value) {
+	if (value === undefined || value === null || value === '') return false;
+	if (Array.isArray(value)) return value.length > 0;
+	if (typeof value === 'object') return Object.keys(value).length > 0;
+	return true;
+}
+
+function includesValue(value, search) {
+	search = search.toLowerCase();
+	if (Array.isArray(value))
+		return value.some(item => item.toLowerCase().includes(search));
+	if (value && typeof value === 'object')
+		return Object.entries(value).some(([key, val]) =>
+			key.toLowerCase().includes(search) || val.toLowerCase().includes(search)
+		);
+	return value.toLowerCase() === search;
+}
+
+function printValue(value) {
+	if (Array.isArray(value)) return value.join(', ');
+	if (value && typeof value === 'object') return printObj(value);
+	return String(value);
+}
+
+function inspectWildcard(table, rows, prop) {
+	if (!prop) return new Filterer(table, rows, null);
+	if (prop === '*') return new Filterer(table, rows, '*');
+	let filtered = rows.filter(row => hasValue(row[prop]));
+	if (!filtered.length) return `Error: property "${prop}" does not exist on any ${table} record.`;
+	return new Filterer(table, filtered, prop);
+}
+
 class Filterer {
-	constructor(records, prop) {
+	constructor(table, records, prop) {
+		this.table = table;
 		this.records = records;
 		this.prop = prop;
 	}
-	output() {
-		let final = '';
-		for (let z = 0; z < this.records.length; z++) {
-			let value = this.records[this.prop];
-			if (value) {
-				if (typeof value === 'object') final += printObj(value);
-				else final += value + '\n';
-			}
+
+	filter(args) {
+		let exclude = false;
+		let realArgs = [];
+		for (let arg of args) {
+			if (arg === '-x' || arg === '--exclude') exclude = true;
+			else realArgs.push(arg);
 		}
-		return final;
+		let prop = realArgs[0];
+		if (!prop) return this;
+		let value = realArgs.length > 1 ? realArgs.slice(1).join(' ') : undefined;
+		// plurals
+		if (prop === 'tag') prop = 'tags';
+		if (prop === 'character') prop = 'characters';
+		if (prop === 'category') prop = 'categories';
+		// tl special before after
+		if (this.table === 'timeline' && (prop === 'before' || prop === 'after')) {
+			let target = new Date(value);
+			let records = this.records.filter(row => {
+				let date = new Date(row.time);
+				let within = prop === 'before' ? date < target : date > target;
+				return exclude ? !within : within;
+			});
+			return new Filterer(this.table, records, this.prop);
+		}
+
+		let records = this.records.filter(row => {
+			let has = hasValue(row[prop]);
+			let match = value === undefined ? has : has && includesValue(row[prop], value);
+			return exclude ? !match : match;
+		});
+		return new Filterer(this.table, records, this.prop);
+	}
+
+	output() {
+		if (this.records.length === 0) return '';
+		if (this.prop === '*')
+			return this.records.map(row => printObj(row)).join('\n');
+		if (this.prop)
+			return this.records.map(row => printValue(row[this.prop])).join('\n');
+		if (this.table === 'characters')
+			return this.records.map(row => row.name.toLowerCase()).join('\n');
+		if (this.table === 'stories' || this.table === 'world')
+			return this.records.map(row => row.id).join('\n');
+		if (this.table === 'timeline')
+			return this.records.map(row => row.label).join('\n');
+		if (this.table === 'relationships')
+			return this.records.map(row => row.characters.map(c => c.toLowerCase()).join('-')).join('\n');
 	}
 }
