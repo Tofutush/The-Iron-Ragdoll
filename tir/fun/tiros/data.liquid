@@ -52,6 +52,23 @@ const data = {
         url: "{{ p.url | htmlBaseUrl }}"
       },
     {% endfor %}
+  ],
+  gallery: [
+    {% for i in gallery %}
+      {
+        id: "{{ i.name | slug }}",
+        date: "{{ i.date }}",
+        type: "{{ i.type | default: "png" }}",
+        {% if i.ch %}characters: {{ i.ch | json }},{% endif %}
+        {% if i.author %}
+          author: "{{ i.author }}",
+          authorUrl: "{{ i.authorUrl }}",
+        {% endif %}
+        {% if i.comment %}comment: {{ i.comment | json }},{% endif %}
+        {% if i.kind %}kind: "{{ i.kind }}",{% endif %}
+        url: "{% capture url %}/gallery/{{ i | getYear }}/?img={{ i.name | url_encode }}{% endcapture %}{{ url | htmlBaseUrl }}"
+      },
+    {% endfor %}
   ]
 };{% endcapture %}
 {{ text | beautify }}
