@@ -10,9 +10,13 @@ let firstLine = true;
 let hist = [];
 let histIdx = 0;
 
+// need to reverse this
+data.gallery.reverse();
+// maps
 const characterMap = new Map(data.chs.map(ch => [ch.name.toLowerCase(), ch]));
 const storyMap = new Map(data.stories.map(story => [story.id, story]));
 const worldMap = new Map(data.world.map(world => [world.id, world]));
+const galleryMap = new Map(data.gallery.map(gallery => [gallery.id, gallery]));
 const relRows = data.rel.map(rel => ({
 	characters: [rel.ch[0][0], rel.ch[1][0]],
 	type: [rel.ch[0][1] || '', rel.ch[1][1] || ''],
@@ -95,6 +99,7 @@ const commands = [
 Here are the database commands available to you:
 	- tables: list the tables inside the database
 	- inspect (alias i): inspect a record
+	- open: open the page of a record, if it exists
 	- set: configuration
 	- manual (alias man): check the documentation of a command or filter
 Use "man <command>" to learn more about a specific command.
@@ -137,6 +142,7 @@ TIROS is a custom build of Ubuntu. As a non-admin, you only have read permission
 - stories
 - timeline
 - world
+- gallery
 Use tables [name] to learn more about a specific table!`;
 			if ($[1] === 'characters') return `The characters in TIR!
 Columns inside the table:
@@ -195,6 +201,18 @@ Columns inside the table:
 - categories
 
 Columns marked with a * are guaranteed to be present on every record.`;
+			if ($[1] === 'gallery') return `Pictures!
+Columns inside the table:
+- id *
+- date *
+- url *
+- characters
+- author
+- authorUrl
+- kind
+- comment
+
+Columns marked with a * are guaranteed to be present on every record.`
 			return `Error: table not found.`;
 		}
 	},
@@ -222,7 +240,7 @@ Columns marked with a * are guaranteed to be present on every record.`;
 				// l0, all rels
 				if (!record) return relRows.map(r => r.characters.map(c => c.toLowerCase()).join('-')).join('\n');
 				// l1
-				if (record !== '*') return `Error: relationships table cannot be viewed individually. Try \`i relationships * description | filter type sister\` as an example.`;
+				if (record !== '*') return `Error: relationships table cannot be viewed individually. Try \`i relationships * * | f character a | f character b\` to see the relationship between two specific characters!`;
 				return inspectWildcard('relationships', relRows, prop);
 			}
 			if (table === 'stories') {
@@ -258,6 +276,19 @@ Columns marked with a * are guaranteed to be present on every record.`;
 				if (!hasValue(world[prop])) return `Error: property "${prop}" does not exist on record.`;
 				return printValue(world[prop]);
 			}
+			if (table === 'gallery') {
+				// level 0, return all imgs
+				if (!record) return data.gallery.map(i => i.id).join('\n');
+				// level 1, return all props the img has
+				if (record === '*') return inspectWildcard('gallery', data.gallery, prop);
+				let img = galleryMap.get(record);
+				if (!img) return `Error: image "${record}" not found.`;
+				if (!prop) return printObj(img);
+				// level 2, return value of prop
+				if (prop === '*') return printObj(img);
+				if (!hasValue(img[prop])) return `Error: property "${prop}" does not exist on record.`;
+				return printValue(img[prop]);
+			}
 			return `Error: table ${$[1]} not found.`;
 		}
 	},
@@ -288,6 +319,12 @@ Columns marked with a * are guaranteed to be present on every record.`;
 				let world = worldMap.get($[2]);
 				if (!world) return `Error: world record "${$[2]}" not found.`;
 				window.open(world.url);
+				return 'Success.'
+			}
+			if ($[1] === 'gallery') {
+				let gallery = galleryMap.get($[2]);
+				if (!gallery) return `Error: image "${$[2]}" not found.`;
+				window.open(gallery.url);
 				return 'Success.'
 			}
 			return `Error: only characters, stories, and world tables allowed.`;
@@ -405,7 +442,7 @@ ${username.slice(0, 9).padEnd(9, ' ')}   1084   pts/1 ps`;
 	}
 ];
 
-function handleInput(input) {
+async function handleInput(input) {
 	if (input.trim() === '') return '';
 	let parsed = parseCommand(input.toLowerCase());
 	let previous;
@@ -414,8 +451,10 @@ function handleInput(input) {
 		let command = commands.find(c => c.name.includes(curr[0]));
 		if (!command) return `${curr[0]}: command not found.`
 		// command & args ($) & previous input (piped)
-		previous = command.execute(curr, previous);
+		previous = await command.execute(curr, previous);
 	}
+	console.log(previous, previous instanceof Filterer);
+
 	if (previous instanceof Filterer) return previous.output();
 	return previous || '';
 }
@@ -513,12 +552,12 @@ class Filterer {
 		if (prop === 'tag') prop = 'tags';
 		if (prop === 'character') prop = 'characters';
 		if (prop === 'category') prop = 'categories';
-		// tl special before after
-		if (this.table === 'timeline' && (prop === 'before' || prop === 'after')) {
+		// tl & gallery special before after
+		if ((this.table === 'timeline' || this.table === 'gallery') && (prop === 'before' || prop === 'after')) {
 			if (!value) return new Filterer(this.table, this.records, this.prop);
 			let target = new Date(value);
 			let records = this.records.filter(row => {
-				let date = new Date(row.time);
+				let date = new Date(this.table === 'timeline' ? row.time : row.date);
 				let within = prop === 'before' ? date < target : date > target;
 				return exclude ? !within : within;
 			});
@@ -541,7 +580,7 @@ class Filterer {
 			return this.records.map(row => printValue(row[this.prop])).join('\n');
 		if (this.table === 'characters')
 			return this.records.map(row => row.name.toLowerCase()).join('\n');
-		if (this.table === 'stories' || this.table === 'world')
+		if (this.table === 'stories' || this.table === 'world' || this.table === 'gallery')
 			return this.records.map(row => row.id).join('\n');
 		if (this.table === 'timeline')
 			return this.records.map(row => row.label).join('\n');
