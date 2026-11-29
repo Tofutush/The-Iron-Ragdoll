@@ -164,8 +164,8 @@ Columns marked with a * are guaranteed to be present on every record.`;
 			if ($[1] === 'relationships') return `The relationships of the characters!
 Columns inside the table:
 - characters *
-- relationship (relationship type)
-- desc
+- type
+- description
 
 Columns marked with a * are guaranteed to be present on every record.`;
 			if ($[1] === 'stories') return `The stories that take place!
@@ -232,7 +232,7 @@ Columns marked with a * are guaranteed to be present on every record.`;
 				if (record === '*') return inspectWildcard('stories', data.stories, prop);
 				let story = storyMap.get(record);
 				if (!story) return `Error: story "${record}" not found.`;
-				if (!prop) return 'fetched content be here';
+				if (!prop) return fetchContent(story.url);
 				// l2, prop
 				if (prop === '*') return printObj(story);
 				if (!hasValue(story[prop])) return `Error: property "${prop}" does not exist on record.`;
@@ -252,7 +252,7 @@ Columns marked with a * are guaranteed to be present on every record.`;
 				if (record === '*') return inspectWildcard('world', data.world, prop);
 				let world = worldMap.get(record);
 				if (!world) return `Error: world record "${record}" not found.`;
-				if (!prop) return 'fetched content be here';
+				if (!prop) return fetchContent(world.url);
 				// l2, prop
 				if (prop === '*') return printObj(world);
 				if (!hasValue(world[prop])) return `Error: property "${prop}" does not exist on record.`;
@@ -348,6 +348,30 @@ If the inspect command has a property chosen, that command will perform an impli
 		name: ['kill'],
 		execute: $ => {
 			return "You don't get to decide who to kill."
+		}
+	},
+	{
+		name: ['pwd'], execute: $ => {
+			if (pwd === '~') return `/home/${username}`;
+			return pwd;
+		}
+	},
+	{
+		name: ['ps'],
+		execute: $ => {
+			if ($[1] === 'aux')
+				return `USER         PID   TTY   CMD
+root           1   ?     /sbin/init
+root           2   ?     /init
+root         189   ?     /usr/lib/systemd/systemd-logind
+mss          274   ?     mss-watchdog
+${username.slice(0, 9).padEnd(9, ' ')}    573   ?     /usr/lib/systemd/systemd --user
+${username.slice(0, 9).padEnd(9, ' ')}   1023   pts/1 stsh
+${username.slice(0, 9).padEnd(9, ' ')}   1084   pts/1 ps aux`;
+			if (!$[1])
+				return `USER         PID   TTY   CMD
+${username.slice(0, 9).padEnd(9, ' ')}   1023   pts/1 stsh
+${username.slice(0, 9).padEnd(9, ' ')}   1084   pts/1 ps`;
 		}
 	}
 ];
@@ -454,7 +478,7 @@ class Filterer {
 		if (prop === 'category') prop = 'categories';
 		// tl special before after
 		if (this.table === 'timeline' && (prop === 'before' || prop === 'after')) {
-			if (!value) return new Filterer(this.table, records, this.prop);
+			if (!value) return new Filterer(this.table, this.records, this.prop);
 			let target = new Date(value);
 			let records = this.records.filter(row => {
 				let date = new Date(row.time);
@@ -473,7 +497,7 @@ class Filterer {
 	}
 
 	output() {
-		if (this.records.length === 0) return '';
+		if (this.records.length === 0) return 'No matching records.';
 		if (this.prop === '*')
 			return this.records.map(row => printObj(row)).join('\n');
 		if (this.prop)
