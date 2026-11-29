@@ -19,7 +19,7 @@ const relRows = data.rel.map(rel => ({
 	description: rel.desc || ''
 }));
 
-function enterInput() {
+async function enterInput() {
 	let input = inputDiv.value;
 
 	if (firstLine) {
@@ -49,7 +49,7 @@ Hello, ${username}! Type "help" to get started!
 			histIdx = hist.length;
 		}
 		outputDiv.innerHTML += `<span class="colored">${username}@tiros:${pwd}$ </span>`;
-		let output = handleInput(input);
+		let output = await handleInput(input);
 		if (!output.endsWith('\n')) output += '\n';
 		outputDiv.append(`${input}\n${output}`);
 		promptDiv.innerHTML = `${username}@tiros:${pwd}$ `;
@@ -200,7 +200,7 @@ Columns marked with a * are guaranteed to be present on every record.`;
 	},
 	{
 		name: ['inspect', 'i'],
-		execute: $ => {
+		execute: async $ => {
 			if (!$[1]) return `What table do you want to inspect? (Hint: you can use the tables command to see what tables there are!)`;
 			let table = $[1];
 			let record = $[2];
@@ -232,7 +232,7 @@ Columns marked with a * are guaranteed to be present on every record.`;
 				if (record === '*') return inspectWildcard('stories', data.stories, prop);
 				let story = storyMap.get(record);
 				if (!story) return `Error: story "${record}" not found.`;
-				if (!prop) return fetchContent(story.url);
+				if (!prop) return await fetchContent(story.url);
 				// l2, prop
 				if (prop === '*') return printObj(story);
 				if (!hasValue(story[prop])) return `Error: property "${prop}" does not exist on record.`;
@@ -252,7 +252,7 @@ Columns marked with a * are guaranteed to be present on every record.`;
 				if (record === '*') return inspectWildcard('world', data.world, prop);
 				let world = worldMap.get(record);
 				if (!world) return `Error: world record "${record}" not found.`;
-				if (!prop) return fetchContent(world.url);
+				if (!prop) return await fetchContent(world.url);
 				// l2, prop
 				if (prop === '*') return printObj(world);
 				if (!hasValue(world[prop])) return `Error: property "${prop}" does not exist on record.`;
@@ -451,6 +451,14 @@ function inspectWildcard(table, rows, prop) {
 	let filtered = rows.filter(row => hasValue(row[prop]));
 	if (!filtered.length) return `Error: property "${prop}" does not exist on any ${table} record.`;
 	return new Filterer(table, filtered, prop);
+}
+
+async function fetchContent(url) {
+	let response = await fetch(url);
+	if (!response.ok) return `HTTP error ${response.status}`;
+	let parser = new DOMParser();
+	let dom = parser.parseFromString(await response.text(), 'text/html');
+	return Array.from(dom.querySelector('main').querySelectorAll('p')).map(p => p.innerText).join('\n\n');
 }
 
 class Filterer {
