@@ -520,11 +520,15 @@ function inspectWildcard(table, rows, prop) {
 }
 
 async function fetchContent(url) {
-	let response = await fetch(url);
-	if (!response.ok) return `HTTP error ${response.status}`;
-	let parser = new DOMParser();
-	let dom = parser.parseFromString(await response.text(), 'text/html');
-	return Array.from(dom.querySelector('main').querySelectorAll('p')).map(p => p.innerText).join('\n\n');
+	try {
+		let response = await fetch(url);
+		if (!response.ok) throw new Error`HTTP error ${response.status}`;
+		let parser = new DOMParser();
+		let dom = parser.parseFromString(await response.text(), 'text/html');
+		return Array.from(dom.querySelector('main').querySelectorAll('p')).map(p => p.innerText).join('\n\n');
+	} catch (e) {
+		return e.toString();
+	}
 }
 
 function cleanName(name) {
