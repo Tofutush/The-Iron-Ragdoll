@@ -4,6 +4,7 @@ const promptDiv = terminal.querySelector("#prompt");
 const inputDiv = terminal.querySelector("#input");
 
 let pwd = '~';
+let classifyInstalled = false;
 
 let username;
 let firstLine = true;
@@ -30,7 +31,7 @@ async function enterInput() {
 
 	if (firstLine) {
 		firstLine = false;
-		username = cleanName(input);
+		username = cleanName(input, 'guest');
 		if (username === 'tofutush' || username === 'root') username = 'very-funny';
 		promptDiv.innerHTML = `${username}@tiros:${pwd}$ `;
 		outputDiv.innerHTML = ` ________  ______  _______            ______    ______
@@ -116,7 +117,7 @@ TIROS is a custom build of Ubuntu. As a non-admin, you only have read permission
 		execute: $ => {
 			if ($[1] === 'username') {
 				if (!$[2]) return 'Error: no username specified.';
-				let name = cleanName($[2]);
+				let name = cleanName($[2], 'guest');
 				if (name === 'mss' && username !== 'mss') return 'Error: cannot elevate to administrator after logging in as non-admin.';
 				if (name === 'tofutush') return '倒　反　天　罡　？　？　？';
 				if (name === 'root') return 'Not funny.';
@@ -376,7 +377,13 @@ If the inspect command has a property chosen, that command will perform an impli
 	Usage: open <table> <record>
 The only tables that can do this are characters, stories, world, and gallery.
 	Example: open character sparky`;
-			// todo: add gallery data
+			if ($[1] === 'classify') return `CLASSIFY: your Swiss-Army Knife for all your secret needs.
+	Usage: classify <mode> <filename> [output] [-r/--remove]
+Classify features two modes: redact and unredact. Redact mode uses our advanced AI to know exactly what parts of the file should be redacted. Unredact mode merely reverses the redaction. Use the --remove flag to remove the original file and only keep the output.
+	Examples: classify redact secretfile.txt -r
+			  classify unredact redactedfile.secret${classifyInstalled ? '' : `
+
+Note: Classify is temporarily uninstalled from your machine, though this manual page was cached. Use apt install classify to reinstall it.`}`;
 			return `No manual entry for ${$[1]}.`;
 		}
 	},
@@ -440,6 +447,18 @@ ${username.slice(0, 9).padEnd(9, ' ')}   1084   pts/1 ps aux`;
 				return `USER         PID   TTY   CMD
 ${username.slice(0, 9).padEnd(9, ' ')}   1023   pts/1 stsh
 ${username.slice(0, 9).padEnd(9, ' ')}   1084   pts/1 ps`;
+		}
+	},
+	{
+		name: ['apt'],
+		execute: $ => {
+			if (username !== 'mss') return `apt: Permission denied.`;
+			if ($[1] !== 'install') return `Unknown command. Available commands:
+- install`;
+			if (!$[2]) return `Please specify a package name.`;
+			if ($[2] !== 'classify') return `Error: package "${$[2]}" not found.`;
+			classifyInstalled = true;
+			return `Package successfully installed.`;
 		}
 	}
 ];
@@ -531,14 +550,14 @@ async function fetchContent(url) {
 	}
 }
 
-function cleanName(name) {
+function cleanName(name, backup) {
 	return name.trim()
 		.replaceAll(' ', '-')
 		.replace(/[^a-zA-Z0-9\-]/g, '')
 		.replace(/[-]+/g, '-')
 		.replace(/^-/, '')
 		.replace(/-$/, '')
-		.substring(0, 30) || 'guest';
+		.substring(0, 30) || backup;
 }
 
 class Filterer {
