@@ -429,6 +429,13 @@ If no output filename is specified, default filenames inferred from the input fi
 			  classify unredact redactedfile.secret${classifyInstalled ? '' : `
 
 Note: Classify is temporarily uninstalled from your machine, though this manual page was cached. Use apt install classify to reinstall it.`}`;
+			if ($[1] === 'cd') return `CD: change directory.
+	Usage: cd [directory]
+If no directory is provided, you will be taken to your home directory.`;
+			if ($[1] === 'ls') return `LS: list contents of the current working directory.
+	Usage: ls [-a]
+This command can only list the contents of the current working directory. To view contents of another directory, switching into it first!
+The -a flag lists hidden files and directories as well.`;
 			return `No manual entry for ${$[1]}.`;
 		}
 	},
@@ -513,7 +520,7 @@ ${username.slice(0, 9).padEnd(9, ' ')}   1084   pts/1 ps`;
 				return;
 			};
 			let current = tildeToPath();
-			let newPath = new URL($[1], `file://${current}/`)
+			let newPath = new URL($[1], `file://${current === '/' ? '' : current}/`)
 				.pathname
 				.replace(`/home/${username}`, '~')
 				.replace(/(?<!^)\/$/, ''); // remove trailing slash
@@ -526,10 +533,12 @@ ${username.slice(0, 9).padEnd(9, ' ')}   1084   pts/1 ps`;
 		name: ['ls'],
 		execute: $ => {
 			let output = '';
+			if ($[1] && $[1] !== '-a') return `Error: ls only accepts one flag. Check the manual for more!`;
 			// folders
 			output += fileSystem[pwd].files
 				.filter(f => f.folder && ($[1] === '-a' || !f.hidden))
 				.map(f => f.name + '/\n'); // ok this requires explanation. this to add trailing slash folder indicator; and newline instead of join for convenience leading into files section
+			// then files
 			output += fileSystem[pwd].files
 				.filter(f => !f.folder && ($[1] === '-a' || !f.hidden))
 				.map(f => f.name).join('\n');
