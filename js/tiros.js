@@ -5,8 +5,10 @@ const inputDiv = terminal.querySelector("#input");
 
 // didnt wanna put this so high but damn declaration hoisting didnt work the way i thought they did...
 // you still got the challenge of obtaining these contents in the terminal yourself tho
+// oh and since youre here heres a bug of sorts i think i will consider a feature: due to the way this whole thing is written, if you pipe an output to a command thats not meant to be used as a pipe (filter is the only pipe command here... none of the other commands are meant to be pipes), the previous pipes all just get fucking ignored. you can try it with `i characters sparky | i gallery sparky-ref` — the output is exactly the same as just `i gallery sparky-ref`.
+// messages must be named after filenames & all filenames unique
 const messages = {
-	intern: `From: Intern
+	'message.redacted': `From: Intern
 To: ||Mentor||
 I hope this message finds you well and that I did not put it in the wrong directory.
 I have did as you said and ||redacted all the files on here. This message will be redacted after I post it too.|| Old files have been moved to /etc/archive. I will also uninstall classify, though to my knowledge the manual entry has a cache. I will look into clearing that.
@@ -27,12 +29,12 @@ let fileSystem = {
 	},
 	"~/.secret": {
 		files: [
-			{ name: "message.redacted", content: getMessage('intern', true) }
+			{ name: "message.redacted", content: getMessage('message.redacted', true) }
 		]
 	},
 	"/": {
 		files: [
-			{ name: "home", folder: true, },
+			{ name: "home", folder: true },
 			{ name: 'etc', folder: true }
 		]
 	},
@@ -434,10 +436,10 @@ If the inspect command has a property chosen, that command will perform an impli
 The only tables that can do this are characters, stories, world, and gallery.
 	Example: open character sparky`;
 			if ($[1] === 'classify') return `CLASSIFY: your Swiss-Army Knife for all your secret needs.
-	Usage: classify <mode> <filename> [output] [-r/--remove]
-Classify features two modes: redact and unredact. Redact mode uses our advanced AI to know exactly what parts of the file should be redacted. Unredact mode merely reverses the redaction. Use the --remove flag to remove the original file and only keep the output.
+	Usage: classify <mode> <filename> [output]
+Classify features two modes: redact and unredact. Redact mode uses our advanced AI to know exactly what parts of the file should be redacted. Unredact mode merely reverses the redaction.
 If no output filename is specified, default filenames inferred from the input filename will be used.
-	Examples: classify redact secretfile.txt -r
+	Examples: classify redact secretfile.txt
 			  classify unredact redactedfile.secret${classifyInstalled ? '' : `
 
 Note: Classify is temporarily uninstalled from your machine, though this manual page was cached. Use apt install classify to reinstall it.`}`;
@@ -559,10 +561,13 @@ ${username.slice(0, 9).padEnd(9, ' ')}   1084   pts/1 ps`;
 				nameSet = [...nameSet];
 				return `mss/\n${nameSet.join('/\n')}/`;
 			}
+			console.log(fileSystem[pwd].files);
+
 			// folders
 			output += fileSystem[pwd].files
 				.filter(f => f.folder && ($[1] === '-a' || !f.hidden))
-				.map(f => f.name + '/\n'); // ok this requires explanation. this to add trailing slash folder indicator; and newline instead of join for convenience leading into files section
+				.map(f => f.name + '/\n') // this to add trailing slash folder indicator; and newline instead of join for convenience leading into files section
+				.join('');
 			// then files
 			output += fileSystem[pwd].files
 				.filter(f => !f.folder && ($[1] === '-a' || !f.hidden))
@@ -579,6 +584,25 @@ ${username.slice(0, 9).padEnd(9, ' ')}   1084   pts/1 ps`;
 			if (file.folder) return `cat: ${$[1]}: Is a directory.`;
 			if (typeof file.content === 'function') return file.content();
 			return file.content;
+		}
+	},
+	{
+		name: ['classify'],
+		execute: $ => {
+			if (!$[1]) return `Please specify an action: redact or unredact?`;
+			if (!$[2]) return `Please specify an input file name!`;
+			let file = fileSystem[pwd].files.find(f => f.name.toLowerCase() === $[2]);
+			if (!file) return `Error: file "${$[2]}" not found.`;
+			if ($[1] === 'redact') return `Error: insufficient balance. Please contact your administrator and purchase more tokens.`;
+			if ($[1] === 'unredact') {
+				let filename = $[3] ? cleanName($[3], $[2] + '.unredacted') : $[2] + '.unredacted';
+				try {
+					let message = getMessage($[2], false);
+					fileSystem[pwd].files.push({ name: filename, content: message });
+				} catch (e) {
+					return `Error: file is not redacted in the first place!`;
+				}
+			}
 		}
 	}
 ];
