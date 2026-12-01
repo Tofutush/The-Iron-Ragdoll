@@ -32,10 +32,8 @@ let fileSystem = {
 	},
 	"/": {
 		files: [
-			{
-				name: "home",
-				folder: true,
-			}
+			{ name: "home", folder: true, },
+			{ name: 'etc', folder: true }
 		]
 	},
 	"/home": {
@@ -52,6 +50,11 @@ let fileSystem = {
 	'/etc': {
 		files: [
 			{ name: "archive", folder: true }
+		]
+	},
+	'/etc/archive': {
+		files: [
+			{ name: '' }
 		]
 	}
 }
