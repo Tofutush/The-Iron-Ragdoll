@@ -561,8 +561,6 @@ ${username.slice(0, 9).padEnd(9, ' ')}   1084   pts/1 ps`;
 				nameSet = [...nameSet];
 				return `mss/\n${nameSet.join('/\n')}/`;
 			}
-			console.log(fileSystem[pwd].files);
-
 			// folders
 			output += fileSystem[pwd].files
 				.filter(f => f.folder && ($[1] === '-a' || !f.hidden))
