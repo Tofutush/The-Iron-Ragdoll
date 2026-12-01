@@ -3,25 +3,34 @@ const outputDiv = terminal.querySelector("#output");
 const promptDiv = terminal.querySelector("#prompt");
 const inputDiv = terminal.querySelector("#input");
 
+// didnt wanna put this so high but damn declaration hoisting didnt work the way i thought they did...
+// you still got the challenge of obtaining these contents in the terminal yourself tho
+const messages = {
+	intern: `From: Intern
+To: ||Mentor||
+I hope this message finds you well and that I did not put it in the wrong directory.
+I have did as you said and ||redacted all the files on here. This message will be redacted after I post it too.|| Old files have been moved to /etc/archive. I will also uninstall classify, though to my knowledge the manual entry has a cache. I will look into clearing that.
+I understand that this machine will be used by civilians in the future, so ||I have ensured that the watchdog process|| cannot be killed, although I cannot ||figure out how to hide it from the ps aux command. Is it possible to change the name of the binary, or|| hide the username of the starter of the process? People might try to log in ||with a special username, such as "mss," "root," or "tofutush"|| and gain elevated permissions if no proper security measures are in place.
+Sincerely,
+Your apprentice.`,
+};
+
 let pwd = '~';
 let classifyInstalled = false;
 let fileSystem = {
 	"~": {
-		perm: true,
 		files: [
-			{ name: ".secret", folder: true, perm: true, hidden: true },
-			{ name: ".stsh_history", hidden: true, content: () => history.join('\n') },
+			{ name: ".secret", folder: true, hidden: true },
+			{ name: ".stsh_history", hidden: true, content: () => hist.join('\n') },
 			{ name: "README.md", content: `Welcome to the TIROS database! Type \`help\` to get started!` }
 		]
 	},
 	"~/.secret": {
-		perm: true,
 		files: [
-			{ name: "message.redacted", perm: true, content: `` }
+			{ name: "message.redacted", content: getMessage('intern', true) }
 		]
 	},
 	"/": {
-		perm: false,
 		files: [
 			{
 				name: "home",
@@ -35,19 +44,17 @@ let fileSystem = {
 		]
 	},
 	"/home/mss": {
+		perm: false,
 		files: [
 
 		]
+	},
+	'/etc': {
+		files: [
+			{ name: "archive", folder: true }
+		]
 	}
 }
-const messages = {
-	intern: `From: Intern
-To: ||Mentor||
-I hope this message finds you well and that I did not put it in the wrong directory.
-I have did as you said and ||redacted all the files on here, as well as uninstalled Classify. This message will be redacted after I posted it too||. I understand that this machine will be used by civilians in the future. I have ||ensured that the watchdog process cannot be killed,|| although I cannot ||figure out how to hide it from the ps aux command||. Is it possible to change the name of the binary?
-Sincerely,
-Your apprentice.`,
-};
 
 let username;
 let firstLine = true;
@@ -76,6 +83,10 @@ async function enterInput() {
 		firstLine = false;
 		username = cleanName(input, 'guest');
 		if (username === 'tofutush' || username === 'root') username = 'very-funny';
+		if (username !== 'mss') { // dont store mss to avoid dupes
+			let pastNames = localStorage.getItem('usernames');
+			localStorage.setItem('usernames', pastNames ? pastNames + ',' + username : username);
+		}
 		promptDiv.innerHTML = `${username}@tiros:${pwd}$ `;
 		outputDiv.innerHTML = ` ________  ______  _______            ______    ______
 /        |/      |/       \\          /      \\  /      \\
@@ -90,10 +101,8 @@ async function enterInput() {
 Hello, ${username}! ${username === 'mss' ? "What would you like to do today?" : "Type \"help\" to get started!"}
 `;
 	} else {
-		if (hist.length == 0 || hist[hist.length - 1] !== input) {
-			hist.push(input);
-			histIdx = hist.length;
-		}
+		if (hist.length == 0 || hist[hist.length - 1] !== input) hist.push(input);
+		histIdx = hist.length;
 		outputDiv.innerHTML += `<span class="colored">${username}@tiros:${pwd}$ </span>`;
 		if (input.trim() === '') return '';
 		let parsed = parseCommand(input.toLowerCase());
@@ -377,7 +386,7 @@ Columns marked with a * are guaranteed to be present on every record.`
 		}
 	},
 	{
-		name: ['man'],
+		name: ['man', 'manual'],
 		execute: $ => {
 			if (!$[1]) return `What manual page do you want?
 For example, try 'man man'.`;
@@ -395,11 +404,11 @@ Available configuration options:
 - username: Changes your username and home directory.
 - theme: Changes the theme color of your terminal. Accepted values are either hex codes or character names.
 	Example: set theme sparky; set theme #0cf; set username sparky`;
-			if ($[1] === 'tables') return `TABLES: list tables in database
+			if ($[1] === 'tables') return `TABLES: list tables in database.
 	Usage: tables [name]
 When used without arguments, outputs the list of tables within the database. With used with an argument, outputs the columns within the table.
 	Example: tables characters`;
-			if ($[1] === 'i' || $[1] === 'inspect') return `INSPECT: inspect a record
+			if ($[1] === 'i' || $[1] === 'inspect') return `INSPECT: inspect a record.
 	Usage: inspect <table> [record/*] [property/*]
 Retrieve the list of entries of a table, or the value of a property.
 When used with only a table, it outputs a list of all the records in the table. Then you can look through that list and pick what interests you, and add the name of tha record to the command to learn more about it! After that, you can also retrieve a specific property of that record.
@@ -408,7 +417,7 @@ Examples: i characters
 		  i characters sparky color
 Use a wildcard on the record argument to list every record in a table (e.g. \`i characters *\`, \`i stories *\`). This is meant to be combined with the filter pipe and cannot be used on its own. Use \`man filter\` to learn more.
 Use a wildcard on the property argument (e.g. \`i characters sparky *\`) to list all properties at once. You may see an "[object]" printed sometimes, and that means you'll have to inspect that property specifically to see its contents.`;
-			if ($[1] === 'f' || $[1] === 'filter') return `FILTER: filter records by conditions
+			if ($[1] === 'f' || $[1] === 'filter') return `FILTER: filter records by conditions.
 	Usage: inspect <table> * [property/*] | filter <property> [value] [-x/--exclude] [-s/--search]
 This is a pipe-only command and only works when the first command in the chain, inspect, has a wildcard in the records argument. Otherwise, there'd be nothing to filter!
 If no [value] is provided, the filter command will then filter for all records that have the <property>. If [value] is provided, it will filter for all records where the <property> is or includes the value. Examples:
@@ -434,8 +443,11 @@ Note: Classify is temporarily uninstalled from your machine, though this manual 
 If no directory is provided, you will be taken to your home directory.`;
 			if ($[1] === 'ls') return `LS: list contents of the current working directory.
 	Usage: ls [-a]
-This command can only list the contents of the current working directory. To view contents of another directory, switching into it first!
-The -a flag lists hidden files and directories as well.`;
+This command can only list the contents of the current working directory. To view contents of another directory, switch into it first!
+The -a flag will show hidden files and directories.`;
+			if ($[1] === 'cat') return `CAT: concatenate.
+	Usage: cat <filename>
+That was a lie. cat can only display the contents of one file. In the current directory, no less. All other arguments will be ignored.`;
 			return `No manual entry for ${$[1]}.`;
 		}
 	},
@@ -524,8 +536,10 @@ ${username.slice(0, 9).padEnd(9, ' ')}   1084   pts/1 ps`;
 				.pathname
 				.replace(`/home/${username}`, '~')
 				.replace(/(?<!^)\/$/, ''); // remove trailing slash
+			// special: /home
+			if (newPath.startsWith('/home/') && newPath !== '/home/mss') return `That was just a little easter eggs thing; you can't actually go in there. Sorry!`;
 			if (!fileSystem[newPath]) return `cd: ${newPath}: No such file or directory.`;
-			if (!fileSystem[newPath].perm && username !== 'mss') return `cd: ${newPath}: Permission denied.`;
+			if (fileSystem[newPath].perm === false && username !== 'mss') return `cd: ${newPath}: Permission denied.`;
 			pwd = newPath;
 		}
 	},
@@ -534,6 +548,14 @@ ${username.slice(0, 9).padEnd(9, ' ')}   1084   pts/1 ps`;
 		execute: $ => {
 			let output = '';
 			if ($[1] && $[1] !== '-a') return `Error: ls only accepts one flag. Check the manual for more!`;
+			// special: /home
+			if (pwd === '/home') {
+				let pastNames = localStorage.getItem('usernames');
+				let nameSet = new Set(pastNames ? pastNames.split(',').concat([username]) : [username]);
+				nameSet.delete('mss');
+				nameSet = [...nameSet];
+				return `mss/\n${nameSet.join('/\n')}/`;
+			}
 			// folders
 			output += fileSystem[pwd].files
 				.filter(f => f.folder && ($[1] === '-a' || !f.hidden))
@@ -543,6 +565,17 @@ ${username.slice(0, 9).padEnd(9, ' ')}   1084   pts/1 ps`;
 				.filter(f => !f.folder && ($[1] === '-a' || !f.hidden))
 				.map(f => f.name).join('\n');
 			return output;
+		}
+	},
+	{
+		name: ['cat'],
+		execute: $ => {
+			if (!$[1]) return `What file would you like to view?`;
+			let file = fileSystem[pwd].files.find(f => f.name.toLowerCase() === $[1]);
+			if (!file) return `cat: ${$[1]}: No such file or directory.`;
+			if (file.folder) return `cat: ${$[1]}: Is a directory.`;
+			if (typeof file.content === 'function') return file.content();
+			return file.content;
 		}
 	}
 ];
@@ -646,7 +679,7 @@ function cleanName(name, backup) {
 
 function getMessage(name, redacted) {
 	if (!messages[name]) throw new Error(`msg ${name} not found`);
-	if (redacted) return messages[name].replaceAll(/\|\|[^\|]+\|\|/g, '█');
+	if (redacted) return messages[name].replaceAll(/\|\|[^\|]+\|\|/g, match => '█\u200B'.repeat(match.length));
 	else return messages[name].replaceAll('||', '');
 }
 
