@@ -5,6 +5,49 @@ const inputDiv = terminal.querySelector("#input");
 
 let pwd = '~';
 let classifyInstalled = false;
+let fileSystem = {
+	"~": {
+		perm: true,
+		files: [
+			{ name: ".secret", folder: true, perm: true, hidden: true },
+			{ name: ".stsh_history", hidden: true, content: () => history.join('\n') },
+			{ name: "README.md", content: `Welcome to the TIROS database! Type \`help\` to get started!` }
+		]
+	},
+	"~/.secret": {
+		perm: true,
+		files: [
+			{ name: "message.redacted", perm: true, content: `` }
+		]
+	},
+	"/": {
+		perm: false,
+		files: [
+			{
+				name: "home",
+				folder: true,
+			}
+		]
+	},
+	"/home": {
+		files: [
+			{ name: "mss", folder: true }
+		]
+	},
+	"/home/mss": {
+		files: [
+
+		]
+	}
+}
+const messages = {
+	intern: `From: Intern
+To: ||Mentor||
+I hope this message finds you well and that I did not put it in the wrong directory.
+I have did as you said and ||redacted all the files on here, as well as uninstalled Classify. This message will be redacted after I posted it too||. I understand that this machine will be used by civilians in the future. I have ||ensured that the watchdog process cannot be killed,|| although I cannot ||figure out how to hide it from the ps aux command||. Is it possible to change the name of the binary?
+Sincerely,
+Your apprentice.`,
+};
 
 let username;
 let firstLine = true;
@@ -301,7 +344,8 @@ Columns marked with a * are guaranteed to be present on every record.`
 				return `Error: filter requires a piped inspect with a wildcard record. Example: inspect characters * | filter tag coastline`;
 			return previous.filter($.slice(1));
 		}
-	}, {
+	},
+	{
 		name: ['open'],
 		execute: $ => {
 			if (!$[2]) return `Error: record must be specified.`;
@@ -380,6 +424,7 @@ The only tables that can do this are characters, stories, world, and gallery.
 			if ($[1] === 'classify') return `CLASSIFY: your Swiss-Army Knife for all your secret needs.
 	Usage: classify <mode> <filename> [output] [-r/--remove]
 Classify features two modes: redact and unredact. Redact mode uses our advanced AI to know exactly what parts of the file should be redacted. Unredact mode merely reverses the redaction. Use the --remove flag to remove the original file and only keep the output.
+If no output filename is specified, default filenames inferred from the input filename will be used.
 	Examples: classify redact secretfile.txt -r
 			  classify unredact redactedfile.secret${classifyInstalled ? '' : `
 
@@ -427,8 +472,7 @@ Note: Classify is temporarily uninstalled from your machine, though this manual 
 	{
 		name: ['pwd'],
 		execute: $ => {
-			if (pwd === '~') return `/home/${username}`;
-			return pwd;
+			return tildeToPath();
 		}
 	},
 	{
@@ -459,6 +503,37 @@ ${username.slice(0, 9).padEnd(9, ' ')}   1084   pts/1 ps`;
 			if ($[2] !== 'classify') return `Error: package "${$[2]}" not found.`;
 			classifyInstalled = true;
 			return `Package successfully installed.`;
+		}
+	},
+	{
+		name: ['cd'],
+		execute: $ => {
+			if (!$[1]) {
+				pwd = '~';
+				return;
+			};
+			let current = tildeToPath();
+			let newPath = new URL($[1], `file://${current}/`)
+				.pathname
+				.replace(`/home/${username}`, '~')
+				.replace(/(?<!^)\/$/, ''); // remove trailing slash
+			if (!fileSystem[newPath]) return `cd: ${newPath}: No such file or directory.`;
+			if (!fileSystem[newPath].perm && username !== 'mss') return `cd: ${newPath}: Permission denied.`;
+			pwd = newPath;
+		}
+	},
+	{
+		name: ['ls'],
+		execute: $ => {
+			let output = '';
+			// folders
+			output += fileSystem[pwd].files
+				.filter(f => f.folder && ($[1] === '-a' || !f.hidden))
+				.map(f => f.name + '/\n'); // ok this requires explanation. this to add trailing slash folder indicator; and newline instead of join for convenience leading into files section
+			output += fileSystem[pwd].files
+				.filter(f => !f.folder && ($[1] === '-a' || !f.hidden))
+				.map(f => f.name).join('\n');
+			return output;
 		}
 	}
 ];
@@ -558,6 +633,16 @@ function cleanName(name, backup) {
 		.replace(/^-/, '')
 		.replace(/-$/, '')
 		.substring(0, 30) || backup;
+}
+
+function getMessage(name, redacted) {
+	if (!messages[name]) throw new Error(`msg ${name} not found`);
+	if (redacted) return messages[name].replaceAll(/\|\|[^\|]+\|\|/g, '█');
+	else return messages[name].replaceAll('||', '');
+}
+
+function tildeToPath() {
+	return pwd.replace('~', `/home/${username}`);
 }
 
 class Filterer {
