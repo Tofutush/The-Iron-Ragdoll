@@ -49,6 +49,8 @@ As for formal and informal, I hope you know when to use which because I sure as 
 | 3rd (people)    | سا       | سۇ     |
 | 3rd (things)    | كا       | كۇ     |
 
+Question pronouns can be found [here](#questions).
+
 ### Unit nouns
 
 Most, if not all, nouns are uncountable in the English sense. For English uncountable nouns, you can specify quantity with a unit noun, like the "cup" in "two cups of water." In Bauhinian, all (or most, who knows) nouns are like that. Each noun will have one or more unit nouns applicable to them.
@@ -162,7 +164,58 @@ If you need to modify the sentences above with, say, [evidentiality or epistemic
 
 (See also: [objective](#objective))
 
+By adding ڤا to a noun, it basically means "to" that noun, and can function as an indirect object. This is used in a wide variety of ways.
+
+1. Indirect object
+
+| English                 | سەث |
+| ----------------------- | --- |
+| I gave the book to her. |     |
+| I talked to her.        |     |
+
+2. Location
+
+| English               | سەث |
+| --------------------- | --- |
+| I went to the market. |     |
+
 #### From
+
+Add زې to a noun and it starts meaning "from" that noun. It can also be used in a wide variety of ways.
+
+1. Good old "from"
+
+| English                     | سەث |
+| --------------------------- | --- |
+| I received a gift from her. |     |
+
+2. Location
+
+| English                  | سەث |
+| ------------------------ | --- |
+| I came back from school. |     |
+
+3. Comparison
+
+| English                         | سەث |
+| ------------------------------- | --- |
+| Nightsun is taller than Sparky. |     |
+
+#### At
+
+Add با to a noun and you get the "at."
+
+1. Location
+
+| English             | سەث |
+| ------------------- | --- |
+| I'm at Sugarcane's. |     |
+
+2. Time
+
+| English           | سەث |
+| ----------------- | --- |
+| It's ten o'clock. |     |
 
 ## Verbs
 
@@ -237,7 +290,24 @@ Evidentiality and epistemic modality are both still required (and omittable) whe
 
 ### Infinitive / verbal nouns
 
-Simply add ىش to the end. It becomes a noun that functions like any other noun.
+Simply add ىش to the end. It becomes a noun that functions like any other noun. It can also be used as infinitive.
+
+| English                    | سەث |
+| -------------------------- | --- |
+| I like to dance.           |     |
+| She ordered me to kneel.   |     |
+| I warned her to stay away. |     |
+
+#### Objective
+
+(Not to be confused with [object](#object))
+
+By adding the suffix for [to](#to) to a verbal noun, it becomes an attribute that describes the goal, target, or objective of an action.
+
+| English                         | سەث |
+| ------------------------------- | --- |
+| I worked hard to reach my goal. |     |
+| I stopped to take a break.      |     |
 
 ### Stuff you don't use verbs for
 
@@ -266,6 +336,17 @@ Imperative is an adverb (or adjective, since those are one and the same) essenti
 | Asking normally                            |     |
 | Asking a superior for a favor or something |     |
 
+### Relative clauses
+
+Relative clauses are a type of attribute that is a sentence instead of a word. Stuff like "the man wearing red clothes," "the restaurant you mentioned yesterday." Relative clauses are formed *before* the noun they're describing, separated by the [linking particle](#linking-particle) دې.
+
+| English                                                 | سەث                                             |
+| ------------------------------------------------------- | ----------------------------------------------- |
+| The bald man wearing a red shirt is over there.         | (shirt-p red wear-sh de man bald there-ba-tais) |
+| The kid who is playing badminton took a drink of water. | (badminton-p play-sh de kid water drink)        |
+
+Another kind of relative clause is sentences replacing the subject or object: "who I am will surprise you," "you'll never know what I saw." In this case, they are expressed in another way: "The person that I am (or the job I do, the position I'm in, even the person my father is) will surprise you." "You'll never know the thing (or person) I saw." This just turns this construction into the same structure as the one above. Convenient!
+
 ## Conjunctions
 
 I love a good run-on. Anyway, here are some.
@@ -285,16 +366,27 @@ Stuff like if / then, although / but. These are just conjunctions. They're compl
 | Although         |     | But                  |     |
 | Or (can be both) |     | Xor (cannot be both) |     |
 
-One thing about clauses here is that for the pairs, like if / then and because / so, there's a leading clause (the one created by "if" and "because") and a subordinate clause (the one created by "then" and "so.") If the leading clause precedes the subordinate clause, the leading conjunction can be omitted, but they can both be present (as contrasted with English). If the leading is after the subordinate, *only* the leading one should be present. To illustrate:
+One thing about clauses here is that for the pairs, like if / then and because / so, there's a leading clause (the one created by "if" and "because") and a subordinate clause (the one created by "then" and "so.") The leading and subordinate classes can be of any order. Regardless of the order they're in, the *first* conjunction can be omitted while the *second* cannot. To illustrate:
 
 | Sentence                                              | Valid in Bauhinian? |
 | ----------------------------------------------------- | ------------------- |
 | ==Because== the weather is bad, ==so== I stay inside. | Yes.                |
 | The weather is bad, ==so== I stay inside.             | Yes.                |
 | ==Because== the weather is bad, I stay inside.        | No.                 |
-| ==So== I stay inside, ==because== the weather is bad. | No.                 |
+| ==So== I stay inside, ==because== the weather is bad. | Yes.                |
 | I stay inside, ==because== the weather is bad.        | Yes.                |
 | ==So== I stay inside, the weather is bad.             | No.                 |
+
+#### Are these "clauses"?
+
+For these, I got too lazy to think about it so you literally just append a whole-nother sentence after the first. Not fancy but works.
+
+| English                                                | سەث |
+| ------------------------------------------------------ | --- |
+| Sparky told me that the stock prices went down.        |     |
+| Animus warned Sparky that she shouldn't cause trouble. |     |
+
+Note the difference between this and using quotes.
 
 ## Derivations
 
@@ -302,15 +394,30 @@ Or, how to turn a type of word into another!
 
 ### Verb to noun
 
-#### Objective
-
-(Not to be confused with [object](#object))
-
-By adding the suffix for [to](#to) to a verbal noun, it becomes an attribute that describes the goal, target, or objective of an action.
-
-| English                         | سەث |
-| ------------------------------- | --- |
-| I worked hard to reach my goal. |     |
-| I stopped to take a break.      |     |
+That's ىش, the [verbal noun](#infinitive-verbal-noun) suffix!
 
 ### Noun to other noun
+
+## Questions
+
+| Stand-in | سەث | Word  | سەث |
+| -------- | --- | ----- | --- |
+| Thing    |     | What  |     |
+| Person   |     | Who   |     |
+| Location |     | Where |     |
+| Time     |     | When  |     |
+| Cause    |     | Why   |     |
+| Method   |     | How   |     |
+
+For a normal inquiry, just substitute in a question pronoun and turn the period into a question mark!
+
+As for the special "requesting information" construction, IDFK
+
+## Negation
+
+Wow, you'd think this section would be higher. But IDK what to say here. Just put "no" (يو) as an attribute to the part you want to negate. I'll deal with complications when I think of any.
+
+| English                              | سەث |
+| ------------------------------------ | --- |
+| I didn't talk to her.                |     |
+| What Sparky ate is not the curtains. |     |
