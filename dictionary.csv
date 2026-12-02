@@ -9,7 +9,7 @@ wesdeivya,proper n.,Westavia,ۋەسدەيڤيا
 morland,proper n.,Moreland,مورلاند
 silvandya,proper n.,Sylvandia,سىلڤانديا
 ,,,
-berlën,adj.,sparkly,بەرلېن
+berlën,att.,sparkly,بەرلېن
 eptanas,n.,excellence,ئەپتاناس
 ,,,
 xokksa,proper n.,God,خوككسا
@@ -75,12 +75,18 @@ fu,unit n.,unit noun for animate nouns,فۇ
 ,,,
 -nan,suffix,subject marking,-ـنان
 -ip,suffix,object marking,-ـىپ
+-ba,suffix,"""to"" marking",-ـبا
+-zë,suffix,"""from"" marking",-ـزې
+,,,
+-ish,suffix,verbal noun suffix,-ـىش
 ,,,
 lë,conj.,and,لې
 dë,part.,genitive linker,دې
 -ta,suffix,"genitive marking, i.e. 's",-ـتا
-ga,exclam.,yes,گا
-yo,exclam.,no,يو
+ga,att.,"yes, indeed",گا
+yo,att.,"no, not",يو
+gak,exclam.,yes,گاك
+yop,exclam.,no,يوپ
 ,,,
 mama,n.,mom,ماما
 papa,n.,dad,پاپا
