@@ -51,7 +51,7 @@ The kids figured out that they left the nuke in the basement to get picked up to
 
 They arrived near the abandoned house at midnight. Sparky brought a cart. She and Firecrackers went down to get the nuke out, while Sky and Qibli stood watch outside.
 
-Though it was August, the night was still chilly, and Sky was in his pajamas. Qibli tried casting a warmth spell on him, but it didn't work.
+Though it was Jasmine month, the night was still chilly, and Sky was in his pajamas. Qibli tried casting a warmth spell on him, but it didn't work.
 
 Eventually Sparky and Firecrackers came back up with the nuke. It was then when they noticed they didn't know where to actually *put* the nuke now that they stole it.
 

@@ -49,7 +49,7 @@ The turning point for Sundew was when Ember didn't allow her to go to college. H
 
 - See also: [The Occupation](/stories/the-occupation/)
 
-The years around 2019 were a time of turmoil for Westavia. Terrorists were swarming the nation, launching attacks on civilians who weren't prepared and could not fight back. In March, a market in Area 29 suffered an attack where a bunch of thugs with knives and sticks rained themselves down on merchants and buyers. They had a multitude of personal reasons, but they all shared a common despise for the Westavian government. After the attack, they fled west according to plan.
+The years around 2019 were a time of turmoil for Westavia. Terrorists were swarming the nation, launching attacks on civilians who weren't prepared and could not fight back. In Cotton month, a market in Area 29 suffered an attack where a bunch of thugs with knives and sticks rained themselves down on merchants and buyers. They had a multitude of personal reasons, but they all shared a common despise for the Westavian government. After the attack, they fled west according to plan.
 
 Towards a nameless little village on the outskirts of Area 29.
 

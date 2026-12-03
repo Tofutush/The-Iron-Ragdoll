@@ -22,25 +22,26 @@ for (let z = 0; z < characters.length; z++) {
 		}
 	}
 }
-let year = [
-	['January', 31],
-	['February', 28],
-	['March', 31],
-	['April', 30],
-	['May', 31],
-	['June', 30],
-	['July', 31],
-	['August', 31],
-	['September', 30],
-	['October', 31],
-	['November', 30],
-	['December', 31]
+const year = [
+	['Jan', 31, 'Plum'],
+	['Feb', 28, 'Hibiscus'],
+	['Mar', 31, 'Cotton'],
+	['Apr', 30, 'Peony'],
+	['May', 31, 'Phoenix'],
+	['Jun', 30, 'Lotus'],
+	['Jul', 31, 'Lily'],
+	['Aug', 31, 'Jasmine'],
+	['Sep', 30, 'Orchid'],
+	['Oct', 31, 'Azalea'],
+	['Nov', 30, 'Chrysanthemum'],
+	['Dec', 31, 'Bauhinia']
 ];
 let dates = [];
 for (let z = 0; z < 12; z++) {
 	let month = {
 		name: year[z][0],
-		days: []
+		days: [],
+		bhname: year[z][2]
 	};
 	// actual month
 	for (let x = 0; x < year[z][1]; x++) {

@@ -37,6 +37,10 @@ During the Bauhinian revolution, most of them defended the emperor to the death,
 
 ## Famous figures
 
+### Emperor Bauhinia
+
+The founder of the Bauhinian Empire. His birth year is set to Year 1.
+
 ### Emperor Lilypad
 
 One of the most famous and influential Emperors in history who brought unprecedented prosperity to the Empire, Lilypad was the one who moved the Empire's capital to Flower City and ordered the construction of the [Bauhinia Tower](/world/bauhinia/bauhinia-tower/).

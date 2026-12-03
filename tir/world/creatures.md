@@ -24,4 +24,8 @@ The age range of a tadlet is typically 5 months, regardless of the kind of creat
 
 In [Bauhinia](/world/bauhinia/), all kids are required to keep a tadlet as a part of their third grade curriculum.
 
+## Jackalope
+
+Jackalopes are a thing. So are normal rabbits. Yeah. That's it.
+
 [^1]: How do you know I just got these numbers off the top of my head?

@@ -65,7 +65,7 @@ Many normal nouns, especially that of containers, such as "cup," "bottle," or "s
 | Blocks (blocky stuff)                 |     |
 | Lumps (half-solid stuff, like yogurt) |     |
 
-Example usage: <span dir="rtl">پان فۇ چۇكا</span> (three people).
+Example usage: پان فۇ چۇسا (three people).
 
 Some unit nouns describe quantity.
 
@@ -131,9 +131,9 @@ To mark the subject. This is usually omitted, but it's نان for anyone who car
 
 To mark the object, i.e. the direct object of a verb. "I eat apples." The apple should be in the accusative case: ىپ.
 
-| English       | سەث        |
+| English       | سەث                     |
 | ------------- | ----------------------- |
-| I eat apples. | ۋا سەيتىنۇ==پ== ئومنوم. |
+| I eat apples. | ۋا سەيتىنى==پ== ئومنوم. |
 
 There is no passive voice. To create the same effect, just omit the subject and keep the object and verb.
 
@@ -216,6 +216,8 @@ Add با to a noun and you get the "at."
 | English           | سەث |
 | ----------------- | --- |
 | It's ten o'clock. |     |
+
+#### With
 
 ## Verbs
 
