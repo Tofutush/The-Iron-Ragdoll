@@ -5,6 +5,11 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-02
+
+- New trivia: [zodiac](/world/trivia/#zodiac);
+- [Months](/world/calendar/) also have fancy names now;
+
 ## 2026-11-28
 
 - Added `sparrow view source.png`, `sparrow starlight unhealthy.png`;

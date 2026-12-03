@@ -24,7 +24,7 @@ Some students were dragging huge suitcases around, the wheels bouncing on top of
 
 A traffic police officer guided us over the pedestrian crossing, and we safely made it to the front gate. It was a large campus, surrounded by barbed wires mounted on gray walls. Tall, foreboding buildings loomed down at us, with barred windows and paint peeling off. I lived in Flower City my whole life and I must've passed this building many times, but it had never occurred to me that this place was a school.
 
-A tall girl with a long ponytail stood in front of the open gate, holding a sign that said "NEW STUDENTS WELCOME." Her ears were black, instead of the usual white; and with her thin face and yellow eyes, she looked like a cat.
+A tall girl with a long ponytail stood in front of the open gate, holding a cardboard sign that said "NEW STUDENTS WELCOME." Her ears were black, instead of the usual white; and with her thin face and yellow eyes, she looked like a cat.
 
 We walked over and she eagerly waved at us. "Hello! Are you seventh graders?"
 
@@ -40,4 +40,10 @@ Jewel's hand traced down the list of names on the clipboard until she arrived at
 
 To the right was a small garden with some basic shrubs and benches with a tree in the middle that was probably a bauhinia tree. A row of classroom doors faced the garden, and we quickly found class five at the very end.
 
-The classroom was only half-filled.
+The door was open. Sugarcane walked in without hesitation, and I quickly followed.
+
+It was dimly-lit, with floor tiles that had probably once been white. Posters on the wall bore portraits of famous ancient people and their quotes, but they were too faded to read. Unusually clean spots on the windows outlined the stickers that had been torn off and the residual rubbed clean. At the front, the teacher's desk sat on an elevated platform, where a huge stack of boxes lay, presumably textbooks, waiting to be handed out. The blackboard hung on the wall, the bottom groove caked in chalk dust. The projector screen was retracted, leaving the default blue screen blasted straight onto the blackboard.
+
+Forty or so wiggly, rusted desks cramped into the small space, and some kids were already sitting in them. Some lifted their heads as we walked in, but their interests faded when they realized we were only fellow students, not the teacher.
+
+Sugarcane walked over to her favorite spot in every classroom — the front and center. She pulled the chairs out for both of us, the metal making an awful squeaky sound against the floor.

@@ -22,7 +22,7 @@ categories:
   <dt>Capital</dt>
   <dd><a href="/world/bauhinia/flower-city/">Flower City</a></dd>
   <dt>National day</dt>
-  <dd>February 24<sup>th</sup></dd>
+  <dd>24<sup>th</sup> Hibiscus month</dd>
   <dt>Symbol</dt>
   <dd>The bauhinia flower</dd>
   <dt>Currency</dt>
