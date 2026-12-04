@@ -5,6 +5,10 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-03
+
+- Realized I never published the [Bauhinian Empire](/world/bauhinian-empire/)…
+
 ## 2026-12-02
 
 - New trivia: [zodiac](/world/trivia/#zodiac);

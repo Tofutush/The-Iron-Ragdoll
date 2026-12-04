@@ -34,16 +34,12 @@ I nodded.
 
 "Harmony and Sugarcane," Sugarcane answered.
 
-Jewel's hand traced down the list of names on the clipboard until she arrived at ours. "Harmony… Sugarcane. You're both in class five! That would be at the very right side of that building, on the first floor. Walk in and turn right. You'll see the sign."
+"Spy school!" I asked.
+
+"Um hm! It's what we all call this place." Jewel's hand traced down the list of names on the clipboard until she arrived at ours. "Harmony… Sugarcane. You're both in class five! That would be at the very right side of that building, on the first floor. Walk in and turn right. You'll see the sign."
 
 "Thanks!" I said as Jewel waved us goodbye.
 
 To the right was a small garden with some basic shrubs and benches with a tree in the middle that was probably a bauhinia tree. A row of classroom doors faced the garden, and we quickly found class five at the very end.
 
 The door was open. Sugarcane walked in without hesitation, and I quickly followed.
-
-It was dimly-lit, with floor tiles that had probably once been white. Posters on the wall bore portraits of famous ancient people and their quotes, but they were too faded to read. Unusually clean spots on the windows outlined the stickers that had been torn off and the residual rubbed clean. At the front, the teacher's desk sat on an elevated platform, where a huge stack of boxes lay, presumably textbooks, waiting to be handed out. The blackboard hung on the wall, the bottom groove caked in chalk dust. The projector screen was retracted, leaving the default blue screen blasted straight onto the blackboard.
-
-Forty or so wiggly, rusted desks cramped into the small space, and some kids were already sitting in them. Some lifted their heads as we walked in, but their interests faded when they realized we were only fellow students, not the teacher.
-
-Sugarcane walked over to her favorite spot in every classroom — the front and center. She pulled the chairs out for both of us, the metal making an awful squeaky sound against the floor.

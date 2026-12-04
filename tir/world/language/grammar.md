@@ -417,9 +417,10 @@ As for the special "requesting information" construction, IDFK
 
 ## Negation
 
-Wow, you'd think this section would be higher. But IDK what to say here. Just put "no" (يو) as an attribute to the part you want to negate. I'll deal with complications when I think of any.
+Wow, you'd think this section would be higher. But IDK what to say here. Just put "not" (يو) as an attribute to the part you want to negate. I'll deal with complications when I think of any.
 
 | English                              | سەث |
 | ------------------------------------ | --- |
 | I didn't talk to her.                |     |
 | What Sparky ate is not the curtains. |     |
+| You shouldn't do that.               |     |
