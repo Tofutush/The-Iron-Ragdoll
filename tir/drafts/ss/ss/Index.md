@@ -13,6 +13,7 @@ longform:
     - - the walk
       - in the classroom
       - secret textbook
+      - politics class
     - mission assign
     - first meeting
     - bauhinia tower

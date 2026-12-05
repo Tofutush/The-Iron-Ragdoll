@@ -24,4 +24,14 @@ After most of us were done organizing our books, Sky strode back to the front of
 
 "Confidentiality is something to be treated with utmost seriousness," Sky said. "Something you consider mundane and normal may provide valuable insight to our enemies."
 
-The boy nodded and buried his hands in his thick, fluffy hair, obviously not expecting his joke to be taken so seriously.
+The boy nodded and buried his hands in his thick, fluffy hair, obviously not expecting his joke to be taken so seriously. "Okay," he muttered.
+
+"I will hand these out now. When you receive your copy, please read the cover. Do not flip it open until I say you can."
+
+When my copy landed on my desk, I saw that aside from the giant "confidential," there was a block of smaller text underneath. Scary words spoke of fines and imprisonment to be brought upon any unauthorized personnel who laid eyes upon its contents.
+
+Sky returned to the front, straightened out his uniform coat, steadied his hat, and announced, "Grade seven class five of the Middle School for Young Officers in Training Affiliated to the Ministry of State Security of the Republic of Bauhinia, you are now authorized to view the contents of the Tradecraft textbook."
+
+The bell rung. Sky took a bow.
+
+"Next period is politics. I'll be in my office on the fourth floor if you have any questions."
