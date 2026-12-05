@@ -43,7 +43,7 @@ topToc: true
 <script src="/js/popper.min.js"></script>
 <script src="/js/tippy-bundle.umd.min.js"></script>
 <script>
-tippy.setDefaultProps({duration: 200});
+tippy.setDefaultProps({duration: 200, interactive: true});
 tippy('.bday', {
   content: ref => ref.getAttribute('data-tooltip'),
   placement: 'bottom'

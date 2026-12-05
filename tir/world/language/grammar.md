@@ -88,12 +88,12 @@ The suffix تا is used on the possessor, and a corresponding suffix on the poss
 
 See how patterned it is?? Aside from the 1st-person where the ۋ got replaced with م. Let's do some examples.
 
-| English                           | سەث                                                                                                                                                                                         |
-| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| My apple                          | سەيتىن==ىم== ۋا==تا==                                                                                                                                                                       |
-| My apple (with the owner omitted) | سەيتىن==ىم==                                                                                                                                                                                |
-| The tree's apple                  | سەيتىن==ىك== ذام==تا==                                                                                                                                                                      |
-| Bauhinian language                | سەث==ىس== لا باۋھىنيا==تا==                                                                                                                                                                 |
+| English                           | سەث                                                                                                                                                                                                                       |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| My apple                          | سەيتىن==ىم== ۋا==تا==                                                                                                                                                                                                     |
+| My apple (with the owner omitted) | سەيتىن==ىم==                                                                                                                                                                                                              |
+| The tree's apple                  | سەيتىن==ىك== ذام==تا==                                                                                                                                                                                                    |
+| Bauhinian language                | سەث==ىس== لا باۋھىنيا==تا==                                                                                                                                                                                               |
 | Sparky's gun                      | <span class="gloss gun">پاذۇ</span>==<span class="gloss possessed-3p">س</span>== <span class="gloss personal-art">ئا</span> <span class="gloss very-sparkly">بەربەرلېن</span>==<span class="gloss possessive">تا</span>== |
 
 > [!note]+
@@ -428,7 +428,7 @@ Wow, you'd think this section would be higher. But IDK what to say here. Just pu
 <script src="/js/popper.min.js"></script>
 <script src="/js/tippy-bundle.umd.min.js"></script>
 <script>
-tippy.setDefaultProps({duration: 200});
+tippy.setDefaultProps({duration: 200, interactive: true});
 tippy('.gun', {content: 'gun'});
 tippy('.very-sparkly', {content: 'very sparkly'});
 tippy('.personal-art', {content: 'personal art.'});

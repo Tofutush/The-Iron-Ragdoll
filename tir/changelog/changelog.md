@@ -5,6 +5,10 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-05
+
+- Started using new tooltip library, Tippy.js;
+
 ## 2026-12-03
 
 - Realized I never published the [Bauhinian Empire](/world/bauhinian-empire/)…
