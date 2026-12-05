@@ -655,7 +655,7 @@ th.sortable {
 	}
 }
 
-.tooltip {
+/* .tooltip {
 	position: relative;
 
 	& .tooltip-text {
@@ -694,6 +694,36 @@ span.tooltip {
 	&:hover {
 		text-decoration-color: var(--c);
 	}
+} */
+
+.gloss {
+	transition: background-color .2s;
+	border-radius: 4px;
+
+	&:hover {
+		background-color: #0cf4;
+	}
+}
+
+.tippy-box {
+	background-color: #000;
+	color: var(--off-white);
+}
+
+.tippy-box[data-placement^='top']>.tippy-arrow::before {
+	border-top-color: #000;
+}
+
+.tippy-box[data-placement^='bottom']>.tippy-arrow::before {
+	border-bottom-color: #000;
+}
+
+.tippy-box[data-placement^='left']>.tippy-arrow::before {
+	border-left-color: #000;
+}
+
+.tippy-box[data-placement^='right']>.tippy-arrow::before {
+	border-right-color: #000;
 }
 
 .box-nav,
