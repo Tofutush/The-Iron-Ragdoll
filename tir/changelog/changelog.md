@@ -5,6 +5,12 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-06
+
+- Finally fixed that ugly height discrepancy between Arabic and Latin text on Gecko browsers (like Firefox);
+	- This only affected Gecko; Chromium had always worked fine;
+	- See the difference on [Moonflower](/characters/moonflower/)'s page;
+
 ## 2026-12-05
 
 - Started using new tooltip library, Tippy.js;
