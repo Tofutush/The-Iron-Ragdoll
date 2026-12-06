@@ -88,13 +88,13 @@ The suffix تا is used on the possessor, and a corresponding suffix on the poss
 
 See how patterned it is?? Aside from the 1st-person where the ۋ got replaced with م. Let's do some examples.
 
-| English                           | سەث                                                                                                                                                                                                                                                       |
-| --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| My apple                          | <span class="tippy-group"><span data-gloss="apple">سەيتىن</span>==<span data-gloss="1p possessive">ىم</span>== <span data-gloss="I">ۋا</span>==<span data-gloss="possessive">تا</span>==</span>                                                           |
-| My apple (with the owner omitted) | <span class="tippy-group"><span data-gloss="apple">سەيتىن</span>==<span data-gloss="1p possessive">ىم</span>==</span>                                                                                                                                     |
-| The tree's apple                  | سەيتىن==ىك== ذام==تا==                                                                                                                                                                                                                                    |
-| Bauhinian language                | سەث==ىس== لا باۋھىنيا==تا==                                                                                                                                                                                                                               |
-| Sparky's gun                      | <span class="tippy-group"><span data-gloss="gun">پاذۇ</span>==<span data-gloss="3p possessed">س</span>== <span data-gloss="personal article">ئا</span> <span data-gloss="very sparkly">بەربەرلېن</span>==<span data-gloss="possessive">تا</span>==</span> |
+| English                           | سەث                                                                                                                                                                                                                                                              |
+| --------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| My apple                          | <span class="tippy-group"><span data-gloss="apple">سەيتىن</span>==<span data-gloss="1p possessed">ىم</span>== <span data-gloss="I">ۋا</span>==<span data-gloss="possessive">تا</span>==</span>                                                                   |
+| My apple (with the owner omitted) | <span class="tippy-group"><span data-gloss="apple">سەيتىن</span>==<span data-gloss="1p possessed">ىم</span>==</span>                                                                                                                                             |
+| The tree's apple                  | <span class="tippy-group"><span data-gloss="apple">سەيتىن</span>==<span data-gloss="3p things possessed">ىك</span>== <span data-gloss="tree">ذام</span>==<span data-gloss="possessive">تا</span>==</span>                                                        |
+| Bauhinian language                | <span class="tippy-group"><span data-gloss="language">سەث</span>==<span data-gloss="3p people possessed">ىس</span>== <span data-gloss="proper article">لا</span> <span data-gloss="bauhinia">باۋھىنيا</span>==<span data-gloss="possessive">تا</span>==</span>   |
+| Sparky's gun                      | <span class="tippy-group"><span data-gloss="gun">پاذۇ</span>==<span data-gloss="3p people possessed">س</span>== <span data-gloss="personal article">ئا</span> <span data-gloss="very sparkly">بەربەرلېن</span>==<span data-gloss="possessive">تا</span>==</span> |
 
 > [!note]+
 > Note that the suffixes for 1st person usually end with "m," while the ones for 2nd person informal usually end with "n." They are quite similar and may get mixed up often which isn't good, but I feel a magical spiritual connection from the letter "m" to the sense of self and the letter "n" to the sense of the other. That or I'm just making a Uyghurche clone because it's the only agglutinative language I know shit about. Regardless, Bauhinian is not a real language spoken by real people and most if not all of its materials will be in writing so I think it works.
@@ -103,21 +103,21 @@ See how patterned it is?? Aside from the 1st-person where the ۋ got replaced wi
 
 You can also use "[owner] دې [owned]" to link them, in cases when it's not literally ownership.
 
-| English               | سەث             |
-| --------------------- | --------------- |
-| Year of the cat       | مېيو دې كلىپسسو |
-| The color of blood    |                 |
-| The price of oblivion |                 |
+| English               | سەث                                                                                                                                                                              |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Year of the cat       | <span class="tippy-group"><span data-gloss="cat">مېيو</span> ==<span data-gloss="possessive linking particle">دې</span>== <span data-gloss="eclipse, year">كلىپسسو</span></span> |
+| The color of blood    |                                                                                                                                                                                  |
+| The price of oblivion |                                                                                                                                                                                  |
 
 These two are often interchangeable, though the former is more often used in daily speech and the latter can be more dramatic, as it is a relic straight from Ancient Bauhinian.
 
-You can omit the linking particle if the owner and owned is tight enough. "Year of the [animal]" often have the particle omitted, becoming just "مېيو كلىپسسو." Another example would be "" (Starcorp family).
+You can omit the linking particle if the owner and owned is tight enough. "Year of the [animal]" often have the particle omitted, becoming just "<span class="tippy-group"><span data-gloss="cat">مېيو</span> <span data-gloss="year">كلىپسسو</span></span>." Another example would be "" (Starcorp family).
 
 ### Articles: ئا and لا
 
 What was the "ئا" in front of Berberlën? That's the personal article, required before all people names. This is because Bauhinians like naming their children after things and there's no capitalization so it's clearer what's a name and what's not!
 
-There's also an article for proper nouns that aren't people, لا. So to say Bauhinia, you say "لا باۋھىنيا." Gods are also referred to with لا.
+There's also an article for proper nouns that aren't people, لا. So to say Bauhinia, you say "<span class="tippy-group"><span data-gloss="proper article">لا</span> <span data-gloss="bauhinia">باۋھىنيا</span></span>." Gods are also referred to with لا.
 
 ### Markings
 
@@ -131,9 +131,9 @@ To mark the subject. This is usually omitted, but it's نان for anyone who car
 
 To mark the object, i.e. the direct object of a verb. "I eat apples." The apple should be in the accusative case: ىپ.
 
-| English       | سەث                     |
-| ------------- | ----------------------- |
-| I eat apples. | ۋا سەيتىنى==پ== ئومنوم. |
+| English       | سەث                                                                                                                                                                                         |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| I eat apples. | <span class="tippy-group"><span data-gloss="I">ۋا</span> <span data-gloss="apple">سەيتىن</span>==<span data-gloss="object marking">ىپ</span>== <span data-gloss="eat">ئومنوم</span>.</span> |
 
 There is no passive voice. To create the same effect, just omit the subject and keep the object and verb.
 
@@ -153,12 +153,16 @@ The predicate marking needs to agree with the subject.
 
 Typically, in simple predicate sentences, the [subject marking](#subject) is often added.
 
-| English                                   | سەث                            |
-| ----------------------------------------- | ------------------------------ |
-| I am Tofutush.                            | ۋا==نان==، ئا توفۇتۇش==تايم==. |
-| Sparky is cute. (With nominative omitted) | ئا بەربەرلېن كۇتې==تايس==.     |
+| English                                   | سەث                                                                                                                                                                                                                                                        |
+| ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| I am Tofutush.                            | <span class="tippy-group"><span data-gloss="I">ۋا</span>==<span data-gloss="subject marking">نان</span>==، <span data-gloss="personal article">ئا</span> <span data-gloss="Tofutush">توفۇتۇش</span>==<span data-gloss="1p predicate">تايم</span>==.</span> |
+| Sparky is cute. (With nominative omitted) | <span class="tippy-group"><span data-gloss="personal article">ئا</span> <span data-gloss="very sparkly">بەربەرلېن</span> <span data-gloss="cute">كۇتې</span>==<span data-gloss="3p predicate">تايس</span>==.</span>                                        |
 
 If you need to modify the sentences above with, say, [evidentiality or epistemic modality](#evidentiality-epistemic-modality), you can add that onto the predicate instead of the verb, as there is no verb.
+
+| English                        | سەث                                                                                                                                                                                                            |
+| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| As we all know, you're stupid. | <span class="tippy-group"><span data-gloss="you">نا</span> <span data-gloss="stupid">كابۇدا</span>==<span data-gloss="2p predicate">تاين</span>==<span data-gloss="evidentiality universal">ىشا</span>.</span> |
 
 #### To
 
