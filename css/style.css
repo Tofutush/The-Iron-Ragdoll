@@ -10,6 +10,8 @@
 	src: local(霞鹭文楷),
 		url(/The-Iron-Ragdoll/fonts/LXGWWenKai-Regular.ttf),
 		url(/fonts/LXGWWenKai-Regular.ttf);
+	ascent-override: 80%;
+	descent-override: 20%;
 }
 
 @font-face {
@@ -17,7 +19,9 @@
 	src: local(Noto Sans Arabic),
 		url(/The-Iron-Ragdoll/fonts/NotoSansArabic-VariableFont_wdth\,wght.ttf),
 		url(/fonts/NotoSansArabic-VariableFont_wdth\,wght.ttf);
-	size-adjust: 110%;
+	size-adjust: 120%;
+	ascent-override: 80%;
+	descent-override: 20%;
 }
 
 & {
