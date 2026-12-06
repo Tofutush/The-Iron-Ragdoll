@@ -1,6 +1,6 @@
 import Image from "@11ty/eleventy-img";
 import Sharp from "@11ty/eleventy-img/src/adapters/sharp.js";
-import { cpSync, existsSync } from "fs";
+import { cpSync, existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "fs";
 import gallery from '../_data/gallery.js';
 
 const galleryByName = new Map();
@@ -10,7 +10,91 @@ for (const item of gallery) {
 	else galleryByName.set(item.name, [item]);
 }
 
+const METADATA_CACHE_PATH = '.cache/image-metadata.json';
+const METADATA_CACHE_VERSION = 2;
+
 function imagePlugin(eleventyConfig) {
+	let metadataCache = null;
+	let usedKeys = new Set();
+	const knownExisting = new Set();
+	const pathExists = new Map();
+	const versionCache = new Map();
+
+	eleventyConfig.on("eleventy.before", () => {
+		usedKeys = new Set();
+		knownExisting.clear();
+		pathExists.clear();
+		versionCache.clear();
+	});
+
+	function getMetadataCache() {
+		if (metadataCache) return metadataCache;
+		try {
+			let data = JSON.parse(readFileSync(METADATA_CACHE_PATH, 'utf-8'));
+			metadataCache = data.version === METADATA_CACHE_VERSION ? data.entries : {};
+		} catch {
+			metadataCache = {};
+		}
+		return metadataCache;
+	}
+
+	function sourceVersion(src) {
+		if (versionCache.has(src)) return versionCache.get(src);
+		let version;
+		try {
+			let stat = statSync(src);
+			version = `${stat.size}:${stat.mtimeMs}`;
+		} catch {
+			version = null;
+		}
+		versionCache.set(src, version);
+		return version;
+	}
+
+	function outputsExist(metadata) {
+		for (let format in metadata) {
+			let entries = metadata[format];
+			if (!Array.isArray(entries)) continue;
+			for (let entry of entries) {
+				if (!entry.outputPath) return false;
+				if (knownExisting.has(entry.outputPath)) continue;
+				if (!existsSync(entry.outputPath)) return false;
+				knownExisting.add(entry.outputPath);
+			}
+		}
+		return true;
+	}
+
+	function restoreMetadata(entry) {
+		if (entry.eleventyImage) {
+			Object.defineProperty(entry.metadata, 'eleventyImage', {
+				value: entry.eleventyImage,
+				writable: false,
+				enumerable: false,
+				configurable: false
+			});
+		}
+		return entry.metadata;
+	}
+
+	async function getCachedMetadata(kind, src, options, size, format, animate) {
+		let version = sourceVersion(src);
+		if (version === null) return await Image(src, options);
+
+		let key = [kind, src, size, format || 'webp', animate ? 1 : 0, version].join('\0');
+		let cache = getMetadataCache();
+		let cached = cache[key];
+		if (cached && outputsExist(cached.metadata)) {
+			usedKeys.add(key);
+			return restoreMetadata(cached);
+		}
+
+		let metadata = await Image(src, options);
+		cache[key] = { metadata, eleventyImage: metadata.eleventyImage };
+		usedKeys.add(key);
+		return metadata;
+	}
+
 	// img takes any: obj, name, or path (without 'img/')
 	eleventyConfig.addShortcode('image', async function (img, size, alt0, className, fallback, animate) {
 		let { src, alt } = getImgSrc(img, fallback);
@@ -49,7 +133,7 @@ function imagePlugin(eleventyConfig) {
 			}
 		};
 		if (animate && src.substring(src.length - 3) === 'gif') options.sharpOptions = { animated: true, };
-		let metadata = await Image(src, options);
+		let metadata = await getCachedMetadata('thumb', src, options, size, format, animate);
 		// generate html
 		let imageAttributes = {
 			alt: alt0 || alt,
@@ -68,7 +152,7 @@ function imagePlugin(eleventyConfig) {
 			if (list.length === 1) return { src: getSrcFromObj(list[0]), alt: list[0].name };
 			if (list.length > 1) throw new Error(`multiple imgs named ${main} found!`);
 			// name not found, try path
-			if (existsSync('img/' + main)) return { src: 'img/' + main, alt: '' };
+			if (exists('img/' + main)) return { src: 'img/' + main, alt: '' };
 		}
 		// main not found, try fallback
 		if (fallback) {
@@ -78,10 +162,14 @@ function imagePlugin(eleventyConfig) {
 				if (list.length === 1) return { src: getSrcFromObj(list[0]), alt: list[0].name };
 				if (list.length > 1) throw new Error(`multiple imgs named ${fallback} found!`);
 				// name not found, try path
-				if (existsSync('img/' + fallback)) return { src: 'img/' + fallback, alt: '' };
+				if (exists('img/' + fallback)) return { src: 'img/' + fallback, alt: '' };
 			}
 		}
 		return { src: 'img/bg/placeholder.png', alt: '' };
+	}
+	function exists(path) {
+		if (!pathExists.has(path)) pathExists.set(path, existsSync(path));
+		return pathExists.get(path);
 	}
 	// returns string from gallery imgs.json obj
 	function getSrcFromObj(obj) {
@@ -96,7 +184,7 @@ function imagePlugin(eleventyConfig) {
 			outputDir: './.cache/img/'
 		};
 		if (animate && src.substring(src.length - 3) === 'gif') options.sharpOptions = { animated: true, };
-		return await Image(src, options);
+		return await getCachedMetadata('image', src, options, size, format, animate);
 	}
 	// returns the html
 	async function getImg(src, size, alt, className, animate) {
@@ -112,7 +200,21 @@ function imagePlugin(eleventyConfig) {
 	}
 	// copy over to both
 	eleventyConfig.on("eleventy.after", () => {
-		cpSync(".cache/img/", "_site/img/", { recursive: true });
+		let cache = getMetadataCache();
+		// Incremental builds only render changed pages, so don't prune entries
+		// that simply weren't touched by this build.
+		if (process.env.ELEVENTY_RUN_MODE !== 'serve' && process.env.ELEVENTY_RUN_MODE !== 'watch') {
+			for (let key in cache) {
+				if (!usedKeys.has(key)) delete cache[key];
+			}
+		}
+		try {
+			mkdirSync('.cache', { recursive: true });
+			writeFileSync(METADATA_CACHE_PATH, JSON.stringify({ version: METADATA_CACHE_VERSION, entries: cache }));
+		} catch { }
+		// Generated filenames are content-hashed, so existing destination files
+		// already have the same contents and do not need to be copied again.
+		cpSync(".cache/img/", "_site/img/", { recursive: true, force: false });
 	});
 }
 

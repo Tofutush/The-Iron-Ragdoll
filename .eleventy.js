@@ -1,7 +1,7 @@
 import { EleventyHtmlBasePlugin, EleventyRenderPlugin } from '@11ty/eleventy';
 import eleventyNavigationPlugin from '@11ty/eleventy-navigation';
 import eleventyTOCPlugin from '@uncenter/eleventy-plugin-toc';
-import { execSync } from 'child_process';
+import { execFileSync } from 'child_process';
 import beautify from 'js-beautify';
 import markdownIt from 'markdown-it';
 import markdownItAnchor from "markdown-it-anchor";
@@ -59,6 +59,9 @@ const letters = {
 
 export default function (eleventyConfig) {
 	eleventyConfig.setQuietMode(true);
+	// Serve passthrough files (css/js/fonts/bg) directly from source during
+	// `--serve`, so editing them reloads without a full build.
+	eleventyConfig.setServerPassthroughCopyBehavior("passthrough");
 	const slug = s => s.toString().trim().toLowerCase()
 		.replaceAll(' ', '-')
 		.replace(/[^\w\p{Script=Han}-]/gu, c => letters[c] ?? '')
@@ -159,7 +162,11 @@ export default function (eleventyConfig) {
 	});
 	// pagefind
 	eleventyConfig.on('eleventy.after', () => {
-		execSync(`npx pagefind --site _site --glob \"**/*.html\"`, { encoding: 'utf-8' });
+		execFileSync(process.execPath, [
+			'node_modules/pagefind/lib/runner/bin.cjs',
+			'--site', '_site',
+			'--glob', '**/*.html'
+		]);
 	});
 	return {
 		dir: {
