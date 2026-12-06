@@ -88,13 +88,13 @@ The suffix تا is used on the possessor, and a corresponding suffix on the poss
 
 See how patterned it is?? Aside from the 1st-person where the ۋ got replaced with م. Let's do some examples.
 
-| English                           | سەث                                                                                                                                                                                                                       |
-| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| My apple                          | سەيتىن==ىم== ۋا==تا==                                                                                                                                                                                                     |
-| My apple (with the owner omitted) | سەيتىن==ىم==                                                                                                                                                                                                              |
-| The tree's apple                  | سەيتىن==ىك== ذام==تا==                                                                                                                                                                                                    |
-| Bauhinian language                | سەث==ىس== لا باۋھىنيا==تا==                                                                                                                                                                                               |
-| Sparky's gun                      | <span class="gloss gun">پاذۇ</span>==<span class="gloss possessed-3p">س</span>== <span class="gloss personal-art">ئا</span> <span class="gloss very-sparkly">بەربەرلېن</span>==<span class="gloss possessive">تا</span>== |
+| English                           | سەث                                                                                                                                                                                                                                                       |
+| --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| My apple                          | <span class="tippy-group"><span data-gloss="apple">سەيتىن</span>==<span data-gloss="1p possessive">ىم</span>== <span data-gloss="I">ۋا</span>==<span data-gloss="possessive">تا</span>==</span>                                                           |
+| My apple (with the owner omitted) | <span class="tippy-group"><span data-gloss="apple">سەيتىن</span>==<span data-gloss="1p possessive">ىم</span>==</span>                                                                                                                                     |
+| The tree's apple                  | سەيتىن==ىك== ذام==تا==                                                                                                                                                                                                                                    |
+| Bauhinian language                | سەث==ىس== لا باۋھىنيا==تا==                                                                                                                                                                                                                               |
+| Sparky's gun                      | <span class="tippy-group"><span data-gloss="gun">پاذۇ</span>==<span data-gloss="3p possessed">س</span>== <span data-gloss="personal article">ئا</span> <span data-gloss="very sparkly">بەربەرلېن</span>==<span data-gloss="possessive">تا</span>==</span> |
 
 > [!note]+
 > Note that the suffixes for 1st person usually end with "m," while the ones for 2nd person informal usually end with "n." They are quite similar and may get mixed up often which isn't good, but I feel a magical spiritual connection from the letter "m" to the sense of self and the letter "n" to the sense of the other. That or I'm just making a Uyghurche clone because it's the only agglutinative language I know shit about. Regardless, Bauhinian is not a real language spoken by real people and most if not all of its materials will be in writing so I think it works.
@@ -429,9 +429,18 @@ Wow, you'd think this section would be higher. But IDK what to say here. Just pu
 <script src="/js/tippy-bundle.umd.min.js"></script>
 <script>
 tippy.setDefaultProps({duration: 200, interactive: true});
-tippy('.gun', {content: 'gun'});
-tippy('.very-sparkly', {content: 'very sparkly'});
-tippy('.personal-art', {content: 'personal art.'});
-tippy('.possessed-3p', {content: '3p possessed'});
-tippy('.possessive', {content: 'possessive'});
+document.querySelectorAll('.tippy-group').forEach(group => {
+	let tippyInstances = tippy(group.querySelectorAll('[data-gloss]'), {
+		content: ref => ref.getAttribute('data-gloss')
+	});
+	tippy.createSingleton(tippyInstances, {
+		delay: [0, 500],
+		moveTransition: 'transform .2s ease'
+	});
+});
+// strays
+document.querySelectorAll('[data-gloss]').forEach(elt => {
+	if(!elt.closest('.tippy-group'))
+		tippy(elt, {content: ref => ref.getAttribute('data-gloss')});
+});
 </script>

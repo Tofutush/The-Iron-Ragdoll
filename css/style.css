@@ -781,7 +781,7 @@ span.tooltip {
 	}
 } */
 
-.gloss {
+[data-gloss] {
 	transition: background-color .2s;
 	border-radius: 4px;
 
