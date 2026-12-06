@@ -17,6 +17,7 @@
 	src: local(Noto Sans Arabic),
 		url(/The-Iron-Ragdoll/fonts/NotoSansArabic-VariableFont_wdth\,wght.ttf),
 		url(/fonts/NotoSansArabic-VariableFont_wdth\,wght.ttf);
+	size-adjust: 110%;
 }
 
 & {
@@ -780,7 +781,7 @@ span.tooltip {
 	}
 } */
 
-.gloss {
+[data-gloss] {
 	transition: background-color .2s;
 	border-radius: 4px;
 
