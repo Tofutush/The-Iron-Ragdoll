@@ -103,11 +103,11 @@ See how patterned it is?? Aside from the 1st-person where the ۋ got replaced wi
 
 You can also use "[owner] دې [owned]" to link them, in cases when it's not literally ownership.
 
-| English               | سەث                                                                                                                                                                              |
-| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Year of the cat       | <span class="tippy-group"><span data-gloss="cat">مېيو</span> ==<span data-gloss="possessive linking particle">دې</span>== <span data-gloss="eclipse, year">كلىپسسو</span></span> |
-| The color of blood    |                                                                                                                                                                                  |
-| The price of oblivion |                                                                                                                                                                                  |
+| English            | سەث                                                                                                                                                                                                                          |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Year of the cat    | <span class="tippy-group"><span data-gloss="cat">مېيو</span> ==<span data-gloss="possessive linking particle">دې</span>== <span data-gloss="eclipse, year">كلىپسسو</span></span>                                             |
+| The color of blood |                                                                                                                                                                                                                              |
+| Seal of God        | <span class="tippy-group"><span data-gloss="proper article">لا</span> <span data-gloss="God">خوككسا</span> ==<span data-gloss="possessive linking particle">دې</span>== <span data-gloss="seal, stamp">يېقىذاي</span></span> |
 
 These two are often interchangeable, though the former is more often used in daily speech and the latter can be more dramatic, as it is a relic straight from Ancient Bauhinian.
 
@@ -162,7 +162,7 @@ If you need to modify the sentences above with, say, [evidentiality or epistemic
 
 | English                        | سەث                                                                                                                                                                                                            |
 | ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| As we all know, you're stupid. | <span class="tippy-group"><span data-gloss="you">نا</span> <span data-gloss="stupid">كابۇدا</span>==<span data-gloss="2p predicate">تاين</span>==<span data-gloss="evidentiality universal">ىشا</span>.</span> |
+| As we all know, you're stupid. | <span class="tippy-group"><span data-gloss="you">نا</span> <span data-gloss="stupid">كابۇدا</span><span data-gloss="2p predicate">==تاين==</span><span data-gloss="evidentiality universal">ىشا</span>.</span> |
 
 #### To
 
@@ -222,6 +222,20 @@ Add با to a noun and you get the "at."
 | It's ten o'clock. |     |
 
 #### With
+
+Add تون to a noun and you get "with."
+
+1. Using
+
+| English                    | سەث |
+| -------------------------- | --- |
+| I killed her with a knife. |     |
+
+1. By means of
+
+| English                  | سەث |
+| ------------------------ | --- |
+| I went to school by bus. |     |
 
 ## Verbs
 
@@ -325,6 +339,29 @@ By adding the suffix for [to](#to) to a verbal noun, it becomes an attribute tha
 Both nouns and verbs use attributes to be described (so adjectives and adverbs are the same thing collectively called "attributes"). So watch out because not every attribute can describe both nouns and verbs. You can listen to loud music and sing loudly, and you can be blue, but you can't sing bluely.
 
 Attributes go after the nouns and verbs they're describing.
+
+### Comparative and superlative
+
+How to say "good," "better," and "best?" No messy irregular forms, just regular suffixes.
+
+| English     | سەث     |
+| ----------- | ------- |
+| Comparative | -ىلار   |
+| Superlative | -ىلانسك |
+
+The comparative form is often paired with the [from](#from) marking to compare something specifically to something else.
+
+| English                | سەث |
+| ---------------------- | --- |
+| I am taller than her.  |     |
+| She is shorter.        |     |
+| I am the smartest spy. |     |
+
+### Intensives
+
+This is different from comparative and superlative — it means "very very very [something]." They're constructed by repeating the first syllable of an attribute however many times you like.
+
+For example, take the word بەرلېن berlën (sparkly). Its first syllable is بەر. So بەربەرلېن, aside from being Sparky's name, literally means "very sparkly." You can add more: from بەربەربەرلېن to بەربەربەربەرلېن, though way too many makes you sound immature.
 
 ### Tense & aspect
 
