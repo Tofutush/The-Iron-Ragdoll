@@ -164,6 +164,15 @@ If you need to modify the sentences above with, say, [evidentiality or epistemic
 | ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | As we all know, you're stupid. | <span class="tippy-group"><span data-gloss="you">نا</span> <span data-gloss="stupid">كابۇدا</span><span data-gloss="2p predicate">==تاين==</span><span data-gloss="evidentiality universal">ىشا</span>.</span> |
 
+If there *is* a linking verb, then it goes on the linking verb.
+
+| English                                                      | سەث |
+| ------------------------------------------------------------ | --- |
+| I heard from someone I trust that Sparky became a bodyguard. |     |
+
+> [!note]+
+> "Be" *is* its own verb, تاي. Consider it perpetually omitted in favor of the predicate marking that looks exactly the same (just with agreement).
+
 #### To
 
 (See also: [objective](#objective))
@@ -314,9 +323,10 @@ Simply add ىش to the end. It becomes a noun that functions like any other noun
 
 | English                    | سەث |
 | -------------------------- | --- |
-| I like to dance.           |     |
+| I like dancing.            |     |
 | She ordered me to kneel.   |     |
 | I warned her to stay away. |     |
+| I want to eat this.        |     |
 
 #### Objective
 
@@ -394,9 +404,10 @@ Another kind of relative clause is sentences replacing the subject or object: "w
 
 I love a good run-on. Anyway, here are some.
 
-| English     | سەث |
-| ----------- | --- |
-| and         |     |
+| English | سەث |
+| ------- | --- |
+| and     |     |
+| then    |     |
 
 ### Clauses
 
@@ -430,6 +441,10 @@ For these, I got too lazy to think about it so you literally just append a whole
 | Animus warned Sparky that she shouldn't cause trouble. |     |
 
 Note the difference between this and using quotes.
+
+| English                                              | سەث |
+| ---------------------------------------------------- | --- |
+| Animus warned Sparky, "you shouldn't cause trouble." |     |
 
 ## Derivations
 
@@ -465,6 +480,12 @@ Wow, you'd think this section would be higher. But IDK what to say here. Just pu
 | I didn't talk to her.                |     |
 | What Sparky ate is not the curtains. |     |
 | You shouldn't do that.               |     |
+
+There are also more words you can use:
+
+| English | سەث |
+| ------- | --- |
+| never   |     |
 
 <script src="/js/popper.min.js"></script>
 <script src="/js/tippy-bundle.umd.min.js"></script>
