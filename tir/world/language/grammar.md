@@ -119,6 +119,8 @@ What was the "ئا" in front of Berberlën? That's the personal article, require
 
 There's also an article for proper nouns that aren't people, لا. So to say Bauhinia, you say "<span class="tippy-group"><span data-gloss="proper article">لا</span> <span data-gloss="bauhinia">باۋھىنيا</span></span>." Gods are also referred to with لا.
 
+If something is capitalized in English, then it probably needs an article.
+
 ### Markings
 
 Or, stuff you can add to nouns.
