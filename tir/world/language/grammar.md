@@ -240,7 +240,7 @@ Add تون to a noun and you get "with."
 | -------------------------- | --- |
 | I killed her with a knife. |     |
 
-1. By means of
+2. By means of
 
 | English                  | سەث |
 | ------------------------ | --- |
