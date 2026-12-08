@@ -5,6 +5,10 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-08
+
+- Added `copy stained glass.png`;
+
 ## 2026-12-06
 
 - Finally fixed that ugly height discrepancy between Arabic and Latin text on Gecko browsers (like Firefox);
