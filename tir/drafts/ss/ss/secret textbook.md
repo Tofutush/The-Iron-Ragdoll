@@ -36,4 +36,6 @@ The bell rung. Sky took a bow.
 
 "Next period is politics. I'll be in my office on the fourth floor if you have any questions."
 
-With that said, he left the classroom. Sugarcane immediately opened up the textbook to read, so I did the same. Its paper was in a dull yellow tone and rough to the touch. The first page contained a more comprehensive warning with references to specific laws. The page immediately following it was a table of contents. I flipped through the book, glancing at the pages. Most were formatted like that, walls and walls of boring snaky words with scarcely any pictures. The first chapter was about the history of espionage. I could barely parse the text without feeling drowsy.
+With that said, he left the classroom. Sugarcane immediately opened up the textbook to read, so I did the same. Its paper was in a dull yellow tone and rough to the touch. The first page contained a more comprehensive warning with references to specific laws. The page immediately following it was a table of contents. I flipped through the book, glancing at the pages. Most were formatted like that, walls and walls of boring snaky words with scarcely any pictures.
+
+The first chapter was about the history of espionage. I could barely parse the text without feeling drowsy. Fortunately, before I could fall asleep, the bell rung again.
