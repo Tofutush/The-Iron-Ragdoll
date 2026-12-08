@@ -121,15 +121,11 @@ There's also an article for proper nouns that aren't people, لا. So to say Bau
 
 If something is capitalized in English, then it probably needs an article.
 
-### Markings
-
-Or, stuff you can add to nouns.
-
-#### Subject
+### Subject
 
 To mark the subject. This is usually omitted, but it's نان for anyone who cares.
 
-#### Object
+### Object
 
 To mark the object, i.e. the direct object of a verb. "I eat apples." The apple should be in the accusative case: ىپ.
 
@@ -139,7 +135,7 @@ To mark the object, i.e. the direct object of a verb. "I eat apples." The apple 
 
 There is no passive voice. To create the same effect, just omit the subject and keep the object and verb.
 
-#### Predicate
+### Predicate
 
 In English, predicates are what follows linking verbs. "I am Tofutush." "Sparky is cute." "She became a bodyguard." Predicates have their own suffix to mark them.
 
@@ -175,7 +171,7 @@ If there *is* a linking verb, then it goes on the linking verb.
 > [!note]+
 > "Be" *is* its own verb, تاي. Consider it perpetually omitted in favor of the predicate marking that looks exactly the same (just with agreement).
 
-#### To
+### To
 
 (See also: [objective](#objective))
 
@@ -194,7 +190,7 @@ By adding ڤا to a noun, it basically means "to" that noun, and can function as
 | --------------------- | --- |
 | I went to the market. |     |
 
-#### From
+### From
 
 Add زې to a noun and it starts meaning "from" that noun. It can also be used in a wide variety of ways.
 
@@ -216,7 +212,7 @@ Add زې to a noun and it starts meaning "from" that noun. It can also be used i
 | ------------------------------- | --- |
 | Nightsun is taller than Sparky. |     |
 
-#### At
+### At
 
 Add با to a noun and you get the "at."
 
@@ -232,7 +228,7 @@ Add با to a noun and you get the "at."
 | ----------------- | --- |
 | It's ten o'clock. |     |
 
-#### With
+### With
 
 Add تون to a noun and you get "with."
 
