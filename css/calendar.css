@@ -73,7 +73,7 @@
 		transition: transform .3s var(--bezier-bounce);
 
 		&:hover {
-			transform: scale(2) translate(-20%, -20%);
+			transform: scale(2) translate(0, -20%);
 			z-index: 999;
 		}
 	}

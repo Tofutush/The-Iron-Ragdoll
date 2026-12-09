@@ -14,21 +14,13 @@ topToc: true
   <div><h2 id="{{ month.name | downcase }}">{{ month.bhname }} ({{ month.name }})</h2></div>
   {% for day in month.days %}
     <div>
-      <div class="number{% if day.bdays.holidays %} has-holiday tooltip{% endif %}">
-        {% if day.bdays.holidays %}
-          <span class="tooltip-text">
-            {% for holiday in day.bdays.holidays %}
-              {{ holiday }}<br/>
-            {% endfor %}
-          </span>
-        {% endif %}
+      <div class="number{% if day.bdays.holidays %} has-holiday" data-tooltip="{% for holiday in day.bdays.holidays %}{{ holiday }}{% unless forloop.last %}, {% endunless %}{% endfor %}{% endif %}">
         <span>{{ day.date }}</span>
       </div>
       {% if day.bdays.days %}
         <div class="bdays">
           {% for bday in day.bdays.days %}
-            <a href="{{ bday.url }}" class="tooltip">
-              <span class="tooltip-text">{{ bday.alt }}</span>
+            <a href="{{ bday.url }}" class="bday" data-tooltip="{{ bday.alt }}">
               {% image bday.image 200 bday.alt %}
             </a>
           {% endfor %}
@@ -48,3 +40,13 @@ topToc: true
   <p>The two calendars don't have a fixed offset, so that means traditional holidays would land on a different solar date each year. For our convenience, we'll be assuming the year 2031 for lunar-solar date matching. (Which is actually written as 2032 in-universe because I am dumb.)</p>
   <p>Also you see how each month starts on Monday. The calendar here's a general list of dates but not specific to any year, my previous statement about 2031/2 notwithstanding. Also those cell-paddings are hard to get responsive (I tried). So I gave up. Let's not think too much into it. The point of the page is just a list of birthdays and holidays.</p>
 </div>
+<script src="/js/popper.min.js"></script>
+<script src="/js/tippy-bundle.umd.min.js"></script>
+<script>
+tippy.setDefaultProps({duration: 200, interactive: true});
+tippy('.bday', {
+  content: ref => ref.getAttribute('data-tooltip'),
+  placement: 'bottom'
+});
+tippy('.has-holiday', { content: ref => ref.getAttribute('data-tooltip')});
+</script>

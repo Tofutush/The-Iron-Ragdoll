@@ -88,13 +88,13 @@ The suffix تا is used on the possessor, and a corresponding suffix on the poss
 
 See how patterned it is?? Aside from the 1st-person where the ۋ got replaced with م. Let's do some examples.
 
-| English                           | سەث                          |
-| --------------------------------- | ---------------------------- |
-| My apple                          | سەيتىن==ىم== ۋا==تا==        |
-| My apple (with the owner omitted) | سەيتىن==ىم==                 |
-| The tree's apple                  | سەيتىن==ىك== ذام==تا==       |
-| Bauhinian language                | سەث==ىس== لا باۋھىنيا==تا==  |
-| Sparky's gun                      | پاذۇ==س== ئا بەربەرلېن==تا== |
+| English                           | سەث                                                                                                                                                                                                                                                              |
+| --------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| My apple                          | <span class="tippy-group"><span data-gloss="apple">سەيتىن</span>==<span data-gloss="1p possessed">ىم</span>== <span data-gloss="I">ۋا</span>==<span data-gloss="possessive">تا</span>==</span>                                                                   |
+| My apple (with the owner omitted) | <span class="tippy-group"><span data-gloss="apple">سەيتىن</span>==<span data-gloss="1p possessed">ىم</span>==</span>                                                                                                                                             |
+| The tree's apple                  | <span class="tippy-group"><span data-gloss="apple">سەيتىن</span>==<span data-gloss="3p things possessed">ىك</span>== <span data-gloss="tree">ذام</span>==<span data-gloss="possessive">تا</span>==</span>                                                        |
+| Bauhinian language                | <span class="tippy-group"><span data-gloss="language">سەث</span>==<span data-gloss="3p people possessed">ىس</span>== <span data-gloss="proper article">لا</span> <span data-gloss="bauhinia">باۋھىنيا</span>==<span data-gloss="possessive">تا</span>==</span>   |
+| Sparky's gun                      | <span class="tippy-group"><span data-gloss="gun">پاذۇ</span>==<span data-gloss="3p people possessed">س</span>== <span data-gloss="personal article">ئا</span> <span data-gloss="very sparkly">بەربەرلېن</span>==<span data-gloss="possessive">تا</span>==</span> |
 
 > [!note]+
 > Note that the suffixes for 1st person usually end with "m," while the ones for 2nd person informal usually end with "n." They are quite similar and may get mixed up often which isn't good, but I feel a magical spiritual connection from the letter "m" to the sense of self and the letter "n" to the sense of the other. That or I'm just making a Uyghurche clone because it's the only agglutinative language I know shit about. Regardless, Bauhinian is not a real language spoken by real people and most if not all of its materials will be in writing so I think it works.
@@ -103,41 +103,39 @@ See how patterned it is?? Aside from the 1st-person where the ۋ got replaced wi
 
 You can also use "[owner] دې [owned]" to link them, in cases when it's not literally ownership.
 
-| English               | سەث             |
-| --------------------- | --------------- |
-| Year of the cat       | مېيو دې كلىپسسو |
-| The color of blood    |                 |
-| The price of oblivion |                 |
+| English            | سەث                                                                                                                                                                                                                          |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Year of the cat    | <span class="tippy-group"><span data-gloss="cat">مېيو</span> ==<span data-gloss="possessive linking particle">دې</span>== <span data-gloss="eclipse, year">كلىپسسو</span></span>                                             |
+| The color of blood |                                                                                                                                                                                                                              |
+| Seal of God        | <span class="tippy-group"><span data-gloss="proper article">لا</span> <span data-gloss="God">خوككسا</span> ==<span data-gloss="possessive linking particle">دې</span>== <span data-gloss="seal, stamp">يېقىذاي</span></span> |
 
 These two are often interchangeable, though the former is more often used in daily speech and the latter can be more dramatic, as it is a relic straight from Ancient Bauhinian.
 
-You can omit the linking particle if the owner and owned is tight enough. "Year of the [animal]" often have the particle omitted, becoming just "مېيو كلىپسسو." Another example would be "" (Starcorp family).
+You can omit the linking particle if the owner and owned is tight enough. "Year of the [animal]" often have the particle omitted, becoming just "<span class="tippy-group"><span data-gloss="cat">مېيو</span> <span data-gloss="year">كلىپسسو</span></span>." Another example would be "" (Starcorp family).
 
 ### Articles: ئا and لا
 
 What was the "ئا" in front of Berberlën? That's the personal article, required before all people names. This is because Bauhinians like naming their children after things and there's no capitalization so it's clearer what's a name and what's not!
 
-There's also an article for proper nouns that aren't people, لا. So to say Bauhinia, you say "لا باۋھىنيا." Gods are also referred to with لا.
+There's also an article for proper nouns that aren't people, لا. So to say Bauhinia, you say "<span class="tippy-group"><span data-gloss="proper article">لا</span> <span data-gloss="bauhinia">باۋھىنيا</span></span>." Gods are also referred to with لا.
 
-### Markings
+If something is capitalized in English, then it probably needs an article.
 
-Or, stuff you can add to nouns.
-
-#### Subject
+### Subject
 
 To mark the subject. This is usually omitted, but it's نان for anyone who cares.
 
-#### Object
+### Object
 
 To mark the object, i.e. the direct object of a verb. "I eat apples." The apple should be in the accusative case: ىپ.
 
-| English       | سەث                     |
+| English       | سەث        |
 | ------------- | ----------------------- |
-| I eat apples. | ۋا سەيتىنى==پ== ئومنوم. |
+| I eat apples. | ۋا سەيتىنۇ==پ== ئومنوم. |
 
 There is no passive voice. To create the same effect, just omit the subject and keep the object and verb.
 
-#### Predicate
+### Predicate
 
 In English, predicates are what follows linking verbs. "I am Tofutush." "Sparky is cute." "She became a bodyguard." Predicates have their own suffix to mark them.
 
@@ -153,14 +151,27 @@ The predicate marking needs to agree with the subject.
 
 Typically, in simple predicate sentences, the [subject marking](#subject) is often added.
 
-| English                                   | سەث                            |
-| ----------------------------------------- | ------------------------------ |
-| I am Tofutush.                            | ۋا==نان==، ئا توفۇتۇش==تايم==. |
-| Sparky is cute. (With nominative omitted) | ئا بەربەرلېن كۇتې==تايس==.     |
+| English                                   | سەث                                                                                                                                                                                                                                                        |
+| ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| I am Tofutush.                            | <span class="tippy-group"><span data-gloss="I">ۋا</span>==<span data-gloss="subject marking">نان</span>==، <span data-gloss="personal article">ئا</span> <span data-gloss="Tofutush">توفۇتۇش</span>==<span data-gloss="1p predicate">تايم</span>==.</span> |
+| Sparky is cute. (With nominative omitted) | <span class="tippy-group"><span data-gloss="personal article">ئا</span> <span data-gloss="very sparkly">بەربەرلېن</span> <span data-gloss="cute">كۇتې</span>==<span data-gloss="3p predicate">تايس</span>==.</span>                                        |
 
 If you need to modify the sentences above with, say, [evidentiality or epistemic modality](#evidentiality-epistemic-modality), you can add that onto the predicate instead of the verb, as there is no verb.
 
-#### To
+| English                        | سەث                                                                                                                                                                                                            |
+| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| As we all know, you're stupid. | <span class="tippy-group"><span data-gloss="you">نا</span> <span data-gloss="stupid">كابۇدا</span><span data-gloss="2p predicate">==تاين==</span><span data-gloss="evidentiality universal">ىشا</span>.</span> |
+
+If there *is* a linking verb, then it goes on the linking verb.
+
+| English                                                      | سەث |
+| ------------------------------------------------------------ | --- |
+| I heard from someone I trust that Sparky became a bodyguard. |     |
+
+> [!note]+
+> "Be" *is* its own verb, تاي. Consider it perpetually omitted in favor of the predicate marking that looks exactly the same (just with agreement).
+
+### To
 
 (See also: [objective](#objective))
 
@@ -179,7 +190,7 @@ By adding ڤا to a noun, it basically means "to" that noun, and can function as
 | --------------------- | --- |
 | I went to the market. |     |
 
-#### From
+### From
 
 Add زې to a noun and it starts meaning "from" that noun. It can also be used in a wide variety of ways.
 
@@ -201,7 +212,7 @@ Add زې to a noun and it starts meaning "from" that noun. It can also be used i
 | ------------------------------- | --- |
 | Nightsun is taller than Sparky. |     |
 
-#### At
+### At
 
 Add با to a noun and you get the "at."
 
@@ -217,7 +228,21 @@ Add با to a noun and you get the "at."
 | ----------------- | --- |
 | It's ten o'clock. |     |
 
-#### With
+### With
+
+Add تون to a noun and you get "with."
+
+1. Using
+
+| English                    | سەث |
+| -------------------------- | --- |
+| I killed her with a knife. |     |
+
+2. By means of
+
+| English                  | سەث |
+| ------------------------ | --- |
+| I went to school by bus. |     |
 
 ## Verbs
 
@@ -296,9 +321,10 @@ Simply add ىش to the end. It becomes a noun that functions like any other noun
 
 | English                    | سەث |
 | -------------------------- | --- |
-| I like to dance.           |     |
+| I like dancing.            |     |
 | She ordered me to kneel.   |     |
 | I warned her to stay away. |     |
+| I want to eat this.        |     |
 
 #### Objective
 
@@ -321,6 +347,29 @@ By adding the suffix for [to](#to) to a verbal noun, it becomes an attribute tha
 Both nouns and verbs use attributes to be described (so adjectives and adverbs are the same thing collectively called "attributes"). So watch out because not every attribute can describe both nouns and verbs. You can listen to loud music and sing loudly, and you can be blue, but you can't sing bluely.
 
 Attributes go after the nouns and verbs they're describing.
+
+### Comparative and superlative
+
+How to say "good," "better," and "best?" No messy irregular forms, just regular suffixes.
+
+| English     | سەث     |
+| ----------- | ------- |
+| Comparative | -ىلار   |
+| Superlative | -ىلانسك |
+
+The comparative form is often paired with the [from](#from) marking to compare something specifically to something else.
+
+| English                | سەث |
+| ---------------------- | --- |
+| I am taller than her.  |     |
+| She is shorter.        |     |
+| I am the smartest spy. |     |
+
+### Intensives
+
+This is different from comparative and superlative — it means "very very very [something]." They're constructed by repeating the first syllable of an attribute however many times you like.
+
+For example, take the word بەرلېن berlën (sparkly). Its first syllable is بەر. So بەربەرلېن, aside from being Sparky's name, literally means "very sparkly." You can add more: from بەربەربەرلېن to بەربەربەربەرلېن, though way too many makes you sound immature.
 
 ### Tense & aspect
 
@@ -353,9 +402,10 @@ Another kind of relative clause is sentences replacing the subject or object: "w
 
 I love a good run-on. Anyway, here are some.
 
-| English     | سەث |
-| ----------- | --- |
-| and         |     |
+| English | سەث |
+| ------- | --- |
+| and     |     |
+| then    |     |
 
 ### Clauses
 
@@ -379,17 +429,6 @@ One thing about clauses here is that for the pairs, like if / then and because /
 | I stay inside, ==because== the weather is bad.        | Yes.                |
 | ==So== I stay inside, the weather is bad.             | No.                 |
 
-#### Are these "clauses"?
-
-For these, I got too lazy to think about it so you literally just append a whole-nother sentence after the first. Not fancy but works.
-
-| English                                                | سەث |
-| ------------------------------------------------------ | --- |
-| Sparky told me that the stock prices went down.        |     |
-| Animus warned Sparky that she shouldn't cause trouble. |     |
-
-Note the difference between this and using quotes.
-
 ## Derivations
 
 Or, how to turn a type of word into another!
@@ -399,27 +438,3 @@ Or, how to turn a type of word into another!
 That's ىش, the [verbal noun](#infinitive-verbal-noun) suffix!
 
 ### Noun to other noun
-
-## Questions
-
-| Stand-in | سەث | Word  | سەث |
-| -------- | --- | ----- | --- |
-| Thing    |     | What  |     |
-| Person   |     | Who   |     |
-| Location |     | Where |     |
-| Time     |     | When  |     |
-| Cause    |     | Why   |     |
-| Method   |     | How   |     |
-
-For a normal inquiry, just substitute in a question pronoun and turn the period into a question mark!
-
-As for the special "requesting information" construction, IDFK
-
-## Negation
-
-Wow, you'd think this section would be higher. But IDK what to say here. Just put "no" (يو) as an attribute to the part you want to negate. I'll deal with complications when I think of any.
-
-| English                              | سەث |
-| ------------------------------------ | --- |
-| I didn't talk to her.                |     |
-| What Sparky ate is not the curtains. |     |

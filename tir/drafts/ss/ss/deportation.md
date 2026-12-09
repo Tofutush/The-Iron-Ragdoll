@@ -12,7 +12,7 @@ She seemed surprised to see me as I ran over and wrapped her into an embrace.
 
 "I'll miss you."
 
-Jelly sighed. "I'll miss you too, Harmony."
+Jelly sighed. "I'll miss you too, Harmony," she said dismissively.
 
 I took the slip of paper out of my pocket. "Here is my email address. Write sometime?"
 
@@ -38,7 +38,7 @@ That caught me off guard. "Why would everyone be Bauhinian?"
 
 "I don't want to conquer the world," I said earnestly. "I just want to be friends with you."
 
-"That's what makes it so hard," Jelly shook her head. "But there's a way."
+"Kind of hard to do one but not the other," Jelly shook her head. "But there *is* another way."
 
 "What way?" My eyes went wide.
 
@@ -78,7 +78,7 @@ I stood there for a while, clutching the piece of paper with Jelly's email. Then
 
 Sky sighed. "It's the plural form of *persona non grata*."
 
-"No, I meant — You — I thought *you* said I could come!"
+"No, I meant — you — I thought *you* said I could come!"
 
 "Did I?" Sky tilted his head and scratched his hair in a comical fashion. "Whenever did I say that? But anyways, you look like you could use a ride home."
 

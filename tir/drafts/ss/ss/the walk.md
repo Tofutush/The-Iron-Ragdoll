@@ -34,7 +34,9 @@ I nodded.
 
 "Harmony and Sugarcane," Sugarcane answered.
 
-Jewel's hand traced down the list of names on the clipboard until she arrived at ours. "Harmony… Sugarcane. You're both in class five! That would be at the very right side of that building, on the first floor. Walk in and turn right. You'll see the sign."
+"Spy school!" I asked.
+
+"Um hm! It's what we all call this place." Jewel's hand traced down the list of names on the clipboard until she arrived at ours. "Harmony… Sugarcane. You're both in class five! That would be at the very right side of that building, on the first floor. Walk in and turn right. You'll see the sign."
 
 "Thanks!" I said as Jewel waved us goodbye.
 

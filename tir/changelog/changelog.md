@@ -5,6 +5,24 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-08
+
+- Added `copy stained glass.png`;
+
+## 2026-12-06
+
+- Finally fixed that ugly height discrepancy between Arabic and Latin text on Gecko browsers (like Firefox);
+	- This only affected Gecko; Chromium had always worked fine;
+	- See the difference on [Moonflower](/characters/moonflower/)'s page;
+
+## 2026-12-05
+
+- Started using new tooltip library, Tippy.js;
+
+## 2026-12-03
+
+- Realized I never published the [Bauhinian Empire](/world/bauhinian-empire/)…
+
 ## 2026-12-02
 
 - New trivia: [zodiac](/world/trivia/#zodiac);

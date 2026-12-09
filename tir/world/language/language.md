@@ -45,5 +45,20 @@ Here are some important features of Bauhinian. Most will probably not make it in
 	- "I implore you to" (imperative please)
 	- "I beg you" (pretty please with sugar on top?)
 - There is no habitual aspect to verbs. If you want to say something like "Nightsun spies on people," you say "Nightsun is a people-spier."
+- A really interesting concept I learned was implicit metaphors in language, such as how in English you use spacial words to describe time as well. I'm gonna try thinking up some for Bauhinian.
+	- The mind is a garden and ideas are plants that take root and grow. You plant ideas in people's heads and water them. (think about propaganda specifically?)
+	- Ideas / understanding / comprehension are light sources; dark / light for surface things and hidden things.
+	- Access. She has access to me => she will come to me for information and I'm likely to give it to her? I have access to her => she is one of my contacts?
+	- Identities are masks. I'm wearing a diplomat or some shit like that.
+	- People are books
+		- So identities are covers instead?
+		- I guess both can work.
+	- Intelligence is a product
+	- Power is wealth (rich in power or something)
+	- Detective is hunting
+	- (Metaphors for espionage & cold war?)
+	- (Metaphors for bureaucracy?)
+		- Records are the events themselves
+- In Bauhinian, the more polite you are, the more evil aura you actually give out. A person who throws curse words around aren't actually that much of a threat compared to someone who refers to you with "qa" all the time. This is retroactively why Sparky is a subversive character.
 
 My end goal is to make the language somewhat speakable and consistent, at least for myself only. Then I can scatter character quotes around as fun little translation exercises for y'all (or just include the translation in a tooltip or something because I hate subtlety). The most important goal is translating Spy School into Bauhinian. Which comes after translating it to Chinese. Which comes after finishing the damn thing first. Oh and maybe self-referentially make a Bauhinian version of the website.

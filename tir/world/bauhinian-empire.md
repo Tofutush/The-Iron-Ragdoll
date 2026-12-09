@@ -1,7 +1,6 @@
 ---
 title: The Bauhinian Empire
 desc: The one that started it all.
-draft: true
 categories:
   - Countries
   - Humanities
@@ -39,7 +38,7 @@ During the Bauhinian revolution, most of them defended the emperor to the death,
 
 ### Emperor Bauhinia
 
-The founder of the Bauhinian Empire. His birth year is set to Year 1.
+The founder of the Bauhinian Empire. His birth year is set to Year 1, and the creation of the Empire is Year 33.
 
 ### Emperor Lilypad
 
