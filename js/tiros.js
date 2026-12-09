@@ -3,18 +3,36 @@ const outputDiv = terminal.querySelector("#output");
 const promptDiv = terminal.querySelector("#prompt");
 const inputDiv = terminal.querySelector("#input");
 
+console.log('%care you here to cheat? well yeah, i wouldve done the same lol.', 'font-size: 36px');
+
 // didnt wanna put this so high but damn declaration hoisting didnt work the way i thought they did...
 // you still got the challenge of obtaining these contents in the terminal yourself tho
 // oh and since youre here heres a bug of sorts i think i will consider a feature: due to the way this whole thing is written, if you pipe an output to a command thats not meant to be used as a pipe (filter is the only pipe command here... none of the other commands are meant to be pipes), the previous pipes all just get fucking ignored. you can try it with `i characters sparky | i gallery sparky-ref` — the output is exactly the same as just `i gallery sparky-ref`.
-// messages must be named after filenames & all filenames unique
+// messages must be named after filenames & all filenames unique independent of path
 const messages = {
 	'message.redacted': `From: Intern
 To: ||Mentor||
-I hope this message finds you well and that I did not put it in the wrong directory.
+I hope ||this message finds you well and that|| I did not put it in the wrong directory.
 I have did as you said and ||redacted all the files on here. This message will be redacted after I post it too.|| Old files have been moved to /etc/archive. I will also uninstall classify, though to my knowledge the manual entry has a cache. I will look into clearing that.
-I understand that this machine will be used by civilians in the future, so ||I have ensured that the watchdog process|| cannot be killed, although I cannot ||figure out how to hide it from the ps aux command. Is it possible to change the name of the binary, or|| hide the username of the starter of the process? People might try to log in ||with a special username, such as "mss," "root," or "tofutush"|| and gain elevated permissions if no proper security measures are in place.
+I understand that this machine will be used by civilians in the future, so ||I have ensured that the watchdog process|| cannot be killed, although I cannot ||figure out how to hide it from the ||ps|| aux ||command||. Is it possible to change the name of the binary, or|| hide the username of the starter of ||the process?|| People might try to log in ||with a special username, such as "mss," "root," or "tofutush"|| and gain elevated permissions if no proper security measures are in place.
 Sincerely,
 Your apprentice.`,
+	'01.log': `12/03: Installed ||Classify||, ||database system||, and ||watchdog process||.
+-- ||Biscuit||`,
+	'02.log': `12/04: Tested ||vulnerabilities of the database system|| against common patterns. Everything seems safe.
+-- ||Biscuit||`,
+	'03.log': `12/05: There seems to be ||excess files|| on this machine. I will move them to ||an admin-restricted location|| and ||redact|| them.
+-- ||Biscuit||`,
+	'04.log': `12/06: Mostly maintenance work. ||Prepping for deployment.||
+-- ||Biscuit||`,
+	'.cache': `To ||anyone reading this in the future||:
+I have ||done nothing|| wrong, ||have I?|| They told me ||any classified files are already wiped from the machine|| before they handed it to me. I ||immediately redacted|| the files, but ||of course|| upon ||seeing the filenames|| my first instinct is to ||see what's in them||, right? ||Why should they|| punish me ||for their own mistake||?
+I ||stored this file with a name that's|| likely to get overlooked. To ||anyone reading this||, please remember ||I existed. I really did exist, even if all records show otherwise||.
+-- ||Biscuit||`,
+	'.history': `||get-bragging-rights||
+||get-bragging-rights p@ssw0rd||
+||get-bragging-rights "open sesame"||
+||fuck i give up||`
 };
 
 let pwd = '~';
@@ -43,20 +61,25 @@ let fileSystem = {
 			{ name: "mss", folder: true }
 		]
 	},
-	"/home/mss": {
-		perm: false,
-		files: [
-
-		]
-	},
 	'/etc': {
 		files: [
-			{ name: "archive", folder: true }
+			{ name: "archive", folder: true },
+			{ name: "logs", folder: true }
 		]
 	},
-	'/etc/archive': {
+	"/etc/archive": {
+		perm: false,
 		files: [
-			{ name: '' }
+			{ name: '.history', content: getMessage('.history', true) }
+		]
+	},
+	'/etc/logs': {
+		files: [
+			{ name: '.cache', hidden: true, content: getMessage('.cache', true) },
+			{ name: '01.log', content: getMessage('01.log', true) },
+			{ name: '02.log', content: getMessage('02.log', true) },
+			{ name: '03.log', content: getMessage('03.log', true) },
+			{ name: '04.log', content: getMessage('04.log', true) }
 		]
 	}
 }
@@ -594,12 +617,16 @@ ${username.slice(0, 9).padEnd(9, ' ')}   1084   pts/1 ps`;
 			if ($[1] === 'redact') return `Error: insufficient balance. Please contact your administrator and purchase more tokens.`;
 			if ($[1] === 'unredact') {
 				let filename = $[3] ? cleanName($[3], $[2] + '.unredacted') : $[2] + '.unredacted';
+				let message;
 				try {
-					let message = getMessage($[2], false);
-					fileSystem[pwd].files.push({ name: filename, content: message });
+					message = getMessage($[2], false);
 				} catch (e) {
 					return `Error: file is not redacted in the first place!`;
 				}
+				let existing = fileSystem[pwd].files.find(f => f.name === filename);
+				if (existing) existing.content = message;
+				else fileSystem[pwd].files.push({ name: filename, content: message });
+
 			}
 		}
 	}
