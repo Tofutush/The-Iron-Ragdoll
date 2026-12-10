@@ -223,6 +223,10 @@ html {
 	}
 }
 
+.tippy-box {
+	text-align: center;
+}
+
 ::selection {
 	color: var(--off-white);
 	background-color: var(--c-light);
