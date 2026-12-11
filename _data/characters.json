@@ -2437,5 +2437,20 @@
       "hair": "#271812"
     },
     "about": "Timber is a top-notch assassin from the Guardian Moose, trained from the moment she enlisted for one single purpose: to assassinate the president of Bauhinia.\n\nShe was deployed shortly after Kismet had announced that he gained immortality. Well, how does a man gain immortality? Did he actually? Time to find out!\n\nTimber sniped somewhere around a dozen Kismets in three weeks. Every time she killed one, Kismet returned, explaining how immortals needs a bit of time to regenerate after experiencing an otherwise fatal injury. Convinced that Kismet was indeed immortal, she got frustrated and went back to Moreland."
+  },
+  {
+    "name": "Tempest",
+    "namezh": "骤雨风",
+    "color": "#2084ee",
+    "desc": "Evil gusano.",
+    "tags": [
+      "Atlasia",
+      "Westavia"
+    ],
+    "attr": {
+      "Nationality": "Atlasian"
+    },
+    "about": "Tempest fled Westavia for Atlasia searching for freedom and opportunities. After a bit of doing legal jobs and getting heavily screwed over, she quickly found living as a criminal. After she met Jaguar, she started doing heists with him.",
+    "trivia": "- Song: [Russian Girl - Jenia Lubich](https://youtu.be/x9MNAtd9hFE?si=BwSlG4LRF5jKySdf).\n- 柯尔克孜族。"
   }
 ]

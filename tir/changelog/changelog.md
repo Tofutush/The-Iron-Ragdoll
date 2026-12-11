@@ -5,6 +5,10 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-11
+
+- Welcome [Tempest](/characters/tempest/);
+
 ## 2026-12-10
 
 - Changed the callouts and Fav Picker CSS a little;
