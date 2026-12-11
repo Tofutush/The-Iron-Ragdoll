@@ -3,6 +3,7 @@ dl>dt,
 h2,
 h3 {
 	color: var(--accent);
+	border-color: var(--accent);
 }
 
 dl {

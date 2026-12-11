@@ -48,7 +48,7 @@
 	}
 
 	& p {
-		color: var(--off-white);
+		color: var(--white);
 	}
 
 	& .name-date {
@@ -109,7 +109,7 @@
 }
 
 .close {
-	color: var(--off-white);
+	color: var(--white);
 	position: fixed;
 	background-color: transparent;
 	right: 2em;

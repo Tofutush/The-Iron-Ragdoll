@@ -23,6 +23,13 @@
 		place-self: end;
 	}
 
+	& #one-name,
+	& #two-name {
+		font-size: var(--font-size-h3);
+		margin-bottom: 0;
+		font-weight: bold;
+	}
+
 	& #one-name {
 		grid-area: one-name;
 		place-self: end;
