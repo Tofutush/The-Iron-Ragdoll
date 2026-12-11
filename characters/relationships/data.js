@@ -436,6 +436,10 @@ const data = {
     id: "Timber",
     color: "#a45e1f",
     img: "/The-Iron-Ragdoll/img/NiAsumSHis-200.webp",
+  }, {
+    id: "Tempest",
+    color: "#2084ee",
+    img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp",
   }, ],
   rel: [{
     source: "Sparky",
@@ -1074,6 +1078,11 @@ const data = {
     rel1: "father",
     rel2: "daughter",
     minor: true
+  }, {
+    source: "Nightsun",
+    target: "Tempest",
+    rel1: "ex",
+    rel2: "ex",
   }, {
     source: "Goose",
     target: "Pumpkin",
