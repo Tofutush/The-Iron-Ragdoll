@@ -32,7 +32,14 @@ Bauhinian is an agglutinative (kinda?) language with a SOV sentence order.
 
 ### Pronouns
 
-There are 5 pronouns: one first-person, two second-person (formal and informal), two third-person (people and things). Each one also has a plural.
+| Person / Number | Singular | Plural |
+| --------------- | -------- | ------ |
+| 1st             | ۋا       | ۋۇ     |
+| 2nd (informal)  | نا       | نۇ     |
+| 2nd (formal)    | قا       | قۇ     |
+| 3rd (people)    | سا       | سۇ     |
+| 3rd (things)    | كا       | كۇ     |
+| hypothetical    | څا       | N/A    |
 
 "People" includes people and things that are primarily made up of people, like countries and organizations (like the [ISA](/world/isa/) or the [MSS](/world/bauhinia/mss/)). In Fanton, the people pronoun is usually used for plants and animals as well. "Things" is just everything else.
 
@@ -41,13 +48,7 @@ There are 5 pronouns: one first-person, two second-person (formal and informal),
 
 As for formal and informal, I hope you know when to use which because I sure as hell don't but I like the idea of them.
 
-| Person / Number | Singular | Plural |
-| --------------- | -------- | ------ |
-| 1st             | ۋا       | ۋۇ     |
-| 2nd (informal)  | نا       | نۇ     |
-| 2nd (formal)    | قا       | قۇ     |
-| 3rd (people)    | سا       | سۇ     |
-| 3rd (things)    | كا       | كۇ     |
+The hypothetical pronoun is used in hypothetical situations, similar to "you" or "one" in English. Like "you can't have your cake and eat it too."
 
 Question pronouns can be found [here](#questions).
 
@@ -67,12 +68,7 @@ Many normal nouns, especially that of containers, such as "cup," "bottle," or "s
 
 Example usage: پان فۇ چۇسا (three people).
 
-Some unit nouns describe quantity.
-
-| Usage | سەث |
-| ----- | --- |
-| Some  |     |
-| A lot |     |
+Bauhinian lacks any plural construction. The only plurals exist in pronouns.
 
 ### Possessive
 
