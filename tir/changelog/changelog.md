@@ -8,6 +8,7 @@ eleventyNavigation:
 ## 2026-12-11
 
 - Welcome [Tempest](/characters/tempest/);
+- Added `law stained glass.png`, `mist stand.png`;
 
 ## 2026-12-10
 

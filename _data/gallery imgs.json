@@ -7041,5 +7041,17 @@
   {
     "name": "copy stained glass",
     "date": "2026-12-08"
+  },
+  {
+    "name": "law stained glass",
+    "date": "2026-12-11"
+  },
+  {
+    "name": "mist stand",
+    "date": "2026-12-11",
+    "ch": [
+      "mist"
+    ],
+    "kind": "fullbody"
   }
 ]
