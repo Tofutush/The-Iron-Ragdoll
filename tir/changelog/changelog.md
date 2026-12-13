@@ -5,6 +5,11 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-13
+
+- Finally released the [damn game](https://tofutush.itch.io/blackjack-with-sky);
+- Added the relevant images too;
+
 ## 2026-12-12
 
 - Added `bunchberry thumb.png`, `appaloosa profile.png`;

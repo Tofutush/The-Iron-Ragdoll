@@ -16,7 +16,7 @@ eleventyNavigation:
 	- [Guessing Game](/fun/guess/)
 	- [Scavenger Hunt](/fun/hunt/)
 	- [Feed Sparky something!](https://tofutush.itch.io/sparky-hungry)
-	- [Idle Forced Labor Camp](https://tofutush.github.io/idlegame), a cursed game about running a forced labor camp. (INCOMPLETE)
+	- [Blackjack with Sky](https://tofutush.itch.io/blackjack-with-sky)
 - Personality quizzes
 	- [MSS Quiz](/fun/mss-quiz/)
 	- [Superpower Quiz](/fun/superpower-quiz/)
