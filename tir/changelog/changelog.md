@@ -5,6 +5,10 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-12
+
+- Added `bunchberry thumb.png`, `appaloosa profile.png`;
+
 ## 2026-12-11
 
 - Welcome [Tempest](/characters/tempest/);

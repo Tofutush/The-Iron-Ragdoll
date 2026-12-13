@@ -7053,5 +7053,21 @@
       "mist"
     ],
     "kind": "fullbody"
+  },
+  {
+    "name": "bunchberry thumb",
+    "date": "2026-12-13",
+    "ch": [
+      "bunchberry"
+    ],
+    "kind": "thumb"
+  },
+  {
+    "name": "appaloosa profile",
+    "date": "2026-12-13",
+    "ch": [
+      "appaloosa"
+    ],
+    "kind": "profile"
   }
 ]
