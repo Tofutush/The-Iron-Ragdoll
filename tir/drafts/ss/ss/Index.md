@@ -14,6 +14,7 @@ longform:
       - in the classroom
       - secret textbook
       - politics class
+      - lang + cafeteria
     - mission assign
     - first meeting
     - bauhinia tower

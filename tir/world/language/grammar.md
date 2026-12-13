@@ -15,7 +15,13 @@ Oh boy, here we go.
 > As for "you," the plural will be "y'all." The formal and informal versions will be differentiated with parentheses when necessary.
 
 > [!warning]+
-> Don't even *try* to learn linguistics from me!!! Hell no!!! See some jargon or professional terminology? Try disregarding it because I'm probably using them wrong.
+> You know what.
+>
+> There's no way anyone on earth can understand this document the current way it is written, except me.
+>
+> Up for a challenge? Please don't waste your time. Go read Higurashi or something instead.
+>
+> Enjoy the tooltips, though. They look cute and slide between words in the same sentence.
 
 ## Overview
 
@@ -316,23 +322,27 @@ Evidentiality and epistemic modality are both still required (and omittable) whe
 
 Simply add ىش to the end. It becomes a noun that functions like any other noun. It can also be used as infinitive.
 
-| English                    | سەث |
-| -------------------------- | --- |
-| I like dancing.            |     |
-| She ordered me to kneel.   |     |
-| I warned her to stay away. |     |
-| I want to eat this.        |     |
+| English                                     | سەث                                            |
+| ------------------------------------------- | ---------------------------------------------- |
+| I like dancing.                             | i dance-ish-ip like                            |
+| I want to die                               | i die-ish-ip want                              |
+| I want to eat this.                         | i this-ip eat-ish-ip want                      |
+| I want to see.                              | i see-ish-ip want                              |
+| I want to see you.                          | i you-ip see-ish-ip want                       |
+| I want to see you die.                      | i see-ish-ip want you die-ish                  |
+| I want to see you kill her.                 | i see-ish-ip want you her-ip kill-ish          |
+| I want you to something (different subject) | See [Are these "clauses"?](#are-these-clauses) |
 
 #### Objective
 
 (Not to be confused with [object](#object))
 
-By adding the suffix for [to](#to) to a verbal noun, it becomes an attribute that describes the goal, target, or objective of an action.
+By adding the suffix for [to](#to) to a verbal noun, it becomes an attribute that describes the goal, target, or objective of an action. In some books, ىشڤا is collapsed into its own marking category, but it's technically two-in-one.
 
-| English                         | سەث |
-| ------------------------------- | --- |
-| I worked hard to reach my goal. |     |
-| I stopped to take a break.      |     |
+| English                         | سەث                              |
+| ------------------------------- | -------------------------------- |
+| I worked hard to reach my goal. | i work hard goal-my reach-ish-va |
+| I stopped to drink water.       | i stop water-ip drink-ish-va     |
 
 ### Stuff you don't use verbs for
 
@@ -428,18 +438,24 @@ One thing about clauses here is that for the pairs, like if / then and because /
 
 #### Are these "clauses"?
 
-For these, I got too lazy to think about it so you literally just append a whole-nother sentence after the first. Not fancy but works.
+For these, I got too lazy to think about it so you literally just use "that" ذو. My brain is being fried. I cannot handle this. I cannot escape the that. Free me from my own mind.
 
-| English                                                | سەث |
-| ------------------------------------------------------ | --- |
-| Sparky told me that the stock prices went down.        |     |
-| Animus warned Sparky that she shouldn't cause trouble. |     |
+| English                                                                                                 | سەث                                                           |
+| ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| Sparky told me that the stock prices went down.                                                         | sparky me-ip tell dho price stock-ta lower                    |
+| Animus warned Sparky that she shouldn't cause trouble.                                                  | animus sparky-ip warn dho she trouble-ip yo-should-cause      |
+| She made me cry. ("She caused that I cried.")                                                           | she cause dho i cry                                           |
+| I want you to see me kill her. ("I wish that you see the process/method of me killing her.")            | i wish dho you i her-ip kill-ish de process/method-ip see     |
+| She ordered me to watch you kill it. ("She ordered that I watch the process/method of you killing it.") | she order dho i you it-ip kill-ish de process/method-ip watch |
+| I saw you kill her. ("I saw that you killed her.")                                                      | i see dho you her-ip kill                                     |
 
 Note the difference between this and using quotes.
 
 | English                                              | سەث |
 | ---------------------------------------------------- | --- |
 | Animus warned Sparky, "you shouldn't cause trouble." |     |
+
+Also the difference between using ذو and 
 
 ## Derivations
 
@@ -468,19 +484,22 @@ As for the special "requesting information" construction, IDFK
 
 ## Negation
 
-Wow, you'd think this section would be higher. But IDK what to say here. Just put "not" (يو) as an attribute to the part you want to negate. I'll deal with complications when I think of any.
+Wow, you'd think this section would be higher. But IDK what to say here. Just put "not" (يو) in front of the part you want to negate. I'll deal with complications when I think of any.
 
-| English                              | سەث |
-| ------------------------------------ | --- |
-| I didn't talk to her.                |     |
-| What Sparky ate is not the curtains. |     |
-| You shouldn't do that.               |     |
+| English                               | سەث                                   |
+| ------------------------------------- | ------------------------------------- |
+| I didn't talk to her.                 | i her-ta yo-talk                      |
+| What Sparky ate is not the curtains.  | sparky eat de thing, curtains-yo-taik |
+| You shouldn't do that.                | you that-ip should-yo-do              |
+| You must not do that.                 | you that-ip must-yo-do                |
+| You don't have to (not-must) do that. | you that-ip yo-must-do                |
 
 There are also more words you can use:
 
-| English | سەث |
-| ------- | --- |
-| never   |     |
+| English                      | سەث |
+| ---------------------------- | --- |
+| never                        |     |
+| I lied that's just one word. |     |
 
 <script src="/js/popper.min.js"></script>
 <script src="/js/tippy-bundle.umd.min.js"></script>
