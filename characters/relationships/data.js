@@ -167,7 +167,7 @@ const data = {
   }, {
     id: "Bunchberry",
     color: "#ca4d3f",
-    img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp",
+    img: "/The-Iron-Ragdoll/img/1nKu1Edlnc-200.webp",
   }, {
     id: "Peach",
     color: "#ec74e8",

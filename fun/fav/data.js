@@ -208,7 +208,7 @@ const data = [{
   name: "Bunchberry",
   color: "#ca4d3f",
   desc: "",
-  img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp"
+  img: "/The-Iron-Ragdoll/img/1nKu1Edlnc-500.webp"
 }, {
   name: "Peach",
   color: "#ec74e8",
@@ -538,7 +538,7 @@ const data = [{
   name: "Appaloosa",
   color: "#c9781d",
   desc: "",
-  img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp"
+  img: "/The-Iron-Ragdoll/img/qTt7na_6sW-500.webp"
 }, {
   name: "Timber",
   color: "#a45e1f",
