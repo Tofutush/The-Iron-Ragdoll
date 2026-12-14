@@ -5,6 +5,10 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-14
+
+- Added `god stained glass.png`, `tempest stand.png`, `tempest styles.png`;
+
 ## 2026-12-13
 
 - Finally released the [damn game](https://tofutush.itch.io/blackjack-with-sky);

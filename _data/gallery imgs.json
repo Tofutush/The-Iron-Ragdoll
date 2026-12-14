@@ -7090,5 +7090,24 @@
     "ch": [
       "sky"
     ]
+  },
+  {
+    "name": "god stained glass",
+    "date": "2026-12-14"
+  },
+  {
+    "name": "tempest stand",
+    "date": "2026-12-14",
+    "ch": [
+      "tempest"
+    ],
+    "kind": "fullbody"
+  },
+  {
+    "name": "tempest styles",
+    "date": "2026-12-14",
+    "ch": [
+      "tempest"
+    ]
   }
 ]
