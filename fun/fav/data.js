@@ -547,6 +547,6 @@ const data = [{
 }, {
   name: "Tempest",
   color: "#2084ee",
-  desc: "Evil gusano.",
+  desc: "Queen of the pigtails.",
   img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp"
 }, ];
