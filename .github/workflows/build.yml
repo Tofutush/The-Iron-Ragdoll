@@ -53,3 +53,6 @@ jobs:
           api_token: ${{ secrets.NEOCITIES_API_KEY }}
           cleanup: true
           dist_dir: _site
+
+      - name: upd leprd space
+        run: curl -X POST "https://tofutush.leprd.space/upd.php"
