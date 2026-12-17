@@ -37,6 +37,9 @@ jobs:
           publish_dir: _site
           publish_branch: gh-pages
 
+      - name: im a stats nerd
+        run: du -s _site
+
       - name: remove
         run: rm -r _site
 
@@ -44,8 +47,8 @@ jobs:
         run: |
           npm run buildneo
 
-      - name: im a stats nerd
-        run: du -sh _site
+      - name: im a stats nerd again
+        run: du -s _site
 
       - name: Deploy to neocities
         uses: bcomnes/deploy-to-neocities@v3
@@ -53,6 +56,3 @@ jobs:
           api_token: ${{ secrets.NEOCITIES_API_KEY }}
           cleanup: true
           dist_dir: _site
-
-      - name: upd leprd space
-        run: curl -X POST "https://tofutush.leprd.space/upd.php"
