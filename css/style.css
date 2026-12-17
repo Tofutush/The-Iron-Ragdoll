@@ -1105,12 +1105,6 @@ dl {
 		position: relative;
 		padding-left: 1.5em;
 		padding-bottom: .5em;
-		display: grid;
-		grid-template-columns: 1fr;
-		grid-template-areas:
-			"time"
-			"content";
-		row-gap: 0.25em;
 
 		&::before {
 			content: '';
@@ -1138,11 +1132,25 @@ dl {
 		&:last-child::after {
 			display: none;
 		}
-	}
 
-	& .tl-left {
-		color: var(--c);
-		font-weight: bold;
+		.tl-left {
+			color: var(--c);
+			font-weight: bold;
+		}
+	}
+}
+
+/* desktop. 倒反天罡 */
+@media only screen and (min-width: 780px) {
+	.timeline {
+		margin-left: 6em;
+
+		.tl-left {
+			text-align: right;
+			width: 6em;
+			position: absolute;
+			right: calc(100% + 1.5em)
+		}
 	}
 }
 
