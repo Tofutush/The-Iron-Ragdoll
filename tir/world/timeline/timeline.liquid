@@ -6,40 +6,23 @@ categories:
   - Meta
 toc: false
 ---
-<style>
-	dt>p {
-		text-align:right;
-	}
-	dl>dt>p:first-child,
-	dl>dd>p:first-child {
-		margin-top: 0;
-	}
-	dl>dt>p:last-child,
-	dl>dd>p:last-child {
-		margin-bottom: 0;
-	}
-	@media only screen and (max-width: 480px) {
-		dl>dt>p,
-		dl>dd>p {
-			text-align:left !important;
-		}
-	}
-</style>
 <p>This is a cheesy port of my Aeon Timeline project! Because of this, I can't add any links, some characters don't exist (like Jackal and "Peacock's parents"), and events with both a start and end are displayed rather awkwardly. But at last, everything I have on TIR is on the website. I am hiding nothing from you! (I'd be such a terrible spy LMAO)</p>
 <p>This might just be the longest page in the website, but it has a really short file.</p>
-<dl>
+<ul class="timeline">
 	{% for item in timeline %}
-		<dt><p>{{ item.time }}</p></dt>
-		<dd>
-			<p>{{ item.label }}</p>
-			{% if item.participants %}
-				<p class="tags">
-					{% for ch in item.participants %}
-						{% include 'chButton', ch: ch %}
-					{% endfor %}
-				</p>
-			{% endif %}
-		</dd>
+		<li>
+			<div class="tl-left">{{ item.time }}</div>
+			<div class="tl-content">
+				<div>{{ item.label }}</div>
+				{% if item.participants %}
+					<div class="tags">
+						{% for ch in item.participants %}
+							{% include 'chButton', ch: ch %}
+						{% endfor %}
+					</div>
+				{% endif %}
+			</div>
+		</li>
 	{% endfor %}
-</dl>
+</ul>
 <p><em>You found a puzzle piece: <strong>tc</strong>! Next clue: the tale of a 3rd gen immigrant. <a href="/fun/hunt/">What is this?</a></em></p>
