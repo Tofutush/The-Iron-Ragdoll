@@ -12,6 +12,8 @@ eleventyComputed:
   desc: "Characters tagged {{ tagName }}"
   navTitle: "{{ tagName }}"
   key: "chs-{{ tagName }}"
+css:
+  - chs
 ---
 {% assign filteredChs = tagName | filterChByTag %}
 {% include 'chs', chs: filteredChs %}

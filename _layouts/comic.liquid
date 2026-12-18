@@ -10,9 +10,11 @@ permalink: "stories/{{ comicTitle | slug }}/{% if comic.title %}{{ comic.title |
 eleventyComputed:
   title: "{{ comicTitle }} - {% if comic.title %}{{ comic.title }}{% else %}page {{ pagination.pageNumber | plus: 1 }}{% endif %}"
   siteTheme: "{% if comic.theme %}{{ comic.theme }}{% elsif siteTheme %}{{ siteTheme }}{% endif %}"
+css:
+  - dialog
+  - comic
 ---
 {% assign index = pagination.pageNumber | plus: 1 %}
-<link rel="stylesheet" href="/css/comic.css"/>
 {% if comic.bg %}
 	<style>
 		body {
