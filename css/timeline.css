@@ -46,6 +46,7 @@
 		margin-left: 6em;
 
 		.tl-left {
+			color: var(--text) !important;
 			text-align: right;
 			width: 6em;
 			position: absolute;
