@@ -39,7 +39,7 @@
 	--font-size-h6: calc(var(--font-size) * 0.8);
 	--font-size-small: calc(var(--font-size) * 0.8);
 	--bezier: cubic-bezier(0, 0, 0, 1);
-	--bezier-bounce: cubic-bezier(0, 1, 0, 1.5);
+	--bounce: cubic-bezier(0, 1, 0, 1.5);
 	--black: #222;
 	--box-dark: #3e3e3e;
 	--c-light: #555;
@@ -441,19 +441,6 @@ p:has(#story-detail-check:checked)~.story-list>li>div:last-child {
 
 .smaller-text {
 	font-size: var(--font-size-small);
-}
-
-.buttons {
-	display: flex;
-	flex-wrap: wrap;
-	gap: .5rem;
-	justify-content: center;
-
-	& img {
-		width: 88px;
-		height: 31px;
-		margin: 0;
-	}
 }
 
 button {

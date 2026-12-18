@@ -70,7 +70,7 @@
 		width: 100%;
 		height: 100%;
 		margin: 0;
-		transition: transform .3s var(--bezier-bounce);
+		transition: transform .3s var(--bounce);
 
 		&:hover {
 			transform: scale(2) translate(0, -20%);

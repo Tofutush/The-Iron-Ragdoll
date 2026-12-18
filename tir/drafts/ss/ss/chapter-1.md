@@ -156,4 +156,4 @@ We waved each other goodbye, and I headed home.
 
 Mom opened her mouth, but Dad stopped her by cutting in. "That's understandable, Harm. You can go to that school if you want to."
 
-Mom shot him a glare, but shrugged. I smiled sweetly at Dad, but while I was staring at him, he stole the last piece of tofu.
+Mom shot him a glare, but shrugged. I smiled sweetly at Dad. While I was staring at him and Mom at me, he stole the last piece of tofu.
