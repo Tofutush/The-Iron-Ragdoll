@@ -1,5 +1,8 @@
 {
     "layout": "fic.liquid",
     "parent": "Oneshots",
-    "tags": "Oneshots-fic"
+    "tags": "Oneshots-fic",
+    "css": [
+        "dialog"
+    ]
 }

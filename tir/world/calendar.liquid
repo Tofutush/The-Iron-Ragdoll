@@ -7,8 +7,9 @@ categories:
 widepage: true
 toc: false
 topToc: true
+css:
+  - calendar
 ---
-<link rel="stylesheet" href="/css/calendar.css"/>
 {% for month in calendar %}
   <div class="month-title">
     {% image "{{ month.bhname | downcase | append: ' month' }}" 200 '{{ month.bhname }}' %}

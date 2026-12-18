@@ -5,6 +5,12 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-17
+
+- Redesigned the [timeline](/world/timeline/);
+- Made the CSS system better. Honestly I don't know why I didn't think of this earlier;
+- Added `azalea month.png`;
+
 ## 2026-12-14
 
 - Added `god stained glass.png`, `tempest stand.png`, `tempest styles.png`;

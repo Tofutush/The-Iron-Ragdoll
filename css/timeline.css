@@ -1,0 +1,56 @@
+.timeline {
+	list-style: none;
+
+	li {
+		position: relative;
+		padding-left: 1.5em;
+		padding-bottom: .5em;
+
+		&::before {
+			content: '';
+			position: absolute;
+			width: 1.5em;
+			height: 1.5em;
+			background-color: var(--c);
+			border-radius: 99px;
+			border: 4px solid var(--bg);
+			left: calc(-0.75em - 2px);
+			z-index: 99;
+		}
+
+		&::after {
+			width: 4px;
+			height: 100%;
+			background-color: var(--text);
+			content: '';
+			display: block;
+			position: absolute;
+			top: 1em;
+			left: 0;
+		}
+
+		&:last-child::after {
+			display: none;
+		}
+
+		.tl-left {
+			color: var(--c);
+			font-weight: bold;
+		}
+	}
+}
+
+/* desktop. 倒反天罡 */
+@media only screen and (min-width: 780px) {
+	.timeline {
+		margin-left: 6em;
+
+		.tl-left {
+			color: var(--text) !important;
+			text-align: right;
+			width: 6em;
+			position: absolute;
+			right: calc(100% + 1.5em)
+		}
+	}
+}

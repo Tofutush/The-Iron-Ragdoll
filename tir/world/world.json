@@ -1,5 +1,8 @@
 {
     "layout": "world.liquid",
     "parent": "World",
-    "toc": true
+    "toc": true,
+    "css": [
+        "chs"
+    ]
 }
