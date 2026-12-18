@@ -1,24 +1,17 @@
 .month-title {
-	font-size: var(--font-size);
 	margin: 3em 0 1em 0;
 	display: flex;
 	justify-content: center;
-	gap: 2em;
+	gap: 1em;
 
 	.month-number,
-	.month-name {
+	h2 {
 		text-align: center;
 		margin: 0;
 	}
 
-	.month-name {
-		font-size: var(--font-size-h2);
-	}
-
 	img {
 		user-select: none;
-		height: 100px;
-		width: auto;
 	}
 
 	&>:last-child {
@@ -91,7 +84,6 @@
 	.month-title {
 		flex-direction: column;
 		align-items: center;
-		gap: 1em;
 
 		&>:last-child {
 			display: none;
