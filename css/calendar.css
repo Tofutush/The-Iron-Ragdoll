@@ -2,7 +2,7 @@
 	margin: 3em 0 1em 0;
 	display: flex;
 	justify-content: center;
-	gap: 1em;
+	gap: 2em;
 
 	.month-number,
 	h2 {
@@ -11,6 +11,8 @@
 	}
 
 	img {
+		height: 100px;
+		width: auto;
 		user-select: none;
 	}
 

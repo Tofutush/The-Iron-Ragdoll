@@ -12,12 +12,13 @@ css:
 ---
 {% for month in calendar %}
   <div class="month-title">
-    {% image "{{ month.bhname | downcase | append: ' month' }}" 200 '{{ month.bhname }}' %}
+    {% assign img = month.bhname | downcase | append: ' month' %}
+    {% image img 200 month.bhname %}
     <div>
       <p class="month-number lighter-text">{{ forloop.index | padStart: 2, '0' }}</p>
       <h2 id="{{ month.name | downcase }}">{{ month.bhname }}</h2>
     </div>
-    {% image "{{ month.bhname | downcase | append: ' month' }}" 200 '{{ month.bhname }}' %}
+    {% image img 200 month.bhname %}
   </div>
   <div class="calendar">
     {% for day in month.days %}
