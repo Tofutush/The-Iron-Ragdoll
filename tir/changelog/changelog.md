@@ -5,6 +5,10 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-19
+
+- Added `equestria card.png`, `trinket wand.png`, `fern knees.png`, `sundae.png`;
+
 ## 2026-12-17
 
 - Redesigned the [timeline](/world/timeline/);

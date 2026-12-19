@@ -1040,8 +1040,7 @@
     "ch": [
       "fern"
     ],
-    "date": "2024-11-08",
-    "kind": "fullbody"
+    "date": "2024-11-08"
   },
   {
     "name": "snowball lights",
@@ -7020,8 +7019,7 @@
     "date": "2026-11-27",
     "ch": [
       "trinket"
-    ],
-    "kind": "fullbody"
+    ]
   },
   {
     "name": "sparrow view source",
@@ -7151,5 +7149,35 @@
   {
     "name": "lily month",
     "date": "2026-12-18"
+  },
+  {
+    "name": "equestria card",
+    "date": "2026-12-19",
+    "ch": [
+      "equestria"
+    ]
+  },
+  {
+    "name": "trinket wand",
+    "date": "2026-12-19",
+    "ch": [
+      "trinket"
+    ],
+    "kind": "fullbody"
+  },
+  {
+    "name": "fern knees",
+    "date": "2026-12-19",
+    "ch": [
+      "fern"
+    ],
+    "kind": "fullbody"
+  },
+  {
+    "name": "sundae",
+    "date": "2026-12-19",
+    "ch": [
+      "sundae"
+    ]
   }
 ]
