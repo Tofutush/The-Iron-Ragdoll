@@ -24,15 +24,15 @@ for (let z = 0; z < characters.length; z++) {
 }
 const year = [
 	['Jan', 31, 'Plum'],
-	['Feb', 28, 'Hibiscus'],
+	['Feb', 28, 'Powder'],
 	['Mar', 31, 'Cotton'],
-	['Apr', 30, 'Peony'],
+	['Apr', 30, 'Hibiscus'],
 	['May', 31, 'Phoenix'],
 	['Jun', 30, 'Lotus'],
 	['Jul', 31, 'Lily'],
-	['Aug', 31, 'Jasmine'],
+	['Aug', 31, 'Egg'],
 	['Sep', 30, 'Orchid'],
-	['Oct', 31, 'Azalea'],
+	['Oct', 31, 'Bougainvillea'],
 	['Nov', 30, 'Chrysanthemum'],
 	['Dec', 31, 'Bauhinia']
 ];
