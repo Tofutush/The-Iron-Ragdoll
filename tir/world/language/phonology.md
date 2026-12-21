@@ -16,69 +16,62 @@ Bauhinian features 6 vowels and 26 consonants. May [God](/world/mythology/#god) 
 ## Vowels
 
 | Order | Latin | Sound-alike         | سەث |
-| ----- | ----- | ------------------- | ---------------- |
-| 1     | a     | m**aw** / **a**pple | ئا               |
-| 2     | e     | s**e**t             | ئە               |
-| 3     | ë     | t**ea**             | ئې               |
-| 4     | i     | t**i**p             | ئى               |
-| 5     | o     | s**oa**p            | ئو               |
-| 6     | u     | l**oo**p            | ئۇ               |
+| ----- | ----- | ------------------- | --- |
+| 1     | a     | m**aw** / **a**pple | ئا  |
+| 2     | e     | s**e**t             | ئە  |
+| 3     | ë     | t**ea**             | ئې  |
+| 4     | i     | t**i**p             | ئى  |
+| 5     | o     | s**oa**p            | ئو  |
+| 6     | u     | l**oo**p            | ئۇ  |
 
 > [!note]+
 > "ë" can be "ee" if you're lazy (and is always "ee" in slugs on this website). By the way, Windows Powertoys has a pretty good Quick Accent thing!
 
 ### Compound vowels
 
-| Latin | Sound-alike                                                                       | سەث |
-| ----- | --------------------------------------------------------------------------------- | ---------------- |
-| aw    | b**au**hinian. Just this one place. I don't permit this to be used anywhere else. | ئاۋ              |
-| ai    | t**y**pe (note how the second letter is a "y" but is spelled "i" in Latin)        | ئاي              |
-| ei    | s**ay**                                                                           | ئەي              |
+| Latin | Sound-alike   | سەث |
+| ----- | ------------- | --- |
+| aw    | b**au**hinian | ئاۋ |
+| ai    | t**y**pe      | ئاي |
+| ei    | s**ay**       | ئەي |
+
+Note how in the latter two examples, the Latin is spelled with an "i" despite the Arabic spelling being "y."
 
 ## Consonants
 
-| Order | Latin | Sound-alike                         | سەث |
-| ----- | ----- | ----------------------------------- | ---------------- |
-| 7     | b     |                                     | ب                |
-| 8     | p     |                                     | پ                |
-| 9     | d     |                                     | د                |
-| 10    | t     |                                     | ت                |
-| 11    | k     |                                     | ك                |
-| 12    | g     |                                     | گ                |
-| 13    | f     |                                     | ف                |
-| 14    | v     |                                     | ڤ                |
-| 15    | h     |                                     | ھ                |
-| 16    | m     |                                     | م                |
-| 17    | n     |                                     | ن                |
-| 18    | y     |                                     | ي                |
-| 19    | w     |                                     | ۋ                |
-| 20    | l     |                                     | ل                |
-| 21    | z     |                                     | ز                |
-| 22    | c     | ca**ts**                            | څ                |
-| 23    | s     |                                     | س                |
-| 24    | zh    | **j**uice and mea**s**ure both work | ج                |
-| 25    | ch    |                                     | چ                |
-| 26    | sh    |                                     | ش                |
-| 27    | r     | **r**aw, to**r**e                   | ر                |
-| 28    | j     | 机                                   | ژ                |
-| 29    | q     | 期                                   | ق                |
-| 30    | x     | 希                                   | خ                |
-| 31    | th    | **th**ing                           | ث                |
-| 32    | dh    | **th**e                             | ذ                |
+| Order | Latin | Sound-alike             | سەث |
+| ----- | ----- | ----------------------- | --- |
+| 7     | b     |                         | ب   |
+| 8     | p     |                         | پ   |
+| 9     | d     |                         | د   |
+| 10    | t     |                         | ت   |
+| 11    | k     |                         | ك   |
+| 12    | g     |                         | گ   |
+| 13    | f     |                         | ف   |
+| 14    | v     |                         | ڤ   |
+| 15    | h     |                         | ھ   |
+| 16    | m     |                         | م   |
+| 17    | n     |                         | ن   |
+| 18    | y     |                         | ي   |
+| 19    | w     |                         | ۋ   |
+| 20    | l     |                         | ل   |
+| 21    | z     |                         | ز   |
+| 22    | c     | ca**ts**                | څ   |
+| 23    | s     |                         | س   |
+| 24    | zh    | **j**uice / mea**s**ure | ج   |
+| 25    | ch    |                         | چ   |
+| 26    | sh    |                         | ش   |
+| 27    | r     | **r**aw, to**r**e       | ر   |
+| 28    | j     | 机                       | ژ   |
+| 29    | q     | 期                       | ق   |
+| 30    | x     | 希                       | خ   |
+| 31    | th    | **th**ing               | ث   |
+| 32    | dh    | **th**e                 | ذ   |
 
 > [!info]- Note on the letter choices
 > The script is largely based on the Uyghurche alphabet. I mixed and matched some letters from different languages here. I'm not sure which ones are absent from Arabic since I only learned Uyghurche and not Arabic, but for the ones not present in Uyghurche, ث and ذ are from Arabic, څ is from Pashto, and ڤ is from Kurdish, Swahili, and a number of other languages.[^2]
 >
 > The only letters for which I changed the pronunciation drastically were ق ,ژ, and خ, into Chinese j, q, and x, respectively. This is because I can't find any readily-available equivalent and don't want to add my own little dots while knowing shit.
-
-### Compound consonants
-
-| Latin | Sound-alike | سەث |
-| ----- | ----------- | ---------------- |
-| dr    | **dr**ive   | جر               |
-| tr    | **tr**ee    | چر               |
-
-Other consonant combos exist, but these are the only ones with different Latin spelling.
 
 ## Writing rules
 

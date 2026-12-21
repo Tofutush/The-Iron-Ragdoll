@@ -1,6 +1,7 @@
 ---
 chNum: 3
 ---
+
 When Sky walked back in, he had changed out of his MSS uniform and into a red checkered shirt. If my experiences in elementary school were to trust, this would be the uniform of the type of teacher that acted all nice but graded harshly.
 
 "Can anybody define the term 'cold war' for me?" Sky asked after the class bell ended.
