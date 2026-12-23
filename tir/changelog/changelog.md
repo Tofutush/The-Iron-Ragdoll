@@ -8,6 +8,8 @@ eleventyNavigation:
 ## 2026-12-23
 
 - Added timeline sections to character profiles;
+- 改善了中文站结构；
+- 增加了中文[搜索](/中文/搜索/)（虽然还没啥可搜……）；
 
 ## 2026-12-19
 

@@ -4,6 +4,9 @@ function storyPlugin(eleventyConfig) {
 	eleventyConfig.addCollection("stories", collection =>
 		collection.getFilteredByGlob('tir/stories/*.md').sort((a, b) => storyOrder.indexOf(a.fileSlug) - storyOrder.indexOf(b.fileSlug))
 	);
+	eleventyConfig.addCollection("storieszh", collection =>
+		collection.getFilteredByGlob('tir/中文/故事/*.md').sort((a, b) => storyOrder.indexOf(a.data.equiv) - storyOrder.indexOf(b.data.equiv))
+	);
 	eleventyConfig.addCollection("storyTags", collection => {
 		let stories = collection.getFilteredByGlob('tir/stories/*.md');
 		return [...new Set([].concat(...stories.map(s => s.data.myTags || [])))].sort((a, b) => a.localeCompare(b));

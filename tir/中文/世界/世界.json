@@ -1,0 +1,8 @@
+{
+	"parent": "世界",
+	"layout": "article.liquid",
+	"tags": [
+		"worldzh"
+	],
+	"toc": true
+}

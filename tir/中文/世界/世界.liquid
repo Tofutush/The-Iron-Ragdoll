@@ -1,0 +1,13 @@
+---
+layout: article.liquid
+title: 世界
+desc: 铁打洋娃娃的世界观！
+parent: 铁打洋娃娃
+override:tags: []
+---
+
+<ul>
+{% for file in collections.worldzh %}
+	{% include 'fileli', file: file %}
+{% endfor %}
+</ul>
