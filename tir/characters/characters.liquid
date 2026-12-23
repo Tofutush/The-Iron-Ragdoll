@@ -16,6 +16,7 @@ eleventyComputed:
 parent: Characters
 css:
   - gallery
+  - timeline
 ---
 <link rel="stylesheet" href="/css/characters.css"/>
 <div style="--accent: {{ ch.color }}">
@@ -65,6 +66,8 @@ css:
     {% if ch.about %}<a href="#about">About</a>{% endif %}
     {% assign filteredStories = collections.stories | filterStory: ch.name %}
     {% if filteredStories.size > 0 %}<a href="#stories">Stories</a>{% endif %}
+    {% assign filteredTL = ch.name | filterTL %}
+    {% if filteredTL.size > 0 %}<a href="#timeline">Timeline</a>{% endif %}
     {% assign majorRelations = relationships | getMajorRels: ch.name %}
     {% assign minorRelations = relationships | getMinorRels: ch.name %}
     {% if majorRelations.size > 0 or minorRelations.size > 0 %}<a href="#relationships">Relationships</a>{% endif %}
@@ -115,8 +118,19 @@ css:
     {% if ch.about %}{{ ch.about | renderMD }}{% endif %}
   {% endif %}
   {% if filteredStories.size > 0 %}
-      <h2 id="stories">Stories</h2>
-      {% include 'storylist', stories: filteredStories %}
+    <h2 id="stories">Stories</h2>
+    {% include 'storylist', stories: filteredStories %}
+  {% endif %}
+  {% if filteredTL.size > 0 %}
+    <h2 id="timeline">Timeline</h2>
+    <ul class="timeline">
+      {% for item in filteredTL %}
+        <li>
+          <div class="tl-left">{{ item.time }}</div>
+          <div class="tl-right">{{ item.label }}</div>
+        </li>
+      {% endfor %}
+    </ul>
   {% endif %}
   {% if majorRelations.size > 0 or minorRelations.size > 0 %}
     <h2 id="relationships">Relationships</h2>

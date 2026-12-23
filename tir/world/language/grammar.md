@@ -54,7 +54,7 @@ Bauhinian is an agglutinative (kinda?) language with a SOV sentence order.
 
 As for formal and informal, I hope you know when to use which because I sure as hell don't but I like the idea of them.
 
-The hypothetical pronoun is used in hypothetical situations, similar to "you" or "one" in English. Like "you can't have your cake and eat it too."
+The hypothetical pronoun is used in hypothetical situations, similar to "you" or "one" in English. Like "you can't have your cake and eat it too." It's technically a shortening of څانا "human."
 
 Question pronouns can be found [here](#questions).
 
@@ -72,7 +72,7 @@ Many normal nouns, especially that of containers, such as "cup," "bottle," or "s
 | Blocks (blocky stuff)                 |     |
 | Lumps (half-solid stuff, like yogurt) |     |
 
-Example usage: پان فۇ چۇسا (three people).
+Example usage: پان فۇ څانا (three people).
 
 Bauhinian lacks any plural construction. The only plurals exist in pronouns.
 
@@ -442,7 +442,7 @@ For these, I got too lazy to think about it so you literally just use "that" ذ�
 
 | English                                                                                                 | سەث                                                           |
 | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
-| Sparky told me that the stock prices went down.                                                         | sparky me-ip tell dho price stock-ta lower                    |
+| Sparky told me that the stock prices went down.                                                         | sparky me-ip tell dho price-ik stock-ta lower                 |
 | Animus warned Sparky that she shouldn't cause trouble.                                                  | animus sparky-ip warn dho she trouble-ip yo-should-cause      |
 | She made me cry. ("She caused that I cried.")                                                           | she cause dho i cry                                           |
 | I want you to see me kill her. ("I wish that you see the process/method of me killing her.")            | i wish dho you i her-ip kill-ish de process/method-ip see     |
@@ -455,17 +455,41 @@ Note the difference between this and using quotes.
 | ---------------------------------------------------- | --- |
 | Animus warned Sparky, "you shouldn't cause trouble." |     |
 
-Also the difference between using ذو and 
+Some stupid sentences may need alternative expressions.
+
+| English                                                    | سەث                           |
+| ---------------------------------------------------------- | ----------------------------- |
+| I watched her watch TV. ("She watched TV. I watched her.") | she tv-ip watch. i her watch. |
 
 ## Derivations
 
-Or, how to turn a type of word into another!
+Or, how to turn a type of word into another! Some of these may have their unique dictionary entries if they take on a slightly different meaning, but they also generally work as suffixes that you can tack onto anything.
 
 ### Verb to noun
 
 That's ىش, the [verbal noun](#infinitive-verbal-noun) suffix!
 
-### Noun to other noun
+### To people / agent
+
+Aside from saying "دې څانا …", we can also add لىك to the end to make a person or an agent that induces whatever the original word was.
+
+| English             | سەث                                                                         | What               |
+| ------------------- | --------------------------------------------------------------------------- | ------------------ |
+| teacher             | ووو                                                                         | verb to person     |
+| scientist           |                                                                             | noun to person     |
+| celebrity           | <span data-gloss="propaganda, promotion, influence">كورسكارۇس</span>==لىك== | noun to person     |
+| hair dryer          |                                                                             | verb to agent      |
+| code linter (sorry) |                                                                             | attribute to agent |
+
+### Noun / attribute to verb
+
+Stuff like -ize or -ify: normalize, beautify. Add چاي to the end.
+
+| English   | سەث |
+| --------- | --- |
+| normalize |     |
+| subjugate |     |
+| clean     |     |
 
 ## Questions
 

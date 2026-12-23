@@ -5,6 +5,10 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-23
+
+- Added timeline sections to character profiles;
+
 ## 2026-12-19
 
 - Added `equestria card.png`, `trinket wand.png`, `fern knees.png`, `sundae.png`;
