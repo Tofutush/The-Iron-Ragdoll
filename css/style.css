@@ -623,6 +623,8 @@ nav>a:hover,
 				a {
 					color: var(--c);
 					text-decoration: none;
+					display: inline-block;
+					width: 100%;
 
 					&:hover,
 					&.active {
