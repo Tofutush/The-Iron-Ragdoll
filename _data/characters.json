@@ -1523,26 +1523,6 @@
     "trivia": "- 俄罗斯族。"
   },
   {
-    "name": "Moonflower",
-    "namezh": "月亮花",
-    "color": "#c78d0e",
-    "desc": "A dancer, but also an informer.",
-    "tags": [
-      "Westavia"
-    ],
-    "attr": {
-      "Nickname": "Flower",
-      "Nationality": "Westavian"
-    },
-    "palette": {
-      "robe": "#CCC122",
-      "hair": "#2e2e2e"
-    },
-    "about": "ئايگۈل, Uyghurche for Moonflower. Literally just ئاي (moon) + گۈل (flower).\n\nThe lead dancer of a traveling dance troupe. Also works as an informer for the WIS.",
-    "trivia": "- 维吾尔族",
-    "note": "- She has a monobrow."
-  },
-  {
     "name": "Cobalt",
     "namezh": "钴蚀天",
     "color": "#0e81c8",
@@ -1824,27 +1804,6 @@
     },
     "about": "Sugarcane was admitted to Spy School and later joined the MSS as the first place in the graduating class.",
     "desczh": "甘蔗从小到大对权威人物坚信不疑。小时候这指家长和老师，长大了后就是自己的上级。她总会努力去做到他们命令她去做的事，也坚信只要自己做好了，就能得到相应的奖励，而他们也会尽力保护她。\n\n她唯一一次感觉自己似乎被背叛时是妈妈让她跟万里晴老师说和谐声可能带了违禁品到学校。她原本以为和谐声只是带了个游戏机或啥的，结果是把刀。这让甘蔗很惊讶，又很后怕——和谐声带刀到学校干啥？但和谐声事后的反应又让甘蔗觉得刀不是她自己带的，而是别人故意放进去陷害她的。难道妈妈和糖霜阿姨撒谎了吗？难道大人不能永远信任吗？\n\n> 怎么可能呢。糖霜阿姨肯定有自己的原因，这轮不着我管，我只要把她要我做的事做好就行了！\n\n后面甘蔗，作为双角人，青春期是会换角的。这把甘蔗下得不轻，但是她最要好的发小和谐声，还有当时交的朋友果冻，都没能让她安心。只有妈妈，万里晴老师，和果冻的爸爸跳棋，这些同是双角人的人，帮她度过了这一时期。这事过后，她又找回了对大人，对权威人物的信任。\n\n万里晴要她向和谐声开枪时，她毫不迟疑地照做了，不是因为她宁愿和谐声死也不会违背命令，而是因为她知道枪里是空弹，因为国安部不会害她，不会真让她杀死自己的同学。达到了这种境地，国安部当然把她宠成个宝啊。"
-  },
-  {
-    "name": "Rose",
-    "namezh": "玫瑰",
-    "color": "#b7155b",
-    "tags": [
-      "Flower City",
-      "Bauhinia"
-    ],
-    "attr": {
-      "Soul": "Gas, rose-shaped",
-      "Birth": "2041-04-09",
-      "Nationality": "Bauhinian"
-    },
-    "palette": {
-      "dye": "#CC578A",
-      "hair": "#2e2e2e"
-    },
-    "about": "Rose went to the same elementary school as Harmony and Sugarcane.\n\nShe had always been the popular kid at school, but the only two kids she wasn't able to \"conquer\" were Sugarcane and Harmony, whom she despises and tells everyone else to isolate. And now that they've went to some fancy cool \"spy school,\" she's bound to cause them more trouble.",
-    "trivia": "- 壮族。\n- She can't wait to get to college so she can have her ears pierced and hair dyed.",
-    "desczh": "玫瑰和甘蔗还有和谐声是小学同学。她在学校一直很受欢迎，除了甘蔗和和谐声之外的人都喜欢她。所以她就带头孤立她们俩。现在，她俩去上了这个花里胡哨的“间谍学校”，玫瑰肯定要继续找她们麻烦。"
   },
   {
     "name": "Cosmo",
@@ -2452,5 +2411,104 @@
     },
     "about": "Tempest fled Westavia for Atlasia searching for freedom and opportunities. After a bit of doing legal jobs and getting heavily screwed over, she quickly found living as a criminal. After she met Jaguar, she started stealing shit with him.\n\nNothing else matters to Tempest more than material comfort, the feeling that she's living in luxury, the knowledge that she's way better off than her peers, and the superiority it gives her. She'd rather crash to death in a luxury car in her twenties than to live a stable but modest life and die of old age. Oh and she also loves the thrill of committing crimes (to be fair crime in Atlasia mainly just consists of infringing on rich people's property, which is what she does most as a thief after all) knowing she'll get away with it.\n\nIn short, she's insane, like 70% of the TIR cast. But she's among the top.",
     "trivia": "- Song: [Russian Girl - Женя Любич](https://youtu.be/x9MNAtd9hFE?si=BwSlG4LRF5jKySdf).\n- 柯尔克孜族 ironically。"
+  },
+  {
+    "name": "Ruby",
+    "namezh": "露比",
+    "color": "#d90d2b",
+    "desc": "Leader of the traveling dance troupe.",
+    "tags": [
+      "Westavia",
+      "Glitter Rainbow"
+    ],
+    "attr": {
+      "Nationality": "Westavian"
+    },
+    "about": "Ruby is the leader of Glitter Rainbow, a traveling dance troupe from Westavia. She loves traveling and seeing the larger world, and loves her fellow members like her family."
+  },
+  {
+    "name": "Glory",
+    "namezh": "荣耀",
+    "color": "#d36409",
+    "tags": [
+      "Westavia",
+      "Glitter Rainbow"
+    ],
+    "attr": {
+      "Nationality": "Westavian"
+    },
+    "about": "Member of the Glitter Rainbow."
+  },
+  {
+    "name": "Moonflower",
+    "namezh": "月亮花",
+    "color": "#c78d0e",
+    "tags": [
+      "Westavia",
+      "Glitter Rainbow"
+    ],
+    "attr": {
+      "Nickname": "Flower",
+      "Nationality": "Westavian"
+    },
+    "palette": {
+      "robe": "#CCC122",
+      "hair": "#2e2e2e"
+    },
+    "about": "Member of the Glitter Rainbow.",
+    "trivia": "- 维吾尔族",
+    "note": "- She has a monobrow."
+  },
+  {
+    "name": "Mint",
+    "namezh": "薄荷",
+    "color": "#06c179",
+    "tags": [
+      "Westavia",
+      "Glitter Rainbow"
+    ],
+    "attr": {
+      "Nationality": "Westavian"
+    },
+    "about": "Member of the Glitter Rainbow."
+  },
+  {
+    "name": "Glass",
+    "namezh": "玻璃",
+    "color": "#3db8f5",
+    "tags": [
+      "Westavia",
+      "Glitter Rainbow"
+    ],
+    "attr": {
+      "Nationality": "Westavian"
+    },
+    "about": "Member of the Glitter Rainbow."
+  },
+  {
+    "name": "Crystal",
+    "namezh": "水晶",
+    "color": "#0962d7",
+    "tags": [
+      "Westavia",
+      "Glitter Rainbow"
+    ],
+    "attr": {
+      "Nationality": "Westavian"
+    },
+    "about": "Member of the Glitter Rainbow."
+  },
+  {
+    "name": "Blaze",
+    "namezh": "烈焰",
+    "color": "#590fa3",
+    "tags": [
+      "Westavia",
+      "Glitter Rainbow"
+    ],
+    "attr": {
+      "Nationality": "Westavian"
+    },
+    "about": "Member of the Glitter Rainbow."
   }
 ]

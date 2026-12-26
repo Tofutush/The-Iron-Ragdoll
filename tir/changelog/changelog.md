@@ -5,6 +5,11 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-26
+
+- Added everyone in Moonflower's traveling dance troupe, [the Glitter Rainbow](/characters/tag/glitter-rainbow/);
+- Deleted a mystery character. Maybe I'll bring her back one day; repurpose her. No promises;
+
 ## 2026-12-23
 
 - Added timeline sections to character profiles;

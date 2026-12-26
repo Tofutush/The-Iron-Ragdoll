@@ -116,7 +116,7 @@ General rules; except when there are exceptions.
 - 2-syllable words stress the second syllable.
 - 3-syllable words stress either the second or the last, depending on the word.
 	- If a 2-syllable word got one suffix that made it 3-syllable, then: if the 2-syllable word was stressed on the first syllable then the 3-syllable one will also be stressed on the first.
-- Words with more syllables stress the second-to-last syllable.
+- Words with more syllables stress the second-to-last syllable. All the syllables before it will alternate. For example, 4-syllable words would be DONG-dong-**DONG**-dong, while 5-syllable words would be dong-DONG-dong-**DONG**-dong.
 - For irregular stressing patterns, syllables whose vowel is i are prioritized last. Because it's a short vowel.
 
 [^1]: That's actually 32 in total, same as Uyghurche even. But Uyghurche has clear front / back vowel pairings and I don't! Help. So many consonants. Yet I love every one of them dearly and don't want to delete any of them. (It's mostly to flex how many consonants I can pronounce well though.)

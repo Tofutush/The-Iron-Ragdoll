@@ -174,79 +174,6 @@ If there *is* a linking verb, then it goes on the linking verb.
 > [!note]+
 > "Be" *is* its own verb, تاي. Consider it perpetually omitted in favor of the predicate marking that looks exactly the same (just with agreement).
 
-### To
-
-(See also: [objective](#objective))
-
-By adding ڤا to a noun, it basically means "to" that noun, and can function as an indirect object. This is used in a wide variety of ways.
-
-1. Indirect object
-
-| English                 | سەث |
-| ----------------------- | --- |
-| I gave the book to her. |     |
-| I talked to her.        |     |
-
-2. Location
-
-| English               | سەث |
-| --------------------- | --- |
-| I went to the market. |     |
-
-### From
-
-Add زې to a noun and it starts meaning "from" that noun. It can also be used in a wide variety of ways.
-
-1. Good old "from"
-
-| English                     | سەث |
-| --------------------------- | --- |
-| I received a gift from her. |     |
-
-2. Location
-
-| English                  | سەث |
-| ------------------------ | --- |
-| I came back from school. |     |
-
-3. Comparison
-
-| English                         | سەث |
-| ------------------------------- | --- |
-| Nightsun is taller than Sparky. |     |
-
-### At
-
-Add با to a noun and you get the "at."
-
-1. Location
-
-| English             | سەث |
-| ------------------- | --- |
-| I'm at Sugarcane's. |     |
-
-2. Time
-
-| English           | سەث |
-| ----------------- | --- |
-| It's ten o'clock. |     |
-
-### With
-
-Add تون to a noun and you get "with."
-
-1. Using
-
-| English                    | سەث |
-| -------------------------- | --- |
-| I killed her with a knife. |     |
-
-2. By means of
-
-| English                  | سەث |
-| ------------------------ | --- |
-| I went to school by bus. |     |
-
 ## Verbs
 
 ### Evidentiality & epistemic modality
@@ -317,6 +244,10 @@ Evidentiality and epistemic modality are both still required (and omittable) whe
 | Should (low obligation) |     |
 | May (permission)        |     |
 | Can (ability)           |     |
+
+### Transitive and intransitive
+
+Only transitive verbs can take objects. That's the difference.
 
 ### Infinitive / verbal nouns
 
@@ -490,6 +421,88 @@ Stuff like -ize or -ify: normalize, beautify. Add چاي to the end.
 | normalize |     |
 | subjugate |     |
 | clean     |     |
+
+### Noun to attributes
+
+#### To
+
+(See also: [objective](#objective))
+
+By adding ڤا to a noun, it basically means "to" that noun.
+
+1. Indirect object
+
+| English                 | سەث |
+| ----------------------- | --- |
+| I gave the book to her. |     |
+| I talked to her.        |     |
+
+2. Location
+
+| English               | سەث |
+| --------------------- | --- |
+| I went to the market. |     |
+
+#### From
+
+Add زې to a noun and it starts meaning "from" that noun.
+
+1. Good old "from"
+
+| English                     | سەث |
+| --------------------------- | --- |
+| I received a gift from her. |     |
+
+2. Location
+
+| English                  | سەث |
+| ------------------------ | --- |
+| I came back from school. |     |
+
+3. Comparison
+
+| English                         | سەث |
+| ------------------------------- | --- |
+| Nightsun is taller than Sparky. |     |
+
+#### At
+
+Add با to a noun and you get the "at."
+
+1. Location
+
+| English             | سەث |
+| ------------------- | --- |
+| I'm at Sugarcane's. |     |
+
+2. Time
+
+| English           | سەث                                                                                                                                                                                                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| It's ten o'clock. |                                                                                                                                                                                                                                                                                                                           |
+| Happy new year.   | <span class="tippy-group"><span data-gloss="eclipse, year">كلىپسسو</span><span data-gloss="at">با</span> <span data-gloss="full, complete">توسكا</span> <span data-gloss="happy">ساپې</span><span data-gloss="you are">تاىق</span> <span data-gloss="imperative (I hope you will do this thing)">ۋاقاپۇسمو</span>!</span> |
+
+#### With
+
+Add تون to a noun and you get "with."
+
+1. Using
+
+| English                    | سەث |
+| -------------------------- | --- |
+| I killed her with a knife. |     |
+
+2. By means of
+
+| English                  | سەث |
+| ------------------------ | --- |
+| I went to school by bus. |     |
+
+3. "And"
+
+| English                    | سەث |
+| -------------------------- | --- |
+| I went to school with her. |     |
 
 ## Questions
 

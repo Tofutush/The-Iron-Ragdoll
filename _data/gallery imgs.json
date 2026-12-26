@@ -4563,19 +4563,13 @@
     "comment": "Art trade with Blank!"
   },
   {
-    "name": "rose stand",
+    "name": "old rose stand",
     "date": "2025-12-04",
-    "ch": [
-      "rose"
-    ],
     "kind": "fullbody"
   },
   {
-    "name": "rose adult",
-    "date": "2025-12-04",
-    "ch": [
-      "rose"
-    ]
+    "name": "old rose adult",
+    "date": "2025-12-04"
   },
   {
     "name": "qibli sunflower virgin",
@@ -4708,11 +4702,8 @@
     "kind": "thumb"
   },
   {
-    "name": "rose thumb",
+    "name": "old rose thumb",
     "date": "2025-12-14",
-    "ch": [
-      "rose"
-    ],
     "kind": "thumb"
   },
   {
@@ -5085,11 +5076,8 @@
     "kind": "soul"
   },
   {
-    "name": "rose soul",
+    "name": "old rose soul",
     "date": "2025-12-29",
-    "ch": [
-      "rose"
-    ],
     "kind": "soul"
   },
   {
