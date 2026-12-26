@@ -30,6 +30,7 @@ sa,pron.,she,سا
 su,pron.,they,سۇ
 ka,pron.,it,كا
 ku,pron.,they (inanimate),كۇ
+ca,pron.,hypothetical pronoun (technically a shortening of څانا),څا
 më,pron.,this,مې
 mu,pron.,these,مۇ
 chë,pron.,that,چې
@@ -75,8 +76,10 @@ fu,unit n.,unit noun for animate nouns,فۇ
 ,,,
 -nan,suffix,subject marking,-ـنان
 -ip,suffix,object marking,-ـىپ
--ba,suffix,"""to"" marking",-ـبا
+-va,suffix,"""to"" marking",-ـڤا
 -zë,suffix,"""from"" marking",-ـزې
+-ba,suffix,"""at"" marking",-ـبا
+-ton,suffix,"""with"" marking",-ـتون
 ,,,
 -ish,suffix,verbal noun suffix,-ـىش
 ,,,
@@ -88,6 +91,8 @@ yo,att.,"no, not",يو
 gak,exclam.,yes,گاك
 yop,exclam.,no,يوپ
 ,,,
+waqapusmo,att.,please (I hope you will do this),ۋاقاپۇسمو
+,,,
 mama,n.,mom,ماما
 papa,n.,dad,پاپا
 chacha,n.,older sister,چاچا
@@ -95,7 +100,7 @@ yaya,n.,younger sister,يايا
 tata,n.,older brother,تاتا
 kaka,n.,younger brother,كاكا
 ,,,
-chusa,n.,person; human,چۇسا
+cana,n.,person; human,څانا
 aka,n.,sun,ئاكا
 ete,n.,moon,ئەتە
 yami,n.,night,يامى
@@ -103,12 +108,28 @@ klipsso,n.,"year, (proper n.) the eclipse, new year",كلىپسسو
 dham,n.,tree,ذام
 mëyo,n.,cat,مېيو
 seitin,n.,apple,سەيتىن
-padhu,n.,gun (general),پاذۇ
+padhu,n.,gun,پاذۇ
 ,,,
 atla,n.,east,ئاتلا
 wesda,n.,west,ۋەسدا
 ,,,
+un,number,1,ئۇن
+,number,2,
 pan,number,3,پان
+,number,4,
+,number,5,
+,number,6,
+,number,7,
+,number,8,
+,number,9,
+,number,10,
+,number,100,
+,number,1000,
+,number,"10,000",
+,number,"100,000,000",
+,number,0,
+,number,0,
+,number,0,
 ,,,
 ,n.,red,
 ,n.,orange,
@@ -122,6 +143,27 @@ pan,number,3,پان
 ,n.,colorful,
 ,n.,grayscale,
 ,,,
-korskarus,n.,propaganda,كورسكارۇس 
-,,,
+,n.,plum flower,
+,n.,red powder puff,
+,n.,red silk-cotton flower,
+,n.,hibiscus flower,
+,n.,royal poinciana flower,
+,n.,lotus flower,
+,n.,lily flower,
+,n.,frangipani flower,
+,n.,moth orchid,
+,n.,bougainvillea,
+,n.,chrysanthemum,
 bawha,n.,bauhinia flower,باۋھا
+,n.,month,
+,,,
+korskarus,n.,"propaganda, promotion, influence",كورسكارۇس
+korskaruslik,n.,celebrity,كورسكارۇسلىك
+pakarosa,n.,paranoia,پاكاروسا
+,,,
+yëqidhay,n.,"seal, stamp",يېقىذاي
+,,,
+kutë,att.,cute,كۇتې
+kabuda,att.,stupid,كابۇدا
+sapë,att.,happy,ساپې
+toska,att.,"full, complete",توسكا
