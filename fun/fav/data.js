@@ -320,11 +320,6 @@ const data = [{
   desc: "Annoying devil-girl.",
   img: "/The-Iron-Ragdoll/img/ib6lw8wRYN-500.webp"
 }, {
-  name: "Moonflower",
-  color: "#c78d0e",
-  desc: "A dancer, but also an informer.",
-  img: "/The-Iron-Ragdoll/img/kh2TwBrER5-500.webp"
-}, {
   name: "Cobalt",
   color: "#0e81c8",
   desc: "Majiang-loving soul-dealer.",
@@ -389,11 +384,6 @@ const data = [{
   color: "#0fa982",
   desc: "Faithful student at Spy School.",
   img: "/The-Iron-Ragdoll/img/rDsfswLdUL-500.webp"
-}, {
-  name: "Rose",
-  color: "#b7155b",
-  desc: "",
-  img: "/The-Iron-Ragdoll/img/2KQtBdWNX9-500.webp"
 }, {
   name: "Cosmo",
   color: "#998cbd",
@@ -548,5 +538,40 @@ const data = [{
   name: "Tempest",
   color: "#2084ee",
   desc: "Queen of the pigtails.",
+  img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp"
+}, {
+  name: "Ruby",
+  color: "#d90d2b",
+  desc: "Leader of the traveling dance troupe.",
+  img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp"
+}, {
+  name: "Glory",
+  color: "#d36409",
+  desc: "",
+  img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp"
+}, {
+  name: "Moonflower",
+  color: "#c78d0e",
+  desc: "",
+  img: "/The-Iron-Ragdoll/img/kh2TwBrER5-500.webp"
+}, {
+  name: "Mint",
+  color: "#06c179",
+  desc: "",
+  img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp"
+}, {
+  name: "Glass",
+  color: "#3db8f5",
+  desc: "",
+  img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp"
+}, {
+  name: "Crystal",
+  color: "#0962d7",
+  desc: "",
+  img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp"
+}, {
+  name: "Blaze",
+  color: "#590fa3",
+  desc: "",
   img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp"
 }, ];

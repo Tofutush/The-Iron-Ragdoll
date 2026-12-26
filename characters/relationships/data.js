@@ -257,10 +257,6 @@ const data = {
     color: "#e665d5",
     img: "/The-Iron-Ragdoll/img/ib6lw8wRYN-200.webp",
   }, {
-    id: "Moonflower",
-    color: "#c78d0e",
-    img: "/The-Iron-Ragdoll/img/kh2TwBrER5-200.webp",
-  }, {
     id: "Cobalt",
     color: "#0e81c8",
     img: "/The-Iron-Ragdoll/img/Ab19PaiUbR-200.webp",
@@ -312,10 +308,6 @@ const data = {
     id: "Sugarcane",
     color: "#0fa982",
     img: "/The-Iron-Ragdoll/img/oK5ook2Uo1-200.webp",
-  }, {
-    id: "Rose",
-    color: "#b7155b",
-    img: "/The-Iron-Ragdoll/img/2KQtBdWNX9-200.webp",
   }, {
     id: "Cosmo",
     color: "#998cbd",
@@ -439,6 +431,34 @@ const data = {
   }, {
     id: "Tempest",
     color: "#2084ee",
+    img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp",
+  }, {
+    id: "Ruby",
+    color: "#d90d2b",
+    img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp",
+  }, {
+    id: "Glory",
+    color: "#d36409",
+    img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp",
+  }, {
+    id: "Moonflower",
+    color: "#c78d0e",
+    img: "/The-Iron-Ragdoll/img/kh2TwBrER5-200.webp",
+  }, {
+    id: "Mint",
+    color: "#06c179",
+    img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp",
+  }, {
+    id: "Glass",
+    color: "#3db8f5",
+    img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp",
+  }, {
+    id: "Crystal",
+    color: "#0962d7",
+    img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp",
+  }, {
+    id: "Blaze",
+    color: "#590fa3",
     img: "/The-Iron-Ragdoll/img/V6YTJTL9cL-100.webp",
   }, ],
   rel: [{
@@ -1488,11 +1508,6 @@ const data = {
     rel2: "friend",
   }, {
     source: "Harmony",
-    target: "Rose",
-    rel1: "elementary school classmate",
-    rel2: "elementary school classmate",
-  }, {
-    source: "Harmony",
     target: "Cosmo",
     rel1: "classmate",
     rel2: "classmate",
@@ -1514,11 +1529,6 @@ const data = {
     target: "Jelly",
     rel1: "friend",
     rel2: "friend",
-  }, {
-    source: "Sugarcane",
-    target: "Rose",
-    rel1: "elementary school classmate",
-    rel2: "elementary school classmate",
   }, {
     source: "Sugarcane",
     target: "Cosmo",
@@ -1591,6 +1601,132 @@ const data = {
     target: "Dart",
     rel1: "friend",
     rel2: "friend",
+    minor: true
+  }, {
+    source: "Ruby",
+    target: "Glory",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Ruby",
+    target: "Moonflower",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Ruby",
+    target: "Mint",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Ruby",
+    target: "Glass",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Ruby",
+    target: "Crystal",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Ruby",
+    target: "Blaze",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Glory",
+    target: "Moonflower",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Glory",
+    target: "Mint",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Glory",
+    target: "Glass",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Glory",
+    target: "Crystal",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Glory",
+    target: "Blaze",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Moonflower",
+    target: "Mint",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Moonflower",
+    target: "Glass",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Moonflower",
+    target: "Crystal",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Moonflower",
+    target: "Blaze",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Mint",
+    target: "Glass",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Mint",
+    target: "Crystal",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Mint",
+    target: "Blaze",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Glass",
+    target: "Crystal",
+    rel1: "colleague, younger sister",
+    rel2: "colleague, older sister",
+    minor: true
+  }, {
+    source: "Glass",
+    target: "Blaze",
+    rel1: "colleague",
+    rel2: "colleague",
+    minor: true
+  }, {
+    source: "Crystal",
+    target: "Blaze",
+    rel1: "colleague",
+    rel2: "colleague",
     minor: true
   }, ]
 };

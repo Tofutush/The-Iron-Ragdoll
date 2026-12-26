@@ -1,6 +1,6 @@
 
 const data = {
-  "ch": ["Sparky", "Amber", "Peacock", "Willow", "Ribbon", "Qibli", "Sky", "Firecrackers", "Myriad", "Alaska", "Tomato", "Potato", "Guillotine", "Tephra", "Jerboa", "Jam", "Trinket", "Nebula", "Fantasy", "Ironheart", "Nightsun", "Goose", "Pumpkin", "Halcyon", "Paperweight", "Gecko", "Lark", "Pearl", "Fern", "Snake", "Snowball", "Buttercup", "Beauty", "Chastity", "Devotion", "Elegance", "Animus", "Cherry", "Hyrax", "Bramble", "Bunchberry", "Peach", "Orchid", "Peony", "Kismet", "Pinecone", "Rosemary", "Dragonfly", "Koala", "Kangaroo", "Frosting", "Jaculus", "Candlelight", "Sundew", "Sunflower", "Starry", "Icicle", "Helsinki", "Mooncake", "Thyme", "Natasha", "Moonflower", "Cobalt", "Kaleidoscope", "Nightingale", "Skyhawk", "Moonbeam", "Melody", "Tundra", "Vampire", "Jackalope", "Whiteout", "Entity", "Harmony", "Sugarcane", "Rose", "Cosmo", "Sunny", "Thunder", "Jewel", "Jelly", "Jasmine", "Jinx", "Typhoon", "Tsunami", "Jumbo", "Mulberry", "Blackjack", "Holly", "Spark", "Chariot", "Equestria", "Ivory", "Tiara", "Cornflower", "Starlight", "Sparrow", "Mist", "Proxy", "Appaloosa", "Timber"],
+  "ch": ["Sparky", "Amber", "Peacock", "Willow", "Ribbon", "Qibli", "Sky", "Firecrackers", "Myriad", "Alaska", "Tomato", "Potato", "Guillotine", "Tephra", "Jerboa", "Jam", "Trinket", "Nebula", "Fantasy", "Ironheart", "Nightsun", "Goose", "Pumpkin", "Halcyon", "Paperweight", "Gecko", "Lark", "Pearl", "Fern", "Snake", "Snowball", "Buttercup", "Beauty", "Chastity", "Devotion", "Elegance", "Animus", "Cherry", "Hyrax", "Bramble", "Bunchberry", "Peach", "Orchid", "Peony", "Kismet", "Pinecone", "Rosemary", "Dragonfly", "Koala", "Kangaroo", "Frosting", "Jaculus", "Candlelight", "Sundew", "Sunflower", "Starry", "Icicle", "Helsinki", "Mooncake", "Thyme", "Natasha", "Cobalt", "Kaleidoscope", "Nightingale", "Skyhawk", "Moonbeam", "Melody", "Tundra", "Vampire", "Jackalope", "Whiteout", "Entity", "Harmony", "Sugarcane", "Cosmo", "Sunny", "Thunder", "Jewel", "Jelly", "Jasmine", "Jinx", "Typhoon", "Tsunami", "Jumbo", "Mulberry", "Blackjack", "Holly", "Spark", "Chariot", "Equestria", "Ivory", "Tiara", "Cornflower", "Starlight", "Sparrow", "Mist", "Proxy", "Appaloosa", "Timber", "Moonflower"],
   "rel": [
     [
       ["Sparky", "daughter"],
@@ -715,10 +715,6 @@ const data = {
       ["Sugarcane", "friend"]
     ],
     [
-      ["Harmony", "elementary school classmate"],
-      ["Rose", "elementary school classmate"]
-    ],
-    [
       ["Harmony", "classmate"],
       ["Cosmo", "classmate"]
     ],
@@ -733,10 +729,6 @@ const data = {
     [
       ["Harmony", "friend"],
       ["Jelly", "friend"]
-    ],
-    [
-      ["Sugarcane", "elementary school classmate"],
-      ["Rose", "elementary school classmate"]
     ],
     [
       ["Sugarcane", "classmate"],
@@ -846,7 +838,6 @@ const imgs = {
   Mooncake: "/The-Iron-Ragdoll/img/Q0SIqiGUWo-200.webp",
   Thyme: "/The-Iron-Ragdoll/img/cVEhsr1haL-200.webp",
   Natasha: "/The-Iron-Ragdoll/img/ib6lw8wRYN-200.webp",
-  Moonflower: "/The-Iron-Ragdoll/img/kh2TwBrER5-200.webp",
   Cobalt: "/The-Iron-Ragdoll/img/Ab19PaiUbR-200.webp",
   Kaleidoscope: "/The-Iron-Ragdoll/img/LMXonkwLqP-200.webp",
   Nightingale: "/The-Iron-Ragdoll/img/0wl8M_DeLf-200.webp",
@@ -860,7 +851,6 @@ const imgs = {
   Entity: "/The-Iron-Ragdoll/img/YglDaO_qaD-200.webp",
   Harmony: "/The-Iron-Ragdoll/img/CY2fmWJzMG-200.webp",
   Sugarcane: "/The-Iron-Ragdoll/img/rDsfswLdUL-200.webp",
-  Rose: "/The-Iron-Ragdoll/img/2KQtBdWNX9-200.webp",
   Cosmo: "/The-Iron-Ragdoll/img/scFrnq_kVy-200.webp",
   Sunny: "/The-Iron-Ragdoll/img/LQE_YBXArW-200.webp",
   Thunder: "/The-Iron-Ragdoll/img/-DCSm1hLip-200.webp",
@@ -886,4 +876,5 @@ const imgs = {
   Proxy: "/The-Iron-Ragdoll/img/Bf1ryBeAUw-200.webp",
   Appaloosa: "/The-Iron-Ragdoll/img/qTt7na_6sW-200.webp",
   Timber: "/The-Iron-Ragdoll/img/NiAsumSHis-200.webp",
+  Moonflower: "/The-Iron-Ragdoll/img/kh2TwBrER5-200.webp",
 };
