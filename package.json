@@ -8,7 +8,8 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "serve": "eleventy --serve --incremental --pathprefix=The-Iron-Ragdoll",
     "build": "eleventy --pathprefix=The-Iron-Ragdoll",
-    "buildneo": "eleventy"
+    "buildneo": "eleventy",
+    "servegem": "py .\\helpers\\gemini.py --dir _gem && agate --content ./_gem --hostname localhost"
   },
   "keywords": [],
   "author": "",
