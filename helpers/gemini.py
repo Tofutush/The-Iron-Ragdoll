@@ -2,6 +2,7 @@ import argparse
 import json
 from pathlib import Path
 import re
+import shutil
 
 ROOT = Path(__file__).resolve().parent.parent
 TIR = ROOT / "tir"
@@ -69,4 +70,6 @@ if __name__ == "__main__":
     outputDir = args.dir or "."
     basePath = args.base or ""
     outputPath = ROOT / outputDir
+    # copy gemini folder over
+    shutil.copytree((ROOT / "gemini"), outputPath, dirs_exist_ok=True)
     genCharacters(outputPath)

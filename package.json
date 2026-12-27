@@ -9,7 +9,8 @@
     "serve": "eleventy --serve --incremental --pathprefix=The-Iron-Ragdoll",
     "build": "eleventy --pathprefix=The-Iron-Ragdoll",
     "buildneo": "eleventy",
-    "servegem": "py .\\helpers\\gemini.py --dir _gem && agate --content ./_gem --hostname localhost"
+    "servegem": "py .\\helpers\\gemini.py --dir _gem && agate --content ./_gem --hostname localhost",
+    "buildgem": "py .\\helpers\\gemini.py --dir _gem"
   },
   "keywords": [],
   "author": "",
