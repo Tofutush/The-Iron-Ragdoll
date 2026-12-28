@@ -1,18 +1,17 @@
 ---
-layout: layout.liquid
-title: Tags
-key: story-tags
-desc: Story tags.
-parent: Stories
-pagefindIgnore: true
-eleventyNavigation:
-  order: 1
+layout: storyLayout.liquid
+pagination:
+  data: collections.storyTags
+  size: 1
+  alias: tagName
+  addAllPagesToCollections: true
+permalink: "stories/tags/{{ tagName | slug }}/"
+parent: "story-tags"
+eleventyComputed:
+  title: "Tag: {{ tagName }}"
+  desc: "Stories tagged {{ tagName }}"
+  navTitle: "{{ tagName }}"
+  key: "stories-{{ tagName }}"
 ---
-
-<h1>Tags</h1>
-<ul>
-  {% for tag in collections.storyTags %}
-    {% assign num = collections.stories | filterStoriesByTag: tag | size %}
-    <li><a href="/stories/tag/{{ tag | slug }}/">{% lucide 'tags' %} {{ tag }}</a><span class="lighter-text smaller-text"> ({{ num }} {% if num == 1 %}story{% else %}stories{% endif %})</span></li>
-  {% endfor %}
-</ul>
+{% assign filteredStories = collections.stories | filterStoriesByTag: tagName %}
+{% include 'storylist', stories: filteredStories %}

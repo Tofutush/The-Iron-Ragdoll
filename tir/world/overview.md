@@ -45,11 +45,11 @@ And although it's a heavy work in progress, know that everyone on the continent 
 I love it when many characters' lives intertwine and everyone is the protagonist of their own story but side characters in someone else's story, so that's basically TIR's structure too. There's no clear protagonist aside from Sparky, and no clear *main* storyline. That being said, here are some of the major storylines you can follow!
 
 - [Sparky](/characters/sparky/), the center of our universe. She solves mysteries and gets in trouble with her friends. Also her stepdad [Peacock](/characters/peacock/) is the personal attorney of chairman [Hyrax](/characters/hyrax/). Later, after Sparky grew up, [Hyrax](/characters/hyrax/) had his son [Animus](/characters/animus/) replace him as the chairman, and had Sparky become Animus's bodyguard. See her stories [here](/characters/sparky/#stories).
-- [Kismet](/characters/kismet/), the ~~dictator~~ president of Bauhinia, [has his own arc and all](/stories/tag/kismets-presidency/).
+- [Kismet](/characters/kismet/), the ~~dictator~~ president of Bauhinia, [has his own arc and all](/stories/tags/kismets-presidency/).
 - [Candlelight](/characters/candlelight/), a pile of misery, [goes through a lot of shit](/characters/candlelight/#stories).
 - [Sunflower](/characters/sunflower/), a girl who paracosms, [dies](/characters/sunflower/#stories).
 - [Qibli](/characters/qibli/), one of Sparky's friends, [becomes an outlaw and stuff](/characters/qibli/#stories).
 - [Sky](/characters/sky/), one of Sparky's friends, [becomes a spymaster and stuff](/stories/poker-spies/) and then goes to teach at Spy School.
-- [Harmony](/characters/harmony/) and [Sugarcane](/characters/sugarcane/)'s friendship gets tested as [they go to said spy school](/stories/tag/spy-school/).
+- [Harmony](/characters/harmony/) and [Sugarcane](/characters/sugarcane/)'s friendship gets tested as [they go to said spy school](/stories/tags/spy-school/).
 
 Of course there are many more characters and their arcs, but that's about it for the overview!

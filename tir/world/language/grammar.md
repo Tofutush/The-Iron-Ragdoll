@@ -27,12 +27,18 @@ Oh boy, here we go.
 
 Bauhinian is an agglutinative (kinda?) language with a SOV sentence order.
 
-## Affix adding rules
+### Affix adding rules
 
-- If a *suffix* is connecting to a vowel, the ى in the suffix gets dropped.
-	- Most suffixes start with an ى.
-- If an affix is being added to a word trunk, and the connecting letter from the *trunk* is an ى, then that ى gets dropped in *oral speech* but not written text.
-- If the affix is the same as the letter it's connecting to, you only keep 1 letter in written text.
+Specifically, for when it's two vowels connecting to each other.
+
+- If the vowel from the *trunk* is an ى, the ى gets dropped in oral speech, but is kept in writing.
+- If the vowel from the *affix* is an ى, the ى gets dropped in both oral speech and writing.
+- If the two vowels are the same vowel, only keep one in writing.
+
+Examples:
+
+- يامى + ئاكا = يامىاكا (pronounced yamaka)
+- پاذۇ + ىپ = پاذۇپ
 
 ## Nouns
 
@@ -66,7 +72,7 @@ Many normal nouns, especially that of containers, such as "cup," "bottle," or "s
 
 | Usage                                 | سەث |
 | ------------------------------------- | --- |
-| Animate (people, organizations)       | فۇ  |
+| People (people, organizations)        | فۇ  |
 | Animals                               |     |
 | Sheets (thin stuff)                   |     |
 | Blocks (blocky stuff)                 |     |
@@ -76,7 +82,7 @@ Example usage: پان فۇ څانا (three people).
 
 Bauhinian lacks any plural construction. The only plurals exist in pronouns.
 
-### Possessive
+### Possessive agreement
 
 The suffix تا is used on the possessor, and a corresponding suffix on the possessed, depending on the possessor's person and number. The owner, or just the possessor suffix on the owner, can be omitted if the context makes it clear.
 
@@ -99,11 +105,14 @@ See how patterned it is?? Aside from the 1st-person where the ۋ got replaced wi
 | Sparky's gun                      | <span class="tippy-group"><span data-gloss="gun">پاذۇ</span>==<span data-gloss="3p people possessed">س</span>== <span data-gloss="personal article">ئا</span> <span data-gloss="very sparkly">بەربەرلېن</span>==<span data-gloss="possessive">تا</span>==</span> |
 
 > [!note]+
-> Note that the suffixes for 1st person usually end with "m," while the ones for 2nd person informal usually end with "n." They are quite similar and may get mixed up often which isn't good, but I feel a magical spiritual connection from the letter "m" to the sense of self and the letter "n" to the sense of the other. That or I'm just making a Uyghurche clone because it's the only agglutinative language I know shit about. Regardless, Bauhinian is not a real language spoken by real people and most if not all of its materials will be in writing so I think it works.
+> The تا word is technically an [attribute](#attributes), explained in [possessive](#possessive).
+
+> [!note]+
+> Note that the suffixes for 1st person usually end with "m," while the ones for 2nd person informal usually end with "n." They are quite similar and may get mixed up often which isn't good, but I feel a magical spiritual connection from the letter "m" to the sense of self and the letter "n" to the sense of the other. That was some good bullshit but regardless, Bauhinian is not a real language spoken by real people and most if not all of its materials will be in writing so I think it works.
 
 #### Linking particle
 
-You can also use "[owner] دې [owned]" to link them, in cases when it's not literally ownership.
+You can also use "[owner] دې [owned]" to link them, in cases when it's not literally ownership. In this case, agreement is not needed but strict order has to be maintained.
 
 | English            | سەث                                                                                                                                                                                                                          |
 | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -139,9 +148,7 @@ There is no passive voice. To create the same effect, just omit the subject and 
 
 ### Predicate
 
-In English, predicates are what follows linking verbs. "I am Tofutush." "Sparky is cute." "She became a bodyguard." Predicates have their own suffix to mark them.
-
-The predicate marking needs to agree with the subject.
+In English, predicates are what follows linking verbs. "I am Tofutush." "Sparky is cute." "She became a bodyguard." Predicates have their own suffix to mark them, which needs to agree with the subject.
 
 | Person / Number | Singular | Plural |
 | --------------- | -------- | ------ |
@@ -153,16 +160,16 @@ The predicate marking needs to agree with the subject.
 
 Typically, in simple predicate sentences, the [subject marking](#subject) is often added.
 
-| English                                   | سەث                                                                                                                                                                                                                                                        |
-| ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| I am Tofutush.                            | <span class="tippy-group"><span data-gloss="I">ۋا</span>==<span data-gloss="subject marking">نان</span>==، <span data-gloss="personal article">ئا</span> <span data-gloss="Tofutush">توفۇتۇش</span>==<span data-gloss="1p predicate">تايم</span>==.</span> |
-| Sparky is cute. (With nominative omitted) | <span class="tippy-group"><span data-gloss="personal article">ئا</span> <span data-gloss="very sparkly">بەربەرلېن</span> <span data-gloss="cute">كۇتې</span>==<span data-gloss="3p predicate">تايس</span>==.</span>                                        |
+| English                                        | سەث                                                                                                                                                                                                                                                        |
+| ---------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| I am Tofutush.                                 | <span class="tippy-group"><span data-gloss="I">ۋا</span>==<span data-gloss="subject marking">نان</span>==، <span data-gloss="personal article">ئا</span> <span data-gloss="Tofutush">توفۇتۇش</span>==<span data-gloss="1p predicate">تايم</span>==.</span> |
+| Sparky is cute. (With subject marking omitted) | <span class="tippy-group"><span data-gloss="personal article">ئا</span> <span data-gloss="very sparkly">بەربەرلېن</span> <span data-gloss="cute">كۇتې</span>==<span data-gloss="3p predicate">تايس</span>==.</span>                                        |
 
 If you need to modify the sentences above with, say, [evidentiality or epistemic modality](#evidentiality-epistemic-modality), you can add that onto the predicate instead of the verb, as there is no verb. (In this situation, you can also choose to omit the predicate marker.)
 
-| English                                                               | سەث                                                                                                                                                                                                                                             |
-| --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| As we all know, you're stupid.                                        | <span class="tippy-group"><span data-gloss="you">نا</span> <span data-gloss="stupid">كابۇدا</span><span data-gloss="2p predicate">==تاين==</span><span data-gloss="evidentiality<br>universal">ىشا</span>.</span>                                  |
+| English                                                               | سەث                                                                                                                                                                                                                                                 |
+| --------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| As we all know, you're stupid.                                        | <span class="tippy-group"><span data-gloss="you">نا</span> <span data-gloss="stupid">كابۇدا</span><span data-gloss="2p predicate">==تاين==</span><span data-gloss="evidentiality<br>universal">ىشا</span>.</span>                                   |
 | She told me she is Qibli, and I trust her. (Predicate marker omitted) | <span class="tippy-group"><span data-gloss="she">سا</span> <span data-gloss="Qibli (meaningless)">قېبلې</span><span data-gloss="evidentiality<br>direct source">شۇ</span><span data-gloss="epistemic modality<br>very confident">مات</span>.</span> |
 
 If there *is* a linking verb, then it goes on the linking verb.
@@ -196,7 +203,7 @@ Evidentiality:
 | Direct source (heard it from the subject in question)                | -ىشۇ |
 
 > [!note]+ On universal
-> This isn't just for universal facts like the Sun rising in the west; its usage restriction is very loose. "You know" can essentially be expressed with this.
+> Universal isn't just for universal facts like the Sun rising in the west; its usage restriction is very loose. "You know" can essentially be expressed with this.
 
 > [!Note]+ On direct source
 > Direct source is used in contexts such as "Sparky told me she would eat dinner." If you want to express it, Bauhinians often say "Sparky would eat dinner" with the evidentiality of that. If it were "Sparky told me Nightsun would eat dinner," this stops being applicable (because Sparky isn't saying information about herself) and instead you either say the entire sentence, or say "Nightsun would eat dinner" with evidentiality set to however much you trust Sparky — though in the latter case you wouldn't be conveying that Sparky specifically told you that.
@@ -217,18 +224,18 @@ Epistemic modality:
 
 Had fun coming up with these examples.
 
-| English                                                                                                                                                                                                                                         | سەث                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| New Madoka Magica movie is coming out?! (Dubious source + neutral)                                                                                                                                                                              | مادوكا ماجىكا                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| Chastity is studying. (Direct source + doubtful)                                                                                                                                                                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| I got kidnapped by mermaids! (Experience + very confident)                                                                                                                                                                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| English                                                                                                                                                                                                                                         | سەث                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| New Madoka Magica movie is coming out?! (Dubious source + neutral)                                                                                                                                                                              | مادوكا ماجىكا                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Chastity is studying. (Direct source + doubtful)                                                                                                                                                                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| I got kidnapped by mermaids! (Experience + very confident)                                                                                                                                                                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | Animus, this is Nightsun. (Trusted source) Nightsun, this is Animus. (Untrusted source) <== said by Sparky after she bumped into Nightsun and Animus ran into them two. The irony here is that in such scenarios you usually use direct source. | <span class="tippy-group"><span data-gloss="personal article">ئا</span> <span data-gloss="excellence">ئەپتاناس</span>، <span data-gloss="this">مې</span> <span data-gloss="personal article">ئا</span> <span data-gloss="night">يامى</span><span data-gloss="sun">اكا</span><span data-gloss="evidentiality<br>trusted source">==ىثۇ==</span>. <span data-gloss="personal article">ئا</span> <span data-gloss="night">يامى</span><span data-gloss="sun">اكا</span>، <span data-gloss="this">مې</span> <span data-gloss="personal article">ئا</span> <span data-gloss="excellence">ئەپتاناس</span><span data-gloss="evidentiality<br>untrusted source">==ىثە==</span>.</span> |
-| My name is Tofutush. (Both omitted)                                                                                                                                                                                                             |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| My name is Tofutush. (universal, because I'm self-absorbed + omitted)                                                                                                                                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| Our nation is under attack! (universal + omitted)                                                                                                                                                                                               |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| OuR nAtIoN iS uNdEr AtTaCk! (universal (instead of untrusted source, to mirror & respond to the statement above) + doubtful)                                                                                                                    |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| The continent is flat. (Untrusted source + doubtful)                                                                                                                                                                                            |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| I'm either hungry (unconfident) or tired (confident).                                                                                                                                                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| My name is Tofutush. (Both omitted)                                                                                                                                                                                                             |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| My name is Tofutush. (universal, because I'm self-absorbed + omitted)                                                                                                                                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| Our nation is under attack! (universal + omitted)                                                                                                                                                                                               |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| OuR nAtIoN iS uNdEr AtTaCk! (universal (instead of untrusted source, to mirror & respond to the statement above) + doubtful)                                                                                                                    |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| The continent is flat. (Untrusted source + doubtful) <== said by a round-earther conspiracy theorist                                                                                                                                            |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| I'm either hungry (unconfident) or tired (confident).                                                                                                                                                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 
 ### Deontic modality
 
@@ -288,7 +295,7 @@ Attributes go after the nouns and verbs they're describing.
 
 ### Comparative and superlative
 
-How to say "good," "better," and "best?" No messy irregular forms, just regular suffixes.
+How to say "good," "better," and "best?" With suffixes, of course, like every damn thing around here.
 
 | English     | سەث     |
 | ----------- | ------- |
@@ -311,9 +318,13 @@ For example, take the word بەرلېن berlën (sparkly). Its first syllable is
 
 ### Tense & aspect
 
-Tense and aspect are optional and described using attributes. Some examples
+Tense and aspect are optional and described using attributes.
 
 Verbs have no habitual aspect. To say "Nightsun spies on people," you have to say "Nightsun is a people-spier."
+
+| English                     | سەث                       |
+| --------------------------- | ------------------------- |
+| Nightsun is a people-spier. | yamaka cana de spier-tais |
 
 ### Imperative
 
@@ -503,6 +514,10 @@ Add تون to a noun and you get "with."
 | English                    | سەث |
 | -------------------------- | --- |
 | I went to school with her. |     |
+
+#### Possessive
+
+Add تا to a word, and it means "of the word's," except the word you're modifying needs an agreement and in cases where the owner is clear this word can be omitted. See more in [possessive agreement](#possessive-agreement).
 
 ## Questions
 

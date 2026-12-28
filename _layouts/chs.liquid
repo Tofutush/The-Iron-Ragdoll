@@ -12,7 +12,7 @@ pagefindIgnore: true
 		<div class="tags">
 			<a href="/characters/" {% if page.url == "/characters/" %}aria-current="true"{% endif %}>All</a>
 			{% for t in tagsplot %}
-				<a href="/characters/tag/{{ t | slug }}/" {% if t == tag %}aria-current="true"{% endif %}>{{ t }}</a>
+				<a href="/characters/tags/{{ t | slug }}/" {% if t == tag %}aria-current="true"{% endif %}>{{ t }}</a>
 			{% endfor %}
 		</div>
 	</div>

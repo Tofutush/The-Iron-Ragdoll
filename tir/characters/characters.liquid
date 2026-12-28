@@ -97,7 +97,7 @@ css:
         <dt>Tags</dt>
         <dd>
           {% assign sortedTags = ch.tags | sort %}
-          {% for tag in sortedTags %}{% if forloop.index != 1 %}, {% endif %}<a href="/characters/tag/{{ tag | slug }}/">{{ tag }}</a>{% endfor %}
+          {% for tag in sortedTags %}{% if forloop.index != 1 %}, {% endif %}<a href="/characters/tags/{{ tag | slug }}/">{{ tag }}</a>{% endfor %}
         </dd>
       {% endif %}
     </dl>

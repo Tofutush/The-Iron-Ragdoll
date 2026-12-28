@@ -4,7 +4,7 @@ layout: layout.liquid
 <h1>{{ title }}</h1>
 {% if desc %}<p class="lighter-text">{{ desc }}</p>{% endif %}
 {% if categories %}
-    <p class="smaller-text lighter-text">Categories: {% assign sortedCats = categories | sort %}{% for cat in sortedCats %}{% if forloop.index != 1 %}, {% endif %}<a href="/world/category/{{ cat | slug }}/">{{ cat }}</a>{% endfor %}</p>
+    <p class="smaller-text lighter-text">Categories: {% assign sortedCats = categories | sort %}{% for cat in sortedCats %}{% if forloop.index != 1 %}, {% endif %}<a href="/world/categories/{{ cat | slug }}/">{{ cat }}</a>{% endfor %}</p>
 {% endif %}
 {{ content }}
 {% assign related = collections.all | eleventyNavigation: title %}

@@ -25,7 +25,7 @@ eleventyNavigation:
 	- [Scenario Generator](/fun/scenarios/)
 - Meta
 	- [Favorites Leaderboard](https://tofutush.leprd.space)
-	- [Blog posts about TIR](https://tofutush.github.io/tag/tir)
+	- [Blog posts about TIR](https://tofutush.github.io/tags/tir)
 	- [Microblog posts about TIR](https://tofutush.leprd.space/microblog/?tag=tir)
 - Random pages
 	- [Random file](/fun/random/file/)

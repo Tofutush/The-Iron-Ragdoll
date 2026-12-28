@@ -28,7 +28,7 @@ parent: Stories
 	{% if myTags %}
 		<dt>Tags</dt>
 		<dd>
-			{% assign sortedTags = myTags | sort %}{% for tag in sortedTags %}{% if forloop.index != 1 %}, {% endif %}<a href="/stories/tag/{{ tag | slug }}/">{{ tag }}</a>{% endfor %}
+			{% assign sortedTags = myTags | sort %}{% for tag in sortedTags %}{% if forloop.index != 1 %}, {% endif %}<a href="/stories/tags/{{ tag | slug }}/">{{ tag }}</a>{% endfor %}
 		</dd>
 	{% endif %}
 </dl>

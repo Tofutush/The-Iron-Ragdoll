@@ -5,9 +5,13 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-28
+
+- Changed the URL of the tag pages from "tag" to "tags" because it makes more sense;
+
 ## 2026-12-26
 
-- Added everyone in Moonflower's traveling dance troupe, [the Glitter Rainbow](/characters/tag/glitter-rainbow/);
+- Added everyone in Moonflower's traveling dance troupe, [the Glitter Rainbow](/characters/tags/glitter-rainbow/);
 - Deleted a mystery character. Maybe I'll bring her back one day; repurpose her. No promises;
 
 ## 2026-12-23

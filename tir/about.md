@@ -90,7 +90,7 @@ There's just this one for now and I don't know where else to put this.
 
 I'm a remarkably boring person and TIR is way more interesting than I am, but there are still some things I'd rather people know!
 
-I'm Tofutush[^1]. My pronouns are she/her. My age and location is that I remember the difference between red and green taxis. I speak Chinese and English. My least favorite color is, ironically, purple[^2]. I like cats and OCs. Here is a list of [places I'm at](https://tofutush.leprd.space/links/). Here are some [blog posts](https://tofutush.github.io/tag/tir), and [microblog posts](https://tofutush.leprd.space/microblog/?tag=tir) about TIR.
+I'm Tofutush[^1]. My pronouns are she/her. My age and location is that I remember the difference between red and green taxis. I speak Chinese and English. My least favorite color is, ironically, purple[^2]. I like cats and OCs. Here is a list of [places I'm at](https://tofutush.leprd.space/links/). Here are some [blog posts](https://tofutush.github.io/tags/tir), and [microblog posts](https://tofutush.leprd.space/microblog/?tag=tir) about TIR.
 
 My art requests are always open! Just leave me a message on either Neocities or my [guestbook](https://tofutush.leprd.space/guestbook/). Requests can be of fanart, your OCs, or mine if you wish. Do note that it's heavily up to me when I draw it, if at all; I don't do trades for the same reason, but it would be sweet if you'd draw me something back — but not before I had drawn your picture first!
 

@@ -8,7 +8,7 @@ noNav: true
 	const files = [
 		{% assign files = collections.all | eleventyNavigation: "Stories" %}
 		{% for file in files %}
-			{% unless file.url == '/stories/tag/' %}
+			{% unless file.url == '/stories/tags/' %}
 				"{{ file.url | htmlBaseUrl }}",
 			{% endunless %}
 		{% endfor %}

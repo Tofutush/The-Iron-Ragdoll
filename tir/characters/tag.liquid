@@ -1,18 +1,28 @@
 ---
-layout: layout.liquid
-title: Tags
-key: chs-tags
-desc: Character tags.
-parent: Characters
-pagefindIgnore: true
-eleventyNavigation:
-  order: 1
+layout: chs.liquid
+pagination:
+  data: tagsplot
+  size: 1
+  alias: tagName
+  addAllPagesToCollections: true
+permalink: "characters/tags/{{ tagName | slug }}/"
+parent: "chs-tags"
+eleventyComputed:
+  title: "Tag: {{ tagName }}"
+  desc: "Characters tagged {{ tagName }}"
+  navTitle: "{{ tagName }}"
+  key: "chs-{{ tagName }}"
+css:
+  - chs
 ---
-
-<h1>Tags</h1>
-<ul>
-  {% for tag in tagsplot %}
-    {% assign num = tag | filterChByTag | size %}
-    <li><a href="/characters/tag/{{ tag | slug }}/">{% lucide 'tags' %} {{ tag }}</a><span class="lighter-text smaller-text"> ({{ num }} character{% if num != 1 %}s{% endif %})</span></li>
-  {% endfor %}
-</ul>
+{% assign filteredChs = tagName | filterChByTag %}
+{% include 'chs', chs: filteredChs %}
+{% assign slugged = tagName | slug %}
+{% if collections[slugged] %}
+  <h2>Related files</h2>
+  <ul>
+    {% for file in collections[slugged] %}
+      {% include 'fileLi', file: file %}
+    {% endfor %}
+  </ul>
+{% endif %}
