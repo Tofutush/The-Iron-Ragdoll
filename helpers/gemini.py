@@ -47,18 +47,28 @@ def genCharacters(outputPath):
     chPage = f"# Characters\n\n{"\n".join(list(map(lambda ch: f"=> {ch['name'].lower()} {ch['name']}", characters)))}"
     for ch in characters:
         name = ch["name"].lower()
-        output = "# " + ch["name"]
         chdir = chsDir / name
         chdir.mkdir(parents=True, exist_ok=True)
-        (chdir / "index.gmi").write_text(output, encoding="utf-8")
-        # backstories
+        output = f"# {ch["name"]}\n\n"
+        if ch.get("desc"):
+            output += ch["desc"] + "\n\n"
+        if ch.get("quote"):
+            output += "> " + ch["quote"] + "\n\n"
+        # backstory here
         backstoryPath = TIR / f"characters/backstory/{ch['name'].lower()}.md"
         if backstoryPath.exists():
-            backstory = f"# {ch['name']}'s Backstory\n" + mdStrip(
+            backstory = f"# {ch['name']}'s Backstory\n\n=> ../ Back\n" + mdStrip(
                 backstoryPath.read_text(encoding="utf-8")
             )
             (chdir / "backstory/").mkdir(parents=True, exist_ok=True)
             (chdir / "backstory/index.gmi").write_text(backstory, encoding="utf-8")
+            output += "=> backstory Backstory\n\n"
+        # attrs
+        output += "## Info\n\n"
+        if ch.get("attr"):
+            for k in ch["attr"]:
+                output += f"* {k}: {ch['attr'][k]}\n"
+        (chdir / "index.gmi").write_text(output, encoding="utf-8")
         # index page link
         chPage += f"=> {name} {ch['name']}\n"
     (chsDir / "index.gmi").write_text(chPage, encoding="utf-8")
@@ -84,9 +94,13 @@ def genStories(outputPath, basePath):
         # actual file
         sDir = storiesDir / titleSlug
         sDir.mkdir(parents=True, exist_ok=True)
-        storyPage = f"# {title}\n\Cast:\n{"\n".join(list(map(lambda ch: f"=> {basePath}/characters/{ch} {ch.capitalize()}", chs)))}\n{text}"
+        storyPage = f"# {title}\nCast:\n{"\n".join(list(map(lambda ch: f"=> {basePath}/characters/{ch} {ch.capitalize()}", chs)))}\n{text}"
         (sDir / "index.gmi").write_text(storyPage, encoding="utf-8")
     (storiesDir / "index.gmi").write_text(storiesPage, encoding="utf-8")
+
+
+def genWorld(outputPath):
+    pass
 
 
 if __name__ == "__main__":
