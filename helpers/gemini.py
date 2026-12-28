@@ -41,11 +41,10 @@ parser.add_argument("--base", type=str, help="Base url, like ~tofutush or someth
 def genCharacters(outputPath):
     chsDir = outputPath / "characters"
     chsDir.mkdir(parents=True, exist_ok=True)
-    # index page
-    chPage = "# Characters\n\n"
     characters = json.loads(
         (ROOT / "_data/characters.json").read_text(encoding="utf-8")
     )
+    chPage = f"# Characters\n\n{"\n".join(list(map(lambda ch: f"=> {ch['name'].lower()} {ch['name']}", characters)))}"
     for ch in characters:
         name = ch["name"].lower()
         output = "# " + ch["name"]
@@ -65,25 +64,29 @@ def genCharacters(outputPath):
     (chsDir / "index.gmi").write_text(chPage, encoding="utf-8")
 
 
-def genStories(outputPath):
+def genStories(outputPath, basePath):
     storiesDir = outputPath / "stories"
     storiesDir.mkdir(parents=True, exist_ok=True)
-    storiesPage = """# Stories\n\n"""
-    stories = (TIR / "stories").glob("*.md")
-    for s in stories:
-        if s == "Oneshots":
+    order = json.loads((ROOT / "_data/stories.json").read_text(encoding="utf-8"))
+    storiesPage = "# Stories\n\n"
+    for name in order:
+        if name == "oneshots":
             continue
+        s = (TIR / f"stories/{name}.md").read_text(encoding="utf-8")
         # data
-        fm = frontmatter.load(s)
+        fm = frontmatter.load(TIR / f"stories/{name}.md")
         title = fm.metadata.get("title")
         titleSlug = slug(title)
         chs = fm.metadata.get("chs")
-        text = mdStrip(s.read_text(encoding="utf-8"))
+        text = mdStrip(s)
+        # add to stories page
+        storiesPage += f"=> {titleSlug} {title}\n"
         # actual file
         sDir = storiesDir / titleSlug
         sDir.mkdir(parents=True, exist_ok=True)
-        storyPage = f"# {title}\n\n"
-        # (sDir / "index.gmi").write_text()
+        storyPage = f"# {title}\n\Cast:\n{"\n".join(list(map(lambda ch: f"=> {basePath}/characters/{ch} {ch.capitalize()}", chs)))}\n{text}"
+        (sDir / "index.gmi").write_text(storyPage, encoding="utf-8")
+    (storiesDir / "index.gmi").write_text(storiesPage, encoding="utf-8")
 
 
 if __name__ == "__main__":
@@ -94,4 +97,4 @@ if __name__ == "__main__":
     # copy gemini folder over
     shutil.copytree((ROOT / "gemini"), outputPath, dirs_exist_ok=True)
     genCharacters(outputPath)
-    genStories(outputPath)
+    genStories(outputPath, basePath)
