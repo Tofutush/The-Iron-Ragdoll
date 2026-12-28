@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import re
 import shutil
+import frontmatter
 
 ROOT = Path(__file__).resolve().parent.parent
 TIR = ROOT / "tir"
@@ -41,61 +42,48 @@ def genCharacters(outputPath):
     chsDir = outputPath / "characters"
     chsDir.mkdir(parents=True, exist_ok=True)
     # index page
-    chPage = """# Characters
-
-=> minor.gmi Minor characters
-=> tags Tags
-
-"""
-    tags = {}
-    with (ROOT / "_data/characters.json").open("r", encoding="utf-8") as file:
-        characters = json.load(file)
-        for ch in characters:
-            # tags
-            if "tags" in ch:
-                for t in ch["tags"]:
-                    tags[t] = tags.get(t, 0) + 1
-            name = ch["name"].lower()
-            output = "# " + ch["name"]
-            chdir = chsDir / name
-            chdir.mkdir(parents=True, exist_ok=True)
-            (chdir / "index.gmi").write_text(output, encoding="utf-8")
-            # backstories
-            backstoryPath = TIR / f"characters/backstory/{ch['name'].lower()}.md"
-            if backstoryPath.exists():
-                backstory = f"# {ch['name']}'s Backstory\n" + mdStrip(
-                    backstoryPath.read_text(encoding="utf-8")
-                )
-                (chdir / "backstory/").mkdir(parents=True, exist_ok=True)
-                (chdir / "backstory/index.gmi").write_text(backstory, encoding="utf-8")
-            # index page link
-            chPage += f"=> {name} {ch['name']}\n"
-        # tag page
-        tagPage = """# Tags
-
-=> ../ Back to characters
-
-"""
-        (chsDir / "tags").mkdir(parents=True, exist_ok=True)
-        tagKeys = list(tags.keys())
-        tagKeys.sort()
-        for t in tagKeys:
-            tagPage += (
-                f"=>{slug(t)} {t} ({tags[t]} character{"" if tags[t]==1 else "s"})\n"
+    chPage = "# Characters\n\n"
+    characters = json.loads(
+        (ROOT / "_data/characters.json").read_text(encoding="utf-8")
+    )
+    for ch in characters:
+        name = ch["name"].lower()
+        output = "# " + ch["name"]
+        chdir = chsDir / name
+        chdir.mkdir(parents=True, exist_ok=True)
+        (chdir / "index.gmi").write_text(output, encoding="utf-8")
+        # backstories
+        backstoryPath = TIR / f"characters/backstory/{ch['name'].lower()}.md"
+        if backstoryPath.exists():
+            backstory = f"# {ch['name']}'s Backstory\n" + mdStrip(
+                backstoryPath.read_text(encoding="utf-8")
             )
-            tagDir = chsDir / "tags" / slug(t)
-            tagDir.mkdir(parents=True, exist_ok=True)
-            tagPageContent = f"""#{t} Characters
-
-=> ../ Back to tags
-
-"""
-            for ch in characters:
-                if "tags" in ch and t in ch["tags"]:
-                    tagPageContent += f"=> ../../{ch['name'].lower()} {ch['name']}\n"
-            (tagDir / "index.gmi").write_text(tagPageContent, encoding="utf-8")
-        (chsDir / "tags/index.gmi").write_text(tagPage, encoding="utf-8")
+            (chdir / "backstory/").mkdir(parents=True, exist_ok=True)
+            (chdir / "backstory/index.gmi").write_text(backstory, encoding="utf-8")
+        # index page link
+        chPage += f"=> {name} {ch['name']}\n"
     (chsDir / "index.gmi").write_text(chPage, encoding="utf-8")
+
+
+def genStories(outputPath):
+    storiesDir = outputPath / "stories"
+    storiesDir.mkdir(parents=True, exist_ok=True)
+    storiesPage = """# Stories\n\n"""
+    stories = (TIR / "stories").glob("*.md")
+    for s in stories:
+        if s == "Oneshots":
+            continue
+        # data
+        fm = frontmatter.load(s)
+        title = fm.metadata.get("title")
+        titleSlug = slug(title)
+        chs = fm.metadata.get("chs")
+        text = mdStrip(s.read_text(encoding="utf-8"))
+        # actual file
+        sDir = storiesDir / titleSlug
+        sDir.mkdir(parents=True, exist_ok=True)
+        storyPage = f"# {title}\n\n"
+        # (sDir / "index.gmi").write_text()
 
 
 if __name__ == "__main__":
@@ -106,3 +94,4 @@ if __name__ == "__main__":
     # copy gemini folder over
     shutil.copytree((ROOT / "gemini"), outputPath, dirs_exist_ok=True)
     genCharacters(outputPath)
+    genStories(outputPath)
