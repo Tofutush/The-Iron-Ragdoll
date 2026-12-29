@@ -2,7 +2,7 @@
 const data = [{
   id: "Coastline Middle School Mysteries",
   parentIds: [],
-  url: "/stories/cms-mysteries/"
+  url: "/stories/coastline-middle-school-mysteries/"
 }, {
   id: "Sparky Turns into a Dragon",
   parentIds: [],
