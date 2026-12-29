@@ -5,6 +5,10 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-29
+
+- New story, [The Glitter Rainbow Travelogue](the-glitter-rainbow-travelogue);
+
 ## 2026-12-28
 
 - Changed the URL of the tag pages from "tag" to "tags" because it makes more sense;
