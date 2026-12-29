@@ -19,7 +19,7 @@ myTags:
   - Coastline
   - Froggy Island
 prev:
-  - "[Pearl's Journey Home](/stories/pearls-journey-home/)"
+  - "Pearl's Journey Home"
 ---
 
 Peacock's family and Hyrax's family go on Hyrax's fancy private yacht to sail to Hyrax's fancy private and insanely big island, [Froggy Island](/world/bauhinia/froggy-island/). Stuff happen.

@@ -10,7 +10,7 @@ myTags:
   - Flower City
   - Bauhinia
 prev:
-  - "[Coastline Middle School Mysteries](/stories/cms-mysteries/)"
+  - "Coastline Middle School Mysteries"
 ---
 
 Tomato had somehow became some important Bauhinian agent in Moreland. They were the sole holder of some really important information. *Really* important. And to be safe, they were the only one who knew about it. (What specifically, IDK)

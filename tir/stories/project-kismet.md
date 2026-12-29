@@ -11,7 +11,7 @@ myTags:
   - Kismet's presidency
 time: 2023 - end
 prev:
-  - "[Operation Ice Age](/stories/operation-ice-age/)"
+  - "Operation Ice Age"
 ---
 
 After Kismet successfully kidnapped Tundra, banished his soul to the vault, and settled into his body, he was faced with a problem: Tundra was 180cm while he was only 145. There's no way he could explain that away, and cutting his legs were out of the question.

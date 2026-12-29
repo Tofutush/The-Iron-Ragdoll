@@ -15,7 +15,7 @@ myTags:
   - Flower City
   - Spy School
 prev:
-  - "[Poker Party](/stories/poker-party/)"
+  - "Poker Party"
 banner: banner harmony
 ---
 

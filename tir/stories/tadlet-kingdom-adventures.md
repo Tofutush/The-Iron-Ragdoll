@@ -11,8 +11,8 @@ myTags:
   - Westavia
   - Area 1
 prev:
-  - "[Sunflowers in the Dark](/stories/sunflowers-in-the-dark/)"
-  - "[Qibli on the Run](/stories/qibli-on-the-run/)"
+  - "Sunflowers in the Dark"
+  - "Qibli on the Run"
 ---
 
 Privated the story for now because I actually have a plan for it! I want to make a visual novel (or kinetic novel since there aren't branching narratives)!

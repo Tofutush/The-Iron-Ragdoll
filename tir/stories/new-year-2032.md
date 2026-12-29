@@ -18,7 +18,7 @@ myTags:
   - Sparky and her friends
   - Pearl's Journey Home
 prev:
-  - "[A Nuke From Moreland](/stories/a-nuke-from-moreland/)"
+  - "A Nuke From Moreland"
 ---
 
 ## New Year

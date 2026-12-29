@@ -12,8 +12,8 @@ myTags:
   - Westavia
   - Nameless village
 prev:
-  - "[Sunflowers in the Dark](/stories/sunflowers-in-the-dark/)"
-  - "[A Nuke From Moreland](/stories/a-nuke-from-moreland/)"
+  - "Sunflowers in the Dark"
+  - "A Nuke From Moreland"
 ---
 
 Candlelight, disillusioned and worn-down from his [SPF](/world/westavia/spf/) job, decided to quit and go back to being a farmer. He moved from [Area 1](/world/westavia/area-1/) back to the nameless village near [Area 29](/world/westavia/area-29/) in which he was born.

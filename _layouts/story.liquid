@@ -1,6 +1,7 @@
 ---
 layout: article.liquid
 parent: Stories
+permalink: "stories/{{ title | slug }}/"
 ---
 <style>
 	#prev-next {
@@ -59,7 +60,7 @@ parent: Stories
 				<div class="callout-content">
 					<ul class="smaller-text">
 						{% for s in prev %}
-							<li><a href="{{ s | getUrlFromLink }}">{{ s | getNameFromLink }}</a></li>
+							<li><a href="{{ s | slug }}">{{ s }}</a></li>
 						{% endfor %}
 					</ul>
 				</div>

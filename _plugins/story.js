@@ -2,7 +2,7 @@ import storyOrder from './../_data/stories.json' with {type: 'json'};
 
 function storyPlugin(eleventyConfig) {
 	eleventyConfig.addCollection("stories", collection =>
-		collection.getFilteredByGlob('tir/stories/*.md').sort((a, b) => storyOrder.indexOf(a.fileSlug) - storyOrder.indexOf(b.fileSlug))
+		collection.getFilteredByGlob('tir/stories/*.md').sort((a, b) => storyOrder.indexOf(a.data.title) - storyOrder.indexOf(b.data.title))
 	);
 	eleventyConfig.addCollection("storieszh", collection =>
 		collection.getFilteredByGlob('tir/中文/故事/*.md').sort((a, b) => storyOrder.indexOf(a.data.equiv) - storyOrder.indexOf(b.data.equiv))
@@ -38,14 +38,8 @@ function storyPlugin(eleventyConfig) {
 		}
 		return chapters;
 	});
-	eleventyConfig.addFilter('getNameFromLink', function (link) {
-		return link.match(/\[.*\]/)[0].slice(1, -1);
-	});
-	eleventyConfig.addFilter('getUrlFromLink', function (link) {
-		return link.match(/\([^\(\)]*\)(?!.*\([^\(\)]*\))/)[0].slice(1, -1);
-	});
 	eleventyConfig.addFilter('getNextStories', function (stories, title) {
-		return stories.filter(s => s.data.prev?.some(p => p.match(/\[.*\]/)[0].slice(1, -1) == title));
+		return stories.filter(s => s.data.prev?.includes(title));
 	});
 
 	// fic collections
