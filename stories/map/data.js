@@ -128,6 +128,10 @@ const data = [{
   parentIds: [],
   url: "/stories/the-occupation/"
 }, {
+  id: "The Glitter Rainbow Travelogue",
+  parentIds: [],
+  url: "/stories/the-glitter-rainbow-travelogue/"
+}, {
   id: "The Absolute End to TIR as We Know It",
   parentIds: ["Project Kismet", ],
   url: "/stories/the-absolute-end-to-tir-as-we-know-it/"
