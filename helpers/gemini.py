@@ -79,12 +79,17 @@ def genStories(outputPath, basePath):
     storiesDir.mkdir(parents=True, exist_ok=True)
     order = json.loads((ROOT / "_data/stories.json").read_text(encoding="utf-8"))
     storiesPage = "# Stories\n\n"
+    storyFiles = {}
+    for path in (TIR / "stories").glob("*.md"):
+        fm = frontmatter.load(path)
+        storyFiles[fm.metadata["title"]] = path
     for name in order:
-        if name == "oneshots":
+        if name == "Oneshots":
             continue
-        s = (TIR / f"stories/{name}.md").read_text(encoding="utf-8")
+        path = storyFiles.get(name)
+        s = path.read_text(encoding="utf-8")
         # data
-        fm = frontmatter.load(TIR / f"stories/{name}.md")
+        fm = frontmatter.load(path)
         title = fm.metadata.get("title")
         titleSlug = slug(title)
         chs = fm.metadata.get("chs")
