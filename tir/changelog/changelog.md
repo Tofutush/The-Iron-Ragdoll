@@ -5,6 +5,10 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-31
+
+- Have a random page: [Holidays](/world/holidays/);
+
 ## 2026-12-29
 
 - New story, [The Glitter Rainbow Travelogue](the-glitter-rainbow-travelogue);

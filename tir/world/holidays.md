@@ -18,10 +18,6 @@ The New Year kicks off the Spring Festival, where throughout the entire two week
 
 New Meal signals the end of the Spring Festivals — school starts the day after. It's the first time in a while that you would get to have food that's not a leftover from New Year's, and it's characterized by plenty of food that's *not* meant to be left over, like tangyuans, niangaos, and most vegetables. It's bad to leave New Meal food on the table.
 
-## 02-24: Bauhinian National Day
+## 12-21 — 12-23: Guardian Moose Takeover Anniversary
 
-Celebration of Republican victory in the Bauhinian Revolution.
-
-## 03-12: Fantoni National Day
-
-Literally only here because they copy Bauhinia in everything. This is a celebration of Fantoni independence from the Empire. As if there's literally anything there to celebrate. Do Fantoni people spend this day going to petting zoos and watering flowers? Maybe.
+Only Moreland's national "day" is here because the others weren't hashtag important enough. Anyway, their national day is 3 days long to mirror the 3-day siege that took Revolution's Cradle into the Guardians' control.

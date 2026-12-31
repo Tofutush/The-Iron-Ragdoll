@@ -2,7 +2,6 @@ let links = document.querySelectorAll('#wrapper aside a');
 let observer = new IntersectionObserver(entries => {
 	entries.forEach(entry => {
 		if (!entry.isIntersecting) return;
-		console.log('intersect!');
 		let id = entry.target.id;
 		links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${id}`));
 	})
