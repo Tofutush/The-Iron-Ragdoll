@@ -11,7 +11,7 @@ myTags:
   - Bauhinia
   - Coastline
 prev:
-  - "[The Last Bauhinian](/stories/the-last-bauhinian/)"
+  - "The Last Bauhinian"
 ---
 
 Hyrax got a hunch that there might be a plot to kidnap Animus, so he hired a bodyguard to follow him around everywhere.

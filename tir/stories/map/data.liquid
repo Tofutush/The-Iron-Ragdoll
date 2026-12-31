@@ -8,9 +8,7 @@ eleventyExcludeFromCollections: true
     {
         id: "{{ s.data.title }}",
         parentIds: [
-            {% for parent in s.data.prev %}
-                "{{ parent | getNameFromLink }}",
-            {% endfor %}
+            {% for parent in s.data.prev %}"{{ parent }}",{% endfor %}
         ],
         url: "{{ s.url }}"
     },

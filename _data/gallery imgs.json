@@ -1040,8 +1040,7 @@
     "ch": [
       "fern"
     ],
-    "date": "2024-11-08",
-    "kind": "fullbody"
+    "date": "2024-11-08"
   },
   {
     "name": "snowball lights",
@@ -3797,8 +3796,7 @@
     "date": "2025-08-16",
     "ch": [
       "kismet"
-    ],
-    "kind": "pagedoll"
+    ]
   },
   {
     "name": "kismet tundra",
@@ -4565,19 +4563,12 @@
     "comment": "Art trade with Blank!"
   },
   {
-    "name": "rose stand",
-    "date": "2025-12-04",
-    "ch": [
-      "rose"
-    ],
-    "kind": "fullbody"
+    "name": "old rose stand",
+    "date": "2025-12-04"
   },
   {
-    "name": "rose adult",
-    "date": "2025-12-04",
-    "ch": [
-      "rose"
-    ]
+    "name": "old rose adult",
+    "date": "2025-12-04"
   },
   {
     "name": "qibli sunflower virgin",
@@ -4710,12 +4701,8 @@
     "kind": "thumb"
   },
   {
-    "name": "rose thumb",
-    "date": "2025-12-14",
-    "ch": [
-      "rose"
-    ],
-    "kind": "thumb"
+    "name": "old rose thumb",
+    "date": "2025-12-14"
   },
   {
     "name": "moonflower thumb",
@@ -5087,12 +5074,8 @@
     "kind": "soul"
   },
   {
-    "name": "rose soul",
-    "date": "2025-12-29",
-    "ch": [
-      "rose"
-    ],
-    "kind": "soul"
+    "name": "old rose soul",
+    "date": "2025-12-29"
   },
   {
     "name": "rosemary soul",
@@ -7020,8 +7003,7 @@
     "date": "2026-11-27",
     "ch": [
       "trinket"
-    ],
-    "kind": "fullbody"
+    ]
   },
   {
     "name": "sparrow view source",
@@ -7151,5 +7133,35 @@
   {
     "name": "lily month",
     "date": "2026-12-18"
+  },
+  {
+    "name": "equestria card",
+    "date": "2026-12-19",
+    "ch": [
+      "equestria"
+    ]
+  },
+  {
+    "name": "trinket wand",
+    "date": "2026-12-19",
+    "ch": [
+      "trinket"
+    ],
+    "kind": "fullbody"
+  },
+  {
+    "name": "fern knees",
+    "date": "2026-12-19",
+    "ch": [
+      "fern"
+    ],
+    "kind": "fullbody"
+  },
+  {
+    "name": "sundae",
+    "date": "2026-12-19",
+    "ch": [
+      "sundae"
+    ]
   }
 ]

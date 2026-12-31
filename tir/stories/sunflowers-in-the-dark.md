@@ -9,7 +9,7 @@ myTags:
   - Westavia
   - Area 1
 prev:
-  - "[Nameless Village Backstory](/stories/nameless-village-backstory/)"
+  - "Nameless Village Backstory"
 ---
 
 Candlelight, a young and eager [SPF](/world/westavia/spf/) officer, is assigned his first very-own actual suicide watch target: Sunflower, a middle school girl who paracosms[^1].

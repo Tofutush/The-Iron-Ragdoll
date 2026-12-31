@@ -1,4 +1,5 @@
 import characters from '../_data/characters.json' with {type: 'json'};
+import timeline from '../_data/timeline.js';
 
 const byName = new Map();
 const byLowerName = new Map();
@@ -30,6 +31,9 @@ function chPlugin(eleventyConfig) {
 	eleventyConfig.addShortcode('zhLink', function (name) {
 		let index = Math.floor(characters.findIndex(ch => ch.namezh == name) / 50) + 1;
 		return `/中文/角色/${index == 1 ? '' : index + '/'}#${name}`;
+	});
+	eleventyConfig.addFilter('filterTL', function (name) {
+		return timeline.filter(t => t.participants && t.participants.includes(name));
 	});
 }
 

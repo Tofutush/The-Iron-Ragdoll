@@ -12,7 +12,7 @@ desc: Qibli and Trinket attend Magic Academy.
 tags:
   - magic-academy
 prev:
-  - "[Coastline Middle School Mysteries](/stories/cms-mysteries/)"
+  - "Coastline Middle School Mysteries"
 banner: banner qibli
 ---
 

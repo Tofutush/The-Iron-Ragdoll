@@ -1,6 +1,6 @@
 #!/bin/bash
 
-for f in $(ls ../chapter-*.md | sort -V); do
+for f in $(ls ../ss/chapter-*.md | sort -V); do
 	num="$(basename $f .md | sed 's/^.*-//g')"
 	if [ $num -gt 1 ]; then
 		prev=$(( $num - 1 ))

@@ -1,16 +1,20 @@
 ---
-layout: layout.liquid
-title: Categories
-desc: World file categories.
+layout: article.liquid
+pagination:
+  data: collections.worldCats
+  size: 1
+  alias: tagName
+  addAllPagesToCollections: true
+permalink: "world/categories/{{ tagName | slug }}/"
+parent: Categories
 pagefindIgnore: true
-eleventyNavigation:
-  order: 0
+eleventyComputed:
+  key: "cat-{{ tagName }}"
+  title: "{{ tagName }}"
 ---
-
-<h1>Categories</h1>
+{% assign filteredFiles = collections.world | filterWorldByTag: tagName | sort: "url" %}
 <ul>
-    {% for tag in collections.worldCats %}
-      {% assign num = collections.world | filterWorldByTag: tag | size %}
-      <li><a href="{{ tag | slug }}/">{% lucide 'tags' %} {{ tag }}</a><span class="lighter-text smaller-text"> ({{ num }} file{% if num != 1 %}s{% endif %})</span></li>
+    {% for file in filteredFiles %}
+        {% include 'fileLi', file: file %}
     {% endfor %}
 </ul>

@@ -8,7 +8,7 @@ eleventyNavigation:
   order: 3
 ---
 <style>
-#wrapper {
+#graph-wrapper {
   border: 12px solid var(--box);
   border-radius: 2em;
   max-width: 100%;
@@ -75,7 +75,7 @@ eleventyNavigation:
   </div>
   <p id="steps-results" style="text-align: center"></p>
 </section>
-<div id="wrapper">
+<div id="graph-wrapper">
   <button id="fullscreen" title="Fullscreen mode" onclick="document.getElementById('graph').requestFullscreen()">{% lucide 'maximize-2' %}</button>
   <svg id="graph"></svg>
 </div>

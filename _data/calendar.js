@@ -24,15 +24,15 @@ for (let z = 0; z < characters.length; z++) {
 }
 const year = [
 	['Jan', 31, 'Plum'],
-	['Feb', 28, 'Hibiscus'],
+	['Feb', 28, 'Powder'],
 	['Mar', 31, 'Cotton'],
-	['Apr', 30, 'Peony'],
+	['Apr', 30, 'Hibiscus'],
 	['May', 31, 'Phoenix'],
 	['Jun', 30, 'Lotus'],
 	['Jul', 31, 'Lily'],
-	['Aug', 31, 'Jasmine'],
+	['Aug', 31, 'Egg'],
 	['Sep', 30, 'Orchid'],
-	['Oct', 31, 'Azalea'],
+	['Oct', 31, 'Bougainvillea'],
 	['Nov', 30, 'Chrysanthemum'],
 	['Dec', 31, 'Bauhinia']
 ];
@@ -47,7 +47,6 @@ for (let z = 0; z < 12; z++) {
 	for (let x = 0; x < year[z][1]; x++) {
 		let monthDay = `${(z + 1).toString().padStart(2, '0')}-${(x + 1).toString().padStart(2, '0')}`;
 		month.days.push({
-			type: 'date',
 			date: x + 1,
 			bdays: days[monthDay]
 		});

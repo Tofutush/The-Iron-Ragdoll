@@ -14,8 +14,8 @@ myTags:
 time: 2039 - present
 desc: Qibli is now a wanted criminal. How is she doing?
 prev:
-  - "[Pearl's Journey Home](/stories/pearls-journey-home/)"
-  - "[The Magic Academy](/stories/the-magic-academy/)"
+  - "Pearl's Journey Home"
+  - "The Magic Academy"
 banner: banner qibli
 ---
 

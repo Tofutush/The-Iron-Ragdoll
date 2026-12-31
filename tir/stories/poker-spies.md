@@ -16,7 +16,7 @@ desc: The story of four spies in the Fantoni invasion war.
 tags:
   - poker-spies
 prev:
-  - "[Pearl's Journey Home](/stories/pearls-journey-home/)"
+  - "Pearl's Journey Home"
 banner: banner sky
 ---
 

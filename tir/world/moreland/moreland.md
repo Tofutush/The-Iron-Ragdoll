@@ -37,9 +37,11 @@ Moreland borders [Westavia](/world/westavia/) to the southwest, [Atlasia](/world
 
 The closest geographical mirror to Moreland is Mongolia plus Inner Mongolia.
 
-## Places
+### Places
 
 - [Revolution's Cradle](/world/moreland/revolutions-cradle/) (capital)
+- Steppe South
+- Steppe North
 
 ## Government
 

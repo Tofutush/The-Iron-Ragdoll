@@ -37,6 +37,7 @@ Here are some important features of Bauhinian. Most will probably not make it in
 - Sounds like j, q, and x are more common in Ancient Bauhinian, and are used in Modern Bauhinian mostly as more archaic and literary words. Saying "can't even pronounce j, q, x" is used to insult someone's intelligence.
 	- Near the south, j, q, x sounds are often replaced with z, c, s for those who can't pronounce it; while near the north they tend to be replaced with zh, ch, sh.
 	- Although there are more proper j, q, x pronouncers in the south.
+- Southerners are more likely to put a glottal stop (the thing in the middle of "uh-oh") between two adjacent vowels, while northerners are more likely to connect them with a "y."
 - Ancient Bauhinian words in Modern Bauhinian are also often spelled with double consonants in random places for no fucking reason.
 - Adjectives in Bauhinian can be emphasized by repeating the first syllable as many times as you'd like. For example, take the adjective "tungsahur." If someone says "tung-tung-tungsahur," it means "very very tungsahur."
 - In different contexts, "please" is expressed differently. Examples include

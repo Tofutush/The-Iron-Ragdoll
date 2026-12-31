@@ -19,8 +19,8 @@ myTags:
   - Spy School
   - Fic
 prev:
-  - "[Project Boomerang](/stories/project-boomerang/)"
-  - "[Poker Spies](/stories/poker-spies/)"
+  - "Project Boomerang"
+  - "Poker Spies"
 banner: banner harmony
 ---
 

@@ -12,7 +12,7 @@ myTags:
   - MSS
   - Spy School
 prev:
-  - "[Spy School](/stories/spy-school/)"
+  - "Spy School"
 banner: banner harmony
 ---
 

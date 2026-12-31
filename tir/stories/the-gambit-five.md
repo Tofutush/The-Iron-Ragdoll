@@ -19,7 +19,7 @@ tags:
 desc: Goose hunts for the deepest spy ring in Bauhinia.
 banner: banner goose
 prev:
-  - "[Paperweight's Roadtrip](/stories/paperweights-roadtrip/)"
+  - "Paperweight's Roadtrip"
 ---
 
 After the Fantoni War, Goose was actually kind of salty that Sky made more contributions than she did. Her apprentice has now earned honorary retirement, went back to teach at his alma mater. But *she* is still in the trenches.

@@ -15,7 +15,7 @@ myTags:
 comic: true
 time: 2059-06
 prev:
-  - "[Family of Secrets](/stories/family-of-secrets/)"
+  - "Family of Secrets"
 complete: true
 banner: banner harmony
 ---

@@ -1,6 +1,7 @@
 ---
 layout: article.liquid
 parent: Stories
+permalink: "stories/{{ title | slug }}/"
 ---
 <style>
 	#prev-next {
@@ -28,7 +29,7 @@ parent: Stories
 	{% if myTags %}
 		<dt>Tags</dt>
 		<dd>
-			{% assign sortedTags = myTags | sort %}{% for tag in sortedTags %}{% if forloop.index != 1 %}, {% endif %}<a href="/stories/tag/{{ tag | slug }}/">{{ tag }}</a>{% endfor %}
+			{% assign sortedTags = myTags | sort %}{% for tag in sortedTags %}{% if forloop.index != 1 %}, {% endif %}<a href="/stories/tags/{{ tag | slug }}/">{{ tag }}</a>{% endfor %}
 		</dd>
 	{% endif %}
 </dl>
@@ -59,7 +60,7 @@ parent: Stories
 				<div class="callout-content">
 					<ul class="smaller-text">
 						{% for s in prev %}
-							<li><a href="{{ s | getUrlFromLink }}">{{ s | getNameFromLink }}</a></li>
+							<li><a href="/stories/{{ s | slug }}/">{{ s }}</a></li>
 						{% endfor %}
 					</ul>
 				</div>

@@ -30,6 +30,7 @@ sa,pron.,she,سا
 su,pron.,they,سۇ
 ka,pron.,it,كا
 ku,pron.,they (inanimate),كۇ
+ca,pron.,hypothetical pronoun (technically a shortening of څانا),څا
 më,pron.,this,مې
 mu,pron.,these,مۇ
 chë,pron.,that,چې
@@ -75,18 +76,29 @@ fu,unit n.,unit noun for animate nouns,فۇ
 ,,,
 -nan,suffix,subject marking,-ـنان
 -ip,suffix,object marking,-ـىپ
--ba,suffix,"""to"" marking",-ـبا
+-va,suffix,"""to"" marking",-ـڤا
 -zë,suffix,"""from"" marking",-ـزې
+-ba,suffix,"""at"" marking",-ـبا
+-ton,suffix,"""with"" marking",-ـتون
 ,,,
 -ish,suffix,verbal noun suffix,-ـىش
+-lik,suffix,anything to human deriver,-لىك
 ,,,
 lë,conj.,and,لې
-dë,part.,genitive linker,دې
--ta,suffix,"genitive marking, i.e. 's",-ـتا
+dë,part.,possessive linker,دې
+-ta,suffix,"possessive marking, i.e. 's",-ـتا
 ga,att.,"yes, indeed",گا
 yo,att.,"no, not",يو
 gak,exclam.,yes,گاك
 yop,exclam.,no,يوپ
+,,,
+fu,unit n.,unit noun for humans,فۇ
+gu,unit n.,unit noun for animals,گۇ
+fëfë,unit n.,unit noun for thin sheets,فېفې
+lo,unit n.,unit noun for blocky stuff,لو
+pas,unit n.,unit noun for half-solid stuff,پاس
+,,,
+waqapusmo,att.,please (I hope you will do this),ۋاقاپۇسمو
 ,,,
 mama,n.,mom,ماما
 papa,n.,dad,پاپا
@@ -95,7 +107,7 @@ yaya,n.,younger sister,يايا
 tata,n.,older brother,تاتا
 kaka,n.,younger brother,كاكا
 ,,,
-chusa,n.,person; human,چۇسا
+cana,n.,person; human,څانا
 aka,n.,sun,ئاكا
 ete,n.,moon,ئەتە
 yami,n.,night,يامى
@@ -103,13 +115,28 @@ klipsso,n.,"year, (proper n.) the eclipse, new year",كلىپسسو
 dham,n.,tree,ذام
 mëyo,n.,cat,مېيو
 seitin,n.,apple,سەيتىن
-padhu,n.,gun (general),پاذۇ
+padhu,n.,gun,پاذۇ
 ,,,
 atla,n.,east,ئاتلا
 wesda,n.,west,ۋەسدا
 ,,,
+lak,number,0,لاك
+un,number,1,ئۇن
+më,number,2,مې
 pan,number,3,پان
+tut,number,4,تۇت
+bol,number,5,بول
+vad,number,6,ڤاد
+sep,number,7,سەپ
+go,number,8,گو
+non,number,9,نون
+za,number,10,زا
+casta,number,100,څاستا
+man,number,1000,مان
+yolla,number,"10,000",يوللا
+goplar,number,"100,000,000",گوپلار
 ,,,
+kalus,n.,color,كالۇس
 ,n.,red,
 ,n.,orange,
 ,n.,yellow,
@@ -122,6 +149,38 @@ pan,number,3,پان
 ,n.,colorful,
 ,n.,grayscale,
 ,,,
-korskarus,n.,propaganda,كورسكارۇس 
-,,,
+,n.,plum flower,
+,n.,red powder puff,
+,n.,red silk-cotton flower,
+,n.,hibiscus flower,
+,n.,royal poinciana flower,
+,n.,lotus flower,
+,n.,lily flower,
+,n.,frangipani flower,
+,n.,moth orchid,
+,n.,bougainvillea,
+,n.,chrysanthemum,
 bawha,n.,bauhinia flower,باۋھا
+,n.,month,
+,,,
+korskarus,n.,"propaganda, promotion, influence",كورسكارۇس
+korskaruslik,n.,celebrity,كورسكارۇسلىك
+pakaroza,n.,paranoia,پاكاروزا
+chuvachlik,n.,guard,چۇڤاچلىك
+canachuvachlik,n.,bodyguard,څاناچۇڤاچلىك
+,,,
+yëqidhay,n.,"seal, stamp",يېقىذاي
+platha,n.,blood,پلاثا
+tara,n.,name,تارا
+,,,
+kutë,att.,cute,كۇتې
+kabuda,att.,stupid,كابۇدا
+sapë,att.,happy,ساپې
+toska,att.,"full, complete",توسكا
+charkor,att.,tired,چاركور
+,,,
+chuvach,trans v.,protect,چۇڤاچ
+tai,linking v.,be,تاي
+avana,linking v.,become,ئاڤانا
+basu,linking v.,be in a state of (temporarily),باسۇ
+omnom,trans v.,eat,ئومنوم

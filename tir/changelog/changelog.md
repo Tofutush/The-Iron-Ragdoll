@@ -5,6 +5,29 @@ eleventyNavigation:
   order: 990
 ---
 
+## 2026-12-29
+
+- New story, [The Glitter Rainbow Travelogue](the-glitter-rainbow-travelogue);
+
+## 2026-12-28
+
+- Changed the URL of the tag pages from "tag" to "tags" because it makes more sense;
+
+## 2026-12-26
+
+- Added everyone in Moonflower's traveling dance troupe, [the Glitter Rainbow](/characters/tags/glitter-rainbow/);
+- Deleted a mystery character. Maybe I'll bring her back one day; repurpose her. No promises;
+
+## 2026-12-23
+
+- Added timeline sections to character profiles;
+- 改善了中文站结构；
+- 增加了中文[搜索](/中文/搜索/)（虽然还没啥可搜……）；
+
+## 2026-12-19
+
+- Added `equestria card.png`, `trinket wand.png`, `fern knees.png`, `sundae.png`;
+
 ## 2026-12-17
 
 - Redesigned the [timeline](/world/timeline/);

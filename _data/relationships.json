@@ -2416,19 +2416,6 @@
     "ch": [
       [
         "Harmony",
-        "elementary school classmate"
-      ],
-      [
-        "Rose",
-        "elementary school classmate"
-      ]
-    ],
-    "desc": "Harmony, being Sugarcane's professional ass-kisser, doesn't hang around Rose either."
-  },
-  {
-    "ch": [
-      [
-        "Harmony",
         "classmate"
       ],
       [
@@ -2476,19 +2463,6 @@
       ]
     ],
     "desc": "Harmony made friends with Jelly, but it was actually to run her as an agent."
-  },
-  {
-    "ch": [
-      [
-        "Sugarcane",
-        "elementary school classmate"
-      ],
-      [
-        "Rose",
-        "elementary school classmate"
-      ]
-    ],
-    "desc": "Rose is popular, but the cool and aloof Sugarcane sees right through her bullshit and pays her no mind. Rose is pissed at her because of it."
   },
   {
     "ch": [
@@ -2655,6 +2629,279 @@
       [
         "Dart",
         "friend"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Ruby",
+        "colleague"
+      ],
+      [
+        "Glory",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Ruby",
+        "colleague"
+      ],
+      [
+        "Moonflower",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Ruby",
+        "colleague"
+      ],
+      [
+        "Mint",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Ruby",
+        "colleague"
+      ],
+      [
+        "Glass",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Ruby",
+        "colleague"
+      ],
+      [
+        "Crystal",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Ruby",
+        "colleague"
+      ],
+      [
+        "Blaze",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Glory",
+        "colleague"
+      ],
+      [
+        "Moonflower",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Glory",
+        "colleague"
+      ],
+      [
+        "Mint",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Glory",
+        "colleague"
+      ],
+      [
+        "Glass",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Glory",
+        "colleague"
+      ],
+      [
+        "Crystal",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Glory",
+        "colleague"
+      ],
+      [
+        "Blaze",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Moonflower",
+        "colleague"
+      ],
+      [
+        "Mint",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Moonflower",
+        "colleague"
+      ],
+      [
+        "Glass",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Moonflower",
+        "colleague"
+      ],
+      [
+        "Crystal",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Moonflower",
+        "colleague"
+      ],
+      [
+        "Blaze",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Mint",
+        "colleague"
+      ],
+      [
+        "Glass",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Mint",
+        "colleague"
+      ],
+      [
+        "Crystal",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Mint",
+        "colleague"
+      ],
+      [
+        "Blaze",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Glass",
+        "colleague, younger sister"
+      ],
+      [
+        "Crystal",
+        "colleague, older sister"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Glass",
+        "colleague"
+      ],
+      [
+        "Blaze",
+        "colleague"
+      ]
+    ],
+    "desc": ""
+  },
+  {
+    "ch": [
+      [
+        "Crystal",
+        "colleague"
+      ],
+      [
+        "Blaze",
+        "colleague"
       ]
     ],
     "desc": ""

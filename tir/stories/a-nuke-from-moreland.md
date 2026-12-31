@@ -22,7 +22,7 @@ myTags:
   - Sparky and her friends
   - Fic
 prev:
-  - "[Coastline Middle School Mysteries](/stories/cms-mysteries/)"
+  - "Coastline Middle School Mysteries"
 ---
 
 ## Part 1: the nuke
