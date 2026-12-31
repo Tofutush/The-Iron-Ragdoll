@@ -1,5 +1,6 @@
 {
   "pinned": [
+    "obs-text-wrapper:quick-tag-one",
     "obsidian-git:commit-smart",
     "obsidian-git:push2"
   ]
