@@ -47,7 +47,6 @@ for (let z = 0; z < 12; z++) {
 	for (let x = 0; x < year[z][1]; x++) {
 		let monthDay = `${(z + 1).toString().padStart(2, '0')}-${(x + 1).toString().padStart(2, '0')}`;
 		month.days.push({
-			type: 'date',
 			date: x + 1,
 			bdays: days[monthDay]
 		});

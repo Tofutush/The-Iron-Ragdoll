@@ -1,18 +1,9 @@
 {
-  "01-22": {
-    "holidays": [
-      "New Year's Eve"
-    ]
-  },
   "01-23": {
-    "holidays": [
-      "New Year"
-    ]
+    "holiday": "Total Eclipse"
   },
   "02-06": {
-    "holidays": [
-      "Yuanxiao"
-    ]
+    "holiday": "New Meal"
   },
   "02-24": {
     "days": [
@@ -22,39 +13,6 @@
         "alt": "Bauhinia National Day",
         "url": "/world/bauhinia/"
       }
-    ],
-    "holidays": [
-      "Bauhinian National Holiday"
-    ]
-  },
-  "02-25": {
-    "holidays": [
-      "Bauhinian National Holiday"
-    ]
-  },
-  "02-26": {
-    "holidays": [
-      "Bauhinian National Holiday"
-    ]
-  },
-  "02-27": {
-    "holidays": [
-      "Bauhinian National Holiday"
-    ]
-  },
-  "02-28": {
-    "holidays": [
-      "Bauhinian National Holiday"
-    ]
-  },
-  "03-01": {
-    "holidays": [
-      "Bauhinian National Holiday"
-    ]
-  },
-  "03-02": {
-    "holidays": [
-      "Bauhinian National Holiday"
     ]
   },
   "03-12": {
@@ -65,49 +23,46 @@
         "alt": "Fantoni National Day",
         "url": "/world/fanton/"
       }
-    ],
-    "holidays": [
-      "Fantoni National Holiday"
-    ]
-  },
-  "03-13": {
-    "holidays": [
-      "Fantoni National Holiday"
-    ]
-  },
-  "03-14": {
-    "holidays": [
-      "Fantoni National Holiday"
-    ]
-  },
-  "03-15": {
-    "holidays": [
-      "Fantoni National Holiday"
-    ]
-  },
-  "03-16": {
-    "holidays": [
-      "Fantoni National Holiday"
     ]
   },
   "04-27": {
-    "holidays": [
-      "Solarine's founding"
+    "days": [
+      {
+        "image": "sylvandia token",
+        "type": "svg",
+        "alt": "Solarine's founding",
+        "url": "/world/sylvandia/solarine/"
+      }
     ]
   },
   "04-28": {
-    "holidays": [
-      "Lunarale's founding"
+    "days": [
+      {
+        "image": "sylvandia token",
+        "type": "svg",
+        "alt": "Lunarale's founding",
+        "url": "/world/sylvandia/solarine/"
+      }
     ]
   },
   "05-18": {
-    "holidays": [
-      "Snowdale's founding"
+    "days": [
+      {
+        "image": "sylvandia token",
+        "type": "svg",
+        "alt": "Snowdale's founding",
+        "url": "/world/sylvandia/solarine/"
+      }
     ]
   },
   "06-10": {
-    "holidays": [
-      "Holliloli's founding"
+    "days": [
+      {
+        "image": "sylvandia token",
+        "type": "svg",
+        "alt": "Holliloli's founding",
+        "url": "/world/sylvandia/solarine/"
+      }
     ]
   },
   "06-12": {
@@ -128,24 +83,16 @@
         "alt": "Westavian National Day",
         "url": "/world/westavia/"
       }
-    ],
-    "holidays": [
-      "Westavian National Holiday"
-    ]
-  },
-  "06-25": {
-    "holidays": [
-      "Westavian National Holiday"
-    ]
-  },
-  "06-26": {
-    "holidays": [
-      "Westavian National Holiday"
     ]
   },
   "07-05": {
-    "holidays": [
-      "Mistle's founding"
+    "days": [
+      {
+        "image": "sylvandia token",
+        "type": "svg",
+        "alt": "Mistle's founding",
+        "url": "/world/sylvandia/solarine/"
+      }
     ]
   },
   "07-29": {

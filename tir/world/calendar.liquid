@@ -15,9 +15,7 @@ css:
   <div><h2 id="{{ month.name | downcase }}">{{ month.bhname }} ({{ month.name }})</h2></div>
   {% for day in month.days %}
     <div>
-      <div class="number{% if day.bdays.holidays %} has-holiday" data-tooltip="{% for holiday in day.bdays.holidays %}{{ holiday }}{% unless forloop.last %}, {% endunless %}{% endfor %}{% endif %}">
-        <span>{{ day.date }}</span>
-      </div>
+      <div class="number">{% if day.bdays.holiday %}{{ day.bdays.holiday }}{% else %}{{ day.date }}{% endif %}</div>
       {% if day.bdays.days %}
         <div class="bdays">
           {% for bday in day.bdays.days %}
