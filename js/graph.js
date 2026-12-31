@@ -151,39 +151,39 @@ function updateGraph({ ch: nodes, rel: links }) {
 function handlePointerOver(e, d) {
 	d3.select(this).style('z-index', 9);
 	nodeLabel.filter(l => l === d)
-		.transition().duration(200).ease(d3.easeCubicInOut)
+		.transition().duration(200).ease(d3.easeCubicOut)
 		.attr('opacity', 1).attr('font-size', font20).attr('dy', 36)
 		.style('z-index', 9);
 
 	linkLabel1.filter(l => l.source === d)
-		.transition().duration(200).ease(d3.easeCubicInOut)
+		.transition().duration(200).ease(d3.easeCubicOut)
 		.attr('opacity', 1).attr('font-size', font16).style('z-index', 9);
 
 	linkLabel2.filter(l => l.target === d)
-		.transition().duration(200).ease(d3.easeCubicInOut)
+		.transition().duration(200).ease(d3.easeCubicOut)
 		.attr('opacity', 1).attr('font-size', font16).style('z-index', 9);
 
 	link.filter(l => l.source === d || l.target === d)
-		.transition().duration(200).ease(d3.easeCubicInOut)
+		.transition().duration(200).ease(d3.easeCubicOut)
 		.attr('opacity', 0.3);
 }
 
 function handlePointerOut(e, d) {
 	d3.select(this).style('z-index', 0);
 	nodeLabel.filter(l => l === d)
-		.transition().duration(200).ease(d3.easeCubicInOut)
+		.transition().duration(200).ease(d3.easeCubicOut)
 		.attr('opacity', 0.5).attr('font-size', font16).attr('dy', 32).style('z-index', 0);
 
 	linkLabel1.filter(l => l.source === d)
-		.transition().duration(200).ease(d3.easeCubicInOut)
+		.transition().duration(200).ease(d3.easeCubicOut)
 		.attr('opacity', 0.3).attr('font-size', font12).style('z-index', 0);
 
 	linkLabel2.filter(l => l.target === d)
-		.transition().duration(200).ease(d3.easeCubicInOut)
+		.transition().duration(200).ease(d3.easeCubicOut)
 		.attr('opacity', 0.3).attr('font-size', font12).style('z-index', 0);
 
 	link.filter(l => l.source === d || l.target === d)
-		.transition().duration(200).ease(d3.easeCubicInOut)
+		.transition().duration(200).ease(d3.easeCubicOut)
 		.attr('opacity', 0.1);
 }
 
