@@ -19,7 +19,7 @@ Oh boy, here we go.
 >
 > There's no way anyone on earth can understand this document the current way it is written, except me.
 >
-> Up for a challenge? Please don't waste your time. Go read Higurashi or something instead.
+> Up for a challenge? Please don't waste your time. Go read Higurashi or Umineko instead.
 >
 > Enjoy the tooltips, though. They look cute and slide between words in the same sentence.
 
